@@ -67,14 +67,6 @@
     "dynasty": "Shang dynasty"
    },
    {
-    "q": "Q888017",
-    "name": "Wo Ding",
-    "from": -1666,
-    "to": -1666,
-    "article": "Wo Ding",
-    "dynasty": null
-   },
-   {
     "q": "Q878459",
     "name": "Xiao Jia",
     "from": -1666,
@@ -89,6 +81,14 @@
     "to": -1666,
     "article": "Tai Geng",
     "dynasty": "Shang dynasty"
+   },
+   {
+    "q": "Q888017",
+    "name": "Wo Ding",
+    "from": -1666,
+    "to": -1666,
+    "article": "Wo Ding",
+    "dynasty": null
    },
    {
     "q": "Q665910",
@@ -662,19 +662,19 @@
     "dynasty": "Qin"
    },
    {
-    "q": "Q1327607",
-    "name": "King Zhuangxiang of Qin",
-    "from": -250,
-    "to": -247,
-    "article": "King Zhuangxiang of Qin",
-    "dynasty": "Qin dynasty"
-   },
-   {
     "q": "Q1372297",
     "name": "King Xiaowen of Qin",
     "from": -250,
     "to": -250,
     "article": "King Xiaowen of Qin",
+    "dynasty": "Qin dynasty"
+   },
+   {
+    "q": "Q1327607",
+    "name": "King Zhuangxiang of Qin",
+    "from": -250,
+    "to": -247,
+    "article": "King Zhuangxiang of Qin",
     "dynasty": "Qin dynasty"
    },
    {
@@ -1052,7 +1052,7 @@
    },
    {
     "q": "Q207847",
-    "name": "Alexandros IV of Macedon",
+    "name": "Alexander IV of Macedon",
     "from": -322,
     "to": -309,
     "article": "Alexander IV of Macedon",
@@ -1099,20 +1099,20 @@
     "dynasty": "Antigonid dynasty"
    },
    {
-    "q": "Q32133",
-    "name": "Lysimachus",
-    "from": -288,
-    "to": -281,
-    "article": "Lysimachus",
-    "dynasty": "Lysimachid dynasty"
-   },
-   {
     "q": "Q172353",
     "name": "Pyrrhus",
     "from": -288,
     "to": -285,
     "article": "Pyrrhus of Epirus",
     "dynasty": "Aeacidae"
+   },
+   {
+    "q": "Q32133",
+    "name": "Lysimachus",
+    "from": -288,
+    "to": -281,
+    "article": "Lysimachus",
+    "dynasty": "Lysimachid dynasty"
    },
    {
     "q": "Q299387",
@@ -1123,19 +1123,19 @@
     "dynasty": "Ptolemaic dynasty"
    },
    {
-    "q": "Q386723",
-    "name": "Antipater II Etesias",
-    "from": -279,
-    "to": -279,
-    "article": "Antipater Etesias",
-    "dynasty": "Antipatrid dynasty"
-   },
-   {
     "q": "Q362936",
     "name": "Sosthenes of Macedon",
     "from": -279,
     "to": -277,
     "article": "Sosthenes of Macedon",
+    "dynasty": "Antipatrid dynasty"
+   },
+   {
+    "q": "Q386723",
+    "name": "Antipater II Etesias",
+    "from": -279,
+    "to": -279,
+    "article": "Antipater Etesias",
     "dynasty": "Antipatrid dynasty"
    },
    {
@@ -1259,7 +1259,7 @@
    },
    {
     "q": "Q207847",
-    "name": "Alexandros IV of Macedon",
+    "name": "Alexander IV of Macedon",
     "from": -322,
     "to": -309,
     "article": "Alexander IV of Macedon",
@@ -1306,20 +1306,20 @@
     "dynasty": "Antigonid dynasty"
    },
    {
-    "q": "Q32133",
-    "name": "Lysimachus",
-    "from": -288,
-    "to": -281,
-    "article": "Lysimachus",
-    "dynasty": "Lysimachid dynasty"
-   },
-   {
     "q": "Q172353",
     "name": "Pyrrhus",
     "from": -288,
     "to": -285,
     "article": "Pyrrhus of Epirus",
     "dynasty": "Aeacidae"
+   },
+   {
+    "q": "Q32133",
+    "name": "Lysimachus",
+    "from": -288,
+    "to": -281,
+    "article": "Lysimachus",
+    "dynasty": "Lysimachid dynasty"
    },
    {
     "q": "Q299387",
@@ -1330,19 +1330,19 @@
     "dynasty": "Ptolemaic dynasty"
    },
    {
-    "q": "Q386723",
-    "name": "Antipater II Etesias",
-    "from": -279,
-    "to": -279,
-    "article": "Antipater Etesias",
-    "dynasty": "Antipatrid dynasty"
-   },
-   {
     "q": "Q362936",
     "name": "Sosthenes of Macedon",
     "from": -279,
     "to": -277,
     "article": "Sosthenes of Macedon",
+    "dynasty": "Antipatrid dynasty"
+   },
+   {
+    "q": "Q386723",
+    "name": "Antipater II Etesias",
+    "from": -279,
+    "to": -279,
+    "article": "Antipater Etesias",
     "dynasty": "Antipatrid dynasty"
    },
    {
@@ -1496,19 +1496,19 @@
     "dynasty": "Achaemenid dynasty"
    },
    {
-    "q": "Q295225",
-    "name": "Cyrus I",
-    "from": -640,
-    "to": -580,
-    "article": "Cyrus I",
-    "dynasty": "Achaemenid dynasty"
-   },
-   {
     "q": "Q336436",
     "name": "Ariaramnes",
     "from": -640,
     "to": -590,
     "article": "Ariaramnes",
+    "dynasty": "Achaemenid dynasty"
+   },
+   {
+    "q": "Q295225",
+    "name": "Cyrus I",
+    "from": -640,
+    "to": -580,
+    "article": "Cyrus I",
     "dynasty": "Achaemenid dynasty"
    },
    {
@@ -2767,20 +2767,20 @@
     "dynasty": "Flavii Sabini"
    },
    {
-    "q": "Q1417",
-    "name": "Vitellius",
-    "from": 69,
-    "to": 69,
-    "article": "Vitellius",
-    "dynasty": null
-   },
-   {
     "q": "Q1416",
     "name": "Otho",
     "from": 69,
     "to": 69,
     "article": "Otho",
     "dynasty": "Salvii Othones"
+   },
+   {
+    "q": "Q1417",
+    "name": "Vitellius",
+    "from": 69,
+    "to": 69,
+    "article": "Vitellius",
+    "dynasty": null
    },
    {
     "q": "Q1421",
@@ -2983,19 +2983,19 @@
     "dynasty": "Arabian dynasty"
    },
    {
-    "q": "Q263444",
-    "name": "Pacatian",
-    "from": 248,
-    "to": 248,
-    "article": "Pacatian",
-    "dynasty": null
-   },
-   {
     "q": "Q442570",
     "name": "Silbannacus",
     "from": 248,
     "to": 248,
     "article": "Silbannacus",
+    "dynasty": null
+   },
+   {
+    "q": "Q263444",
+    "name": "Pacatian",
+    "from": 248,
+    "to": 248,
+    "article": "Pacatian",
     "dynasty": null
    },
    {
@@ -3423,19 +3423,19 @@
     "dynasty": "Theodosian dynasty"
    },
    {
-    "q": "Q178004",
-    "name": "Marcian",
-    "from": 450,
-    "to": 457,
-    "article": "Marcian",
-    "dynasty": "Theodosian dynasty"
-   },
-   {
     "q": "Q231919",
     "name": "Pulcheria",
     "from": 450,
     "to": 453,
     "article": "Pulcheria",
+    "dynasty": "Theodosian dynasty"
+   },
+   {
+    "q": "Q178004",
+    "name": "Marcian",
+    "from": 450,
+    "to": 457,
+    "article": "Marcian",
     "dynasty": "Theodosian dynasty"
    },
    {
@@ -3479,19 +3479,19 @@
     "dynasty": "House of Leo"
    },
    {
-    "q": "Q2316077",
-    "name": "Zenonis",
-    "from": 475,
-    "to": 476,
-    "article": "Zenonis",
-    "dynasty": "House of Leo"
-   },
-   {
     "q": "Q193056",
     "name": "Basiliscus",
     "from": 475,
     "to": 476,
     "article": "Basiliscus",
+    "dynasty": "House of Leo"
+   },
+   {
+    "q": "Q2316077",
+    "name": "Zenonis",
+    "from": 475,
+    "to": 476,
+    "article": "Zenonis",
     "dynasty": "House of Leo"
    },
    {
@@ -3583,20 +3583,20 @@
     "dynasty": "Justinian dynasty"
    },
    {
-    "q": "Q3695445",
-    "name": "Constantina",
-    "from": 582,
-    "to": 602,
-    "article": "Constantina (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q181764",
     "name": "Maurice",
     "from": 582,
     "to": 602,
     "article": "Maurice (emperor)",
     "dynasty": "Justinian dynasty"
+   },
+   {
+    "q": "Q3695445",
+    "name": "Constantina",
+    "from": 582,
+    "to": 602,
+    "article": "Constantina (empress)",
+    "dynasty": null
    },
    {
     "q": "Q3271742",
@@ -3647,14 +3647,6 @@
     "dynasty": null
    },
    {
-    "q": "Q31513",
-    "name": "Heraklonas",
-    "from": 641,
-    "to": 641,
-    "article": "Heraclonas",
-    "dynasty": "Heraclian dynasty"
-   },
-   {
     "q": "Q41615",
     "name": "Heraclius Constantine",
     "from": 641,
@@ -3668,6 +3660,14 @@
     "from": 641,
     "to": 668,
     "article": "Constans II",
+    "dynasty": "Heraclian dynasty"
+   },
+   {
+    "q": "Q31513",
+    "name": "Heraklonas",
+    "from": 641,
+    "to": 641,
+    "article": "Heraclonas",
     "dynasty": "Heraclian dynasty"
    },
    {
@@ -3855,20 +3855,20 @@
     "dynasty": null
    },
    {
-    "q": "Q2883232",
-    "name": "Theodote",
-    "from": 797,
-    "to": 797,
-    "article": "Theodote (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q206737",
     "name": "Irene of Athens",
     "from": 797,
     "to": 802,
     "article": "Irene of Athens",
     "dynasty": "Isaurian dynasty"
+   },
+   {
+    "q": "Q2883232",
+    "name": "Theodote",
+    "from": 797,
+    "to": 797,
+    "article": "Theodote (empress)",
+    "dynasty": null
    },
    {
     "q": "Q208754",
@@ -3887,19 +3887,19 @@
     "dynasty": "Nikephorian dynasty"
    },
    {
-    "q": "Q3657821",
-    "name": "Prokopia",
-    "from": 811,
-    "to": 813,
-    "article": "Prokopia",
-    "dynasty": null
-   },
-   {
     "q": "Q3657774",
     "name": "Theophano of Athens",
     "from": 811,
     "to": 811,
     "article": "Theophano of Athens",
+    "dynasty": null
+   },
+   {
+    "q": "Q3657821",
+    "name": "Prokopia",
+    "from": 811,
+    "to": 813,
+    "article": "Prokopia",
     "dynasty": null
    },
    {
@@ -4439,20 +4439,20 @@
     "dynasty": "Laskaris"
    },
    {
-    "q": "Q3622656",
-    "name": "Theodora Palaiologina",
-    "from": 1259,
-    "to": 1282,
-    "article": "Theodora Palaiologina (Byzantine empress)",
-    "dynasty": "Doukas"
-   },
-   {
     "q": "Q37088",
     "name": "John IV Laskaris",
     "from": 1259,
     "to": 1262,
     "article": "John IV Doukas Laskaris",
     "dynasty": "Laskaris"
+   },
+   {
+    "q": "Q3622656",
+    "name": "Theodora Palaiologina",
+    "from": 1259,
+    "to": 1282,
+    "article": "Theodora Palaiologina (Byzantine empress)",
+    "dynasty": "Doukas"
    },
    {
     "q": "Q200033",
@@ -4906,19 +4906,19 @@
     "dynasty": null
    },
    {
-    "q": "Q11617136",
-    "name": "Manorathavarman",
-    "from": 415,
-    "to": 420,
-    "article": "Manorathavarman",
-    "dynasty": null
-   },
-   {
     "q": "Q12445348",
     "name": "Manorathavarman",
     "from": 415,
     "to": 416,
     "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q11617136",
+    "name": "Manorathavarman",
+    "from": 415,
+    "to": 420,
+    "article": "Manorathavarman",
     "dynasty": null
    },
    {
@@ -5010,19 +5010,19 @@
     "dynasty": null
    },
    {
-    "q": "Q11286494",
-    "name": "Daughter of Kandarpadharma",
-    "from": 645,
-    "to": 653,
-    "article": "Daughter of Kandarpadharma",
-    "dynasty": null
-   },
-   {
     "q": "Q10743155",
     "name": "Bhadresvaravarman",
     "from": 645,
     "to": 645,
     "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q11286494",
+    "name": "Daughter of Kandarpadharma",
+    "from": 645,
+    "to": 653,
+    "article": "Daughter of Kandarpadharma",
     "dynasty": null
    },
    {
@@ -5330,19 +5330,19 @@
     "dynasty": null
    },
    {
-    "q": "Q12443443",
-    "name": "Vidyanandana",
-    "from": 1190,
-    "to": 1203,
-    "article": "Vidyanandana",
-    "dynasty": null
-   },
-   {
     "q": "Q12450362",
     "name": "蘇利耶闍耶跋摩",
     "from": 1190,
     "to": 1191,
     "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q12443443",
+    "name": "Vidyanandana",
+    "from": 1190,
+    "to": 1203,
+    "article": "Vidyanandana",
     "dynasty": null
    },
    {
@@ -6117,6 +6117,21 @@
    }
   ]
  },
+ "Lakhmid Kingdom": {
+  "items": [
+   "Q943191"
+  ],
+  "terms": [
+   {
+    "q": "Q1283070",
+    "name": "Al-Nu'man III ibn al-Mundhir",
+    "from": 580,
+    "to": 602,
+    "article": "Al-Nu'man III ibn al-Mundhir",
+    "dynasty": null
+   }
+  ]
+ },
  "Cheng Han": {
   "items": [
    "Q1069905"
@@ -6272,6 +6287,14 @@
     "dynasty": null
    },
    {
+    "q": "Q283828",
+    "name": "Shi Jian",
+    "from": 349,
+    "to": 350,
+    "article": "Shi Jian",
+    "dynasty": null
+   },
+   {
     "q": "Q1152755",
     "name": "Shi Zun",
     "from": 349,
@@ -6285,14 +6308,6 @@
     "from": 349,
     "to": 349,
     "article": "Shi Shi (emperor)",
-    "dynasty": null
-   },
-   {
-    "q": "Q283828",
-    "name": "Shi Jian",
-    "from": 349,
-    "to": 350,
-    "article": "Shi Jian",
     "dynasty": null
    },
    {
@@ -6825,6 +6840,14 @@
     "dynasty": "Yuan clan of Henan"
    },
    {
+    "q": "Q10889741",
+    "name": "Daughter of Emperor Xiaoming of Northern Wei",
+    "from": 528,
+    "to": 528,
+    "article": "Daughter of Emperor Xiaoming of Northern Wei",
+    "dynasty": null
+   },
+   {
     "q": "Q1074789",
     "name": "Emperor Xiaozhuang of Northern Wei",
     "from": 528,
@@ -6839,14 +6862,6 @@
     "to": 528,
     "article": "Yuan Zhao",
     "dynasty": "Yuan clan of Henan"
-   },
-   {
-    "q": "Q10889741",
-    "name": "Daughter of Emperor Xiaoming of Northern Wei",
-    "from": 528,
-    "to": 528,
-    "article": "Daughter of Emperor Xiaoming of Northern Wei",
-    "dynasty": null
    },
    {
     "q": "Q3276215",
@@ -7124,19 +7139,19 @@
     "dynasty": "Theodosian dynasty"
    },
    {
-    "q": "Q178004",
-    "name": "Marcian",
-    "from": 450,
-    "to": 457,
-    "article": "Marcian",
-    "dynasty": "Theodosian dynasty"
-   },
-   {
     "q": "Q231919",
     "name": "Pulcheria",
     "from": 450,
     "to": 453,
     "article": "Pulcheria",
+    "dynasty": "Theodosian dynasty"
+   },
+   {
+    "q": "Q178004",
+    "name": "Marcian",
+    "from": 450,
+    "to": 457,
+    "article": "Marcian",
     "dynasty": "Theodosian dynasty"
    },
    {
@@ -7180,19 +7195,19 @@
     "dynasty": "House of Leo"
    },
    {
-    "q": "Q2316077",
-    "name": "Zenonis",
-    "from": 475,
-    "to": 476,
-    "article": "Zenonis",
-    "dynasty": "House of Leo"
-   },
-   {
     "q": "Q193056",
     "name": "Basiliscus",
     "from": 475,
     "to": 476,
     "article": "Basiliscus",
+    "dynasty": "House of Leo"
+   },
+   {
+    "q": "Q2316077",
+    "name": "Zenonis",
+    "from": 475,
+    "to": 476,
+    "article": "Zenonis",
     "dynasty": "House of Leo"
    },
    {
@@ -7284,20 +7299,20 @@
     "dynasty": "Justinian dynasty"
    },
    {
-    "q": "Q3695445",
-    "name": "Constantina",
-    "from": 582,
-    "to": 602,
-    "article": "Constantina (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q181764",
     "name": "Maurice",
     "from": 582,
     "to": 602,
     "article": "Maurice (emperor)",
     "dynasty": "Justinian dynasty"
+   },
+   {
+    "q": "Q3695445",
+    "name": "Constantina",
+    "from": 582,
+    "to": 602,
+    "article": "Constantina (empress)",
+    "dynasty": null
    },
    {
     "q": "Q3271742",
@@ -7348,14 +7363,6 @@
     "dynasty": null
    },
    {
-    "q": "Q31513",
-    "name": "Heraklonas",
-    "from": 641,
-    "to": 641,
-    "article": "Heraclonas",
-    "dynasty": "Heraclian dynasty"
-   },
-   {
     "q": "Q41615",
     "name": "Heraclius Constantine",
     "from": 641,
@@ -7369,6 +7376,14 @@
     "from": 641,
     "to": 668,
     "article": "Constans II",
+    "dynasty": "Heraclian dynasty"
+   },
+   {
+    "q": "Q31513",
+    "name": "Heraklonas",
+    "from": 641,
+    "to": 641,
+    "article": "Heraclonas",
     "dynasty": "Heraclian dynasty"
    },
    {
@@ -7556,20 +7571,20 @@
     "dynasty": null
    },
    {
-    "q": "Q2883232",
-    "name": "Theodote",
-    "from": 797,
-    "to": 797,
-    "article": "Theodote (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q206737",
     "name": "Irene of Athens",
     "from": 797,
     "to": 802,
     "article": "Irene of Athens",
     "dynasty": "Isaurian dynasty"
+   },
+   {
+    "q": "Q2883232",
+    "name": "Theodote",
+    "from": 797,
+    "to": 797,
+    "article": "Theodote (empress)",
+    "dynasty": null
    },
    {
     "q": "Q208754",
@@ -7588,19 +7603,19 @@
     "dynasty": "Nikephorian dynasty"
    },
    {
-    "q": "Q3657821",
-    "name": "Prokopia",
-    "from": 811,
-    "to": 813,
-    "article": "Prokopia",
-    "dynasty": null
-   },
-   {
     "q": "Q3657774",
     "name": "Theophano of Athens",
     "from": 811,
     "to": 811,
     "article": "Theophano of Athens",
+    "dynasty": null
+   },
+   {
+    "q": "Q3657821",
+    "name": "Prokopia",
+    "from": 811,
+    "to": 813,
+    "article": "Prokopia",
     "dynasty": null
    },
    {
@@ -8140,20 +8155,20 @@
     "dynasty": "Laskaris"
    },
    {
-    "q": "Q3622656",
-    "name": "Theodora Palaiologina",
-    "from": 1259,
-    "to": 1282,
-    "article": "Theodora Palaiologina (Byzantine empress)",
-    "dynasty": "Doukas"
-   },
-   {
     "q": "Q37088",
     "name": "John IV Laskaris",
     "from": 1259,
     "to": 1262,
     "article": "John IV Doukas Laskaris",
     "dynasty": "Laskaris"
+   },
+   {
+    "q": "Q3622656",
+    "name": "Theodora Palaiologina",
+    "from": 1259,
+    "to": 1282,
+    "article": "Theodora Palaiologina (Byzantine empress)",
+    "dynasty": "Doukas"
    },
    {
     "q": "Q200033",
@@ -8718,19 +8733,19 @@
     "dynasty": null
    },
    {
+    "q": "Q2732741",
+    "name": "Veremund",
+    "from": 469,
+    "to": 508,
+    "article": "Veremund",
+    "dynasty": null
+   },
+   {
     "q": "Q2212101",
     "name": "Theodemund",
     "from": 500,
     "to": 550,
     "article": "Theodemund",
-    "dynasty": null
-   },
-   {
-    "q": "Q2732741",
-    "name": "Veremund",
-    "from": 500,
-    "to": 500,
-    "article": "Veremund",
     "dynasty": null
    },
    {
@@ -9068,19 +9083,19 @@
     "dynasty": null
    },
    {
-    "q": "Q312913",
-    "name": "Suintila",
-    "from": 621,
-    "to": 631,
-    "article": "Suintila",
-    "dynasty": null
-   },
-   {
     "q": "Q334770",
     "name": "Reccared II",
     "from": 621,
     "to": 621,
     "article": "Reccared II",
+    "dynasty": null
+   },
+   {
+    "q": "Q312913",
+    "name": "Suintila",
+    "from": 621,
+    "to": 631,
+    "article": "Suintila",
     "dynasty": null
    },
    {
@@ -10514,19 +10529,19 @@
     "dynasty": "Leodwaldings"
    },
    {
-    "q": "Q468847",
-    "name": "Oswiu",
-    "from": 654,
-    "to": 670,
-    "article": "Oswiu",
-    "dynasty": "Leodwaldings"
-   },
-   {
     "q": "Q475760",
     "name": "Alhfrith of Deira",
     "from": 654,
     "to": 664,
     "article": "Alhfrith",
+    "dynasty": "Leodwaldings"
+   },
+   {
+    "q": "Q468847",
+    "name": "Oswiu",
+    "from": 654,
+    "to": 670,
+    "article": "Oswiu",
     "dynasty": "Leodwaldings"
    },
    {
@@ -11654,20 +11669,20 @@
     "dynasty": null
    },
    {
-    "q": "Q3198086",
-    "name": "Cnut of Northumbria",
-    "from": 900,
-    "to": 905,
-    "article": "Cnut of Northumbria",
-    "dynasty": null
-   },
-   {
     "q": "Q2518450",
     "name": "Æthelwold of Wessex",
     "from": 900,
     "to": 902,
     "article": "Æthelwold ætheling",
     "dynasty": "House of Wessex"
+   },
+   {
+    "q": "Q3198086",
+    "name": "Cnut of Northumbria",
+    "from": 900,
+    "to": 905,
+    "article": "Cnut of Northumbria",
+    "dynasty": null
    },
    {
     "q": "Q19870616",
@@ -11734,7 +11749,7 @@
    },
    {
     "q": "Q366661",
-    "name": "Tri Songdetsen",
+    "name": "Trisong Detsen",
     "from": 755,
     "to": 797,
     "article": "Trisong Detsen",
@@ -12114,19 +12129,19 @@
     "dynasty": "Theodosian dynasty"
    },
    {
-    "q": "Q178004",
-    "name": "Marcian",
-    "from": 450,
-    "to": 457,
-    "article": "Marcian",
-    "dynasty": "Theodosian dynasty"
-   },
-   {
     "q": "Q231919",
     "name": "Pulcheria",
     "from": 450,
     "to": 453,
     "article": "Pulcheria",
+    "dynasty": "Theodosian dynasty"
+   },
+   {
+    "q": "Q178004",
+    "name": "Marcian",
+    "from": 450,
+    "to": 457,
+    "article": "Marcian",
     "dynasty": "Theodosian dynasty"
    },
    {
@@ -12170,19 +12185,19 @@
     "dynasty": "House of Leo"
    },
    {
-    "q": "Q2316077",
-    "name": "Zenonis",
-    "from": 475,
-    "to": 476,
-    "article": "Zenonis",
-    "dynasty": "House of Leo"
-   },
-   {
     "q": "Q193056",
     "name": "Basiliscus",
     "from": 475,
     "to": 476,
     "article": "Basiliscus",
+    "dynasty": "House of Leo"
+   },
+   {
+    "q": "Q2316077",
+    "name": "Zenonis",
+    "from": 475,
+    "to": 476,
+    "article": "Zenonis",
     "dynasty": "House of Leo"
    },
    {
@@ -12274,20 +12289,20 @@
     "dynasty": "Justinian dynasty"
    },
    {
-    "q": "Q3695445",
-    "name": "Constantina",
-    "from": 582,
-    "to": 602,
-    "article": "Constantina (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q181764",
     "name": "Maurice",
     "from": 582,
     "to": 602,
     "article": "Maurice (emperor)",
     "dynasty": "Justinian dynasty"
+   },
+   {
+    "q": "Q3695445",
+    "name": "Constantina",
+    "from": 582,
+    "to": 602,
+    "article": "Constantina (empress)",
+    "dynasty": null
    },
    {
     "q": "Q3271742",
@@ -12338,14 +12353,6 @@
     "dynasty": null
    },
    {
-    "q": "Q31513",
-    "name": "Heraklonas",
-    "from": 641,
-    "to": 641,
-    "article": "Heraclonas",
-    "dynasty": "Heraclian dynasty"
-   },
-   {
     "q": "Q41615",
     "name": "Heraclius Constantine",
     "from": 641,
@@ -12359,6 +12366,14 @@
     "from": 641,
     "to": 668,
     "article": "Constans II",
+    "dynasty": "Heraclian dynasty"
+   },
+   {
+    "q": "Q31513",
+    "name": "Heraklonas",
+    "from": 641,
+    "to": 641,
+    "article": "Heraclonas",
     "dynasty": "Heraclian dynasty"
    },
    {
@@ -12546,20 +12561,20 @@
     "dynasty": null
    },
    {
-    "q": "Q2883232",
-    "name": "Theodote",
-    "from": 797,
-    "to": 797,
-    "article": "Theodote (empress)",
-    "dynasty": null
-   },
-   {
     "q": "Q206737",
     "name": "Irene of Athens",
     "from": 797,
     "to": 802,
     "article": "Irene of Athens",
     "dynasty": "Isaurian dynasty"
+   },
+   {
+    "q": "Q2883232",
+    "name": "Theodote",
+    "from": 797,
+    "to": 797,
+    "article": "Theodote (empress)",
+    "dynasty": null
    },
    {
     "q": "Q208754",
@@ -12578,19 +12593,19 @@
     "dynasty": "Nikephorian dynasty"
    },
    {
-    "q": "Q3657821",
-    "name": "Prokopia",
-    "from": 811,
-    "to": 813,
-    "article": "Prokopia",
-    "dynasty": null
-   },
-   {
     "q": "Q3657774",
     "name": "Theophano of Athens",
     "from": 811,
     "to": 811,
     "article": "Theophano of Athens",
+    "dynasty": null
+   },
+   {
+    "q": "Q3657821",
+    "name": "Prokopia",
+    "from": 811,
+    "to": 813,
+    "article": "Prokopia",
     "dynasty": null
    },
    {
@@ -13130,20 +13145,20 @@
     "dynasty": "Laskaris"
    },
    {
-    "q": "Q3622656",
-    "name": "Theodora Palaiologina",
-    "from": 1259,
-    "to": 1282,
-    "article": "Theodora Palaiologina (Byzantine empress)",
-    "dynasty": "Doukas"
-   },
-   {
     "q": "Q37088",
     "name": "John IV Laskaris",
     "from": 1259,
     "to": 1262,
     "article": "John IV Doukas Laskaris",
     "dynasty": "Laskaris"
+   },
+   {
+    "q": "Q3622656",
+    "name": "Theodora Palaiologina",
+    "from": 1259,
+    "to": 1282,
+    "article": "Theodora Palaiologina (Byzantine empress)",
+    "dynasty": "Doukas"
    },
    {
     "q": "Q200033",
@@ -14029,19 +14044,19 @@
     "dynasty": null
    },
    {
-    "q": "Q719416",
-    "name": "Pietro Tribuno",
-    "from": 887,
-    "to": 911,
-    "article": "Pietro Tribuno",
-    "dynasty": null
-   },
-   {
     "q": "Q547856",
     "name": "Pietro I Candiano",
     "from": 887,
     "to": 888,
     "article": "Pietro I Candiano",
+    "dynasty": null
+   },
+   {
+    "q": "Q719416",
+    "name": "Pietro Tribuno",
+    "from": 887,
+    "to": 911,
+    "article": "Pietro Tribuno",
     "dynasty": null
    },
    {
@@ -14653,20 +14668,20 @@
     "dynasty": "House of Bembo"
    },
    {
-    "q": "Q633501",
-    "name": "Nicolò Donato",
-    "from": 1618,
-    "to": 1618,
-    "article": "Nicolò Donato",
-    "dynasty": "House of Donà della Trezza"
-   },
-   {
     "q": "Q604434",
     "name": "Antonio Priuli",
     "from": 1618,
     "to": 1623,
     "article": "Antonio Priuli (doge)",
     "dynasty": "Priuli"
+   },
+   {
+    "q": "Q633501",
+    "name": "Nicolò Donato",
+    "from": 1618,
+    "to": 1618,
+    "article": "Nicolò Donato",
+    "dynasty": "House of Donà della Trezza"
    },
    {
     "q": "Q185348",
@@ -17250,19 +17265,19 @@
     "dynasty": "Carolingian dynasty"
    },
    {
-    "q": "Q193112",
-    "name": "Louis III of France",
-    "from": 879,
-    "to": 882,
-    "article": "Louis III of France",
-    "dynasty": "Carolingian dynasty"
-   },
-   {
     "q": "Q192846",
     "name": "Carloman II of France",
     "from": 879,
     "to": 884,
     "article": "Carloman II",
+    "dynasty": "Carolingian dynasty"
+   },
+   {
+    "q": "Q193112",
+    "name": "Louis III of France",
+    "from": 879,
+    "to": 882,
+    "article": "Louis III of France",
     "dynasty": "Carolingian dynasty"
    },
    {
@@ -17535,6 +17550,14 @@
   ],
   "terms": [
    {
+    "q": "Q3847774",
+    "name": "Mariano I Salusio I",
+    "from": 1000,
+    "to": 1058,
+    "article": null,
+    "dynasty": "Lacon-Gunale"
+   },
+   {
     "q": "Q1777452",
     "name": "Torchitorio I of Cagliari",
     "from": 1058,
@@ -17583,20 +17606,20 @@
     "dynasty": "Lacon-Massa"
    },
    {
-    "q": "Q4216612",
-    "name": "Torchitorio IV of Cagliari",
-    "from": 1214,
-    "to": 1217,
-    "article": "Torchitorio IV of Cagliari",
-    "dynasty": null
-   },
-   {
     "q": "Q1750821",
     "name": "Benedetta of Cagliari",
     "from": 1214,
     "to": 1232,
     "article": "Benedetta of Cagliari",
     "dynasty": "Lacon-Massa"
+   },
+   {
+    "q": "Q4216612",
+    "name": "Torchitorio IV of Cagliari",
+    "from": 1214,
+    "to": 1217,
+    "article": "Torchitorio IV of Cagliari",
+    "dynasty": null
    },
    {
     "q": "Q1983803",
@@ -17630,6 +17653,14 @@
   ],
   "terms": [
    {
+    "q": "Q1777444",
+    "name": "Comita of Gallura",
+    "from": 1133,
+    "to": 1146,
+    "article": "Comita of Gallura",
+    "dynasty": null
+   },
+   {
     "q": "Q1777458",
     "name": "Constantine III of Gallura",
     "from": 1146,
@@ -17662,12 +17693,44 @@
     "dynasty": null
    },
    {
+    "q": "Q1750322",
+    "name": "Lamberto Visconti di Eldizio",
+    "from": 1220,
+    "to": 1225,
+    "article": "Lamberto Visconti di Eldizio",
+    "dynasty": "Visconti di Gallura"
+   },
+   {
+    "q": "Q1750838",
+    "name": "Ubaldo of Gallura",
+    "from": 1225,
+    "to": 1238,
+    "article": "Ubaldo of Gallura",
+    "dynasty": "Visconti di Gallura"
+   },
+   {
+    "q": "Q1750827",
+    "name": "John of Gallura",
+    "from": 1238,
+    "to": 1275,
+    "article": "John of Gallura",
+    "dynasty": "Visconti di Gallura"
+   },
+   {
     "q": "Q704892",
     "name": "Enzio of Sardinia",
     "from": 1238,
     "to": 1249,
     "article": "Enzo of Sardinia",
     "dynasty": "House of Hohenstaufen"
+   },
+   {
+    "q": "Q1133774",
+    "name": "Nino Visconti",
+    "from": 1275,
+    "to": 1296,
+    "article": "Nino Visconti",
+    "dynasty": "Visconti di Gallura"
    },
    {
     "q": "Q3766282",
@@ -18882,19 +18945,19 @@
     "dynasty": "House of Cabrera"
    },
    {
-    "q": "Q4894906",
-    "name": "Ermengol IX, Count of Urgell",
-    "from": 1243,
-    "to": 1243,
-    "article": "Ermengol IX",
-    "dynasty": "House of Cabrera"
-   },
-   {
     "q": "Q6745899",
     "name": "Álvaro, Count of Urgell",
     "from": 1243,
     "to": 1268,
     "article": "Álvaro, Count of Urgell",
+    "dynasty": "House of Cabrera"
+   },
+   {
+    "q": "Q4894906",
+    "name": "Ermengol IX, Count of Urgell",
+    "from": 1243,
+    "to": 1243,
+    "article": "Ermengol IX",
     "dynasty": "House of Cabrera"
    },
    {
@@ -20905,19 +20968,19 @@
     "dynasty": "Trpimirović dynasty"
    },
    {
-    "q": "Q1177676",
-    "name": "Miroslav of Croatia",
-    "from": 945,
-    "to": 949,
-    "article": "Miroslav, King of Croatia",
-    "dynasty": "Trpimirović dynasty"
-   },
-   {
     "q": "Q589567",
     "name": "Michael Krešimir II of Croatia",
     "from": 945,
     "to": 969,
     "article": "Michael Krešimir II",
+    "dynasty": "Trpimirović dynasty"
+   },
+   {
+    "q": "Q1177676",
+    "name": "Miroslav of Croatia",
+    "from": 945,
+    "to": 949,
+    "article": "Miroslav, King of Croatia",
     "dynasty": "Trpimirović dynasty"
    },
    {
@@ -20937,19 +21000,19 @@
     "dynasty": "Trpimirović dynasty"
    },
    {
-    "q": "Q2470425",
-    "name": "Gojslav of Croatia",
-    "from": 1000,
-    "to": 1020,
-    "article": "Gojslav",
-    "dynasty": "Trpimirović dynasty"
-   },
-   {
     "q": "Q1060473",
     "name": "Krešimir III of Croatia",
     "from": 1000,
     "to": 1030,
     "article": "Krešimir III",
+    "dynasty": "Trpimirović dynasty"
+   },
+   {
+    "q": "Q2470425",
+    "name": "Gojslav of Croatia",
+    "from": 1000,
+    "to": 1020,
+    "article": "Gojslav",
     "dynasty": "Trpimirović dynasty"
    },
    {
@@ -21119,20 +21182,20 @@
     "dynasty": "Hammudid dynasty"
    },
    {
-    "q": "Q285574",
-    "name": "Al-Qasim al-Ma'mun",
-    "from": 1023,
-    "to": 1023,
-    "article": "Al-Qasim al-Ma'mun",
-    "dynasty": "Hammudid dynasty"
-   },
-   {
     "q": "Q307458",
     "name": "Abd ar-Rahman V",
     "from": 1023,
     "to": 1024,
     "article": "Abd al-Rahman V",
     "dynasty": null
+   },
+   {
+    "q": "Q285574",
+    "name": "Al-Qasim al-Ma'mun",
+    "from": 1023,
+    "to": 1023,
+    "article": "Al-Qasim al-Ma'mun",
+    "dynasty": "Hammudid dynasty"
    },
    {
     "q": "Q919001",
@@ -21262,20 +21325,20 @@
     "dynasty": "House of Wessex"
    },
    {
-    "q": "Q188684",
-    "name": "Edmund II of England",
-    "from": 1016,
-    "to": 1016,
-    "article": "Edmund Ironside",
-    "dynasty": "House of Wessex"
-   },
-   {
     "q": "Q134128",
     "name": "Cnut the Great",
     "from": 1016,
     "to": 1035,
     "article": "Cnut",
     "dynasty": "House of Knýtlinga"
+   },
+   {
+    "q": "Q188684",
+    "name": "Edmund II of England",
+    "from": 1016,
+    "to": 1016,
+    "article": "Edmund Ironside",
+    "dynasty": "House of Wessex"
    },
    {
     "q": "Q188627",
@@ -21502,19 +21565,19 @@
     "dynasty": "House of York"
    },
    {
-    "q": "Q170470",
-    "name": "Edward V of England",
-    "from": 1483,
-    "to": 1483,
-    "article": "Edward V",
-    "dynasty": "House of York"
-   },
-   {
     "q": "Q133028",
     "name": "Richard III of England",
     "from": 1483,
     "to": 1485,
     "article": "Richard III of England",
+    "dynasty": "House of York"
+   },
+   {
+    "q": "Q170470",
+    "name": "Edward V of England",
+    "from": 1483,
+    "to": 1483,
+    "article": "Edward V",
     "dynasty": "House of York"
    },
    {
@@ -21551,7 +21614,7 @@
    },
    {
     "q": "Q162356",
-    "name": "Lady Jane Greykjbh",
+    "name": "Lady Jane Grey",
     "from": 1553,
     "to": 1553,
     "article": "Lady Jane Grey",
@@ -21733,20 +21796,20 @@
     "dynasty": "House of Wessex"
    },
    {
-    "q": "Q188684",
-    "name": "Edmund II of England",
-    "from": 1016,
-    "to": 1016,
-    "article": "Edmund Ironside",
-    "dynasty": "House of Wessex"
-   },
-   {
     "q": "Q134128",
     "name": "Cnut the Great",
     "from": 1016,
     "to": 1035,
     "article": "Cnut",
     "dynasty": "House of Knýtlinga"
+   },
+   {
+    "q": "Q188684",
+    "name": "Edmund II of England",
+    "from": 1016,
+    "to": 1016,
+    "article": "Edmund Ironside",
+    "dynasty": "House of Wessex"
    },
    {
     "q": "Q188627",
@@ -21973,19 +22036,19 @@
     "dynasty": "House of York"
    },
    {
-    "q": "Q170470",
-    "name": "Edward V of England",
-    "from": 1483,
-    "to": 1483,
-    "article": "Edward V",
-    "dynasty": "House of York"
-   },
-   {
     "q": "Q133028",
     "name": "Richard III of England",
     "from": 1483,
     "to": 1485,
     "article": "Richard III of England",
+    "dynasty": "House of York"
+   },
+   {
+    "q": "Q170470",
+    "name": "Edward V of England",
+    "from": 1483,
+    "to": 1483,
+    "article": "Edward V",
     "dynasty": "House of York"
    },
    {
@@ -22022,7 +22085,7 @@
    },
    {
     "q": "Q162356",
-    "name": "Lady Jane Greykjbh",
+    "name": "Lady Jane Grey",
     "from": 1553,
     "to": 1553,
     "article": "Lady Jane Grey",
@@ -22148,6 +22211,14 @@
     "dynasty": null
    },
    {
+    "q": "Q2787996",
+    "name": "Horik I",
+    "from": 813,
+    "to": 854,
+    "article": "Horik I",
+    "dynasty": null
+   },
+   {
     "q": "Q714874",
     "name": "Harald Klak",
     "from": 819,
@@ -22174,8 +22245,8 @@
    {
     "q": "Q442876",
     "name": "Harthacnut I of Denmark",
-    "from": 917,
-    "to": 934,
+    "from": 910,
+    "to": 920,
     "article": "Harthacnut I of Denmark",
     "dynasty": "House of Knýtlinga"
    },
@@ -22691,6 +22762,14 @@
     "dynasty": null
    },
    {
+    "q": "Q2787996",
+    "name": "Horik I",
+    "from": 813,
+    "to": 854,
+    "article": "Horik I",
+    "dynasty": null
+   },
+   {
     "q": "Q714874",
     "name": "Harald Klak",
     "from": 819,
@@ -22717,8 +22796,8 @@
    {
     "q": "Q442876",
     "name": "Harthacnut I of Denmark",
-    "from": 917,
-    "to": 934,
+    "from": 910,
+    "to": 920,
     "article": "Harthacnut I of Denmark",
     "dynasty": "House of Knýtlinga"
    },
@@ -24228,19 +24307,19 @@
     "dynasty": null
    },
    {
-    "q": "Q10900291",
-    "name": "Liu Ji'en",
-    "from": 968,
-    "to": 968,
-    "article": "Liu Ji'en",
-    "dynasty": null
-   },
-   {
     "q": "Q842954",
     "name": "Liu Jiyuan",
     "from": 968,
     "to": 979,
     "article": "Liu Jiyuan",
+    "dynasty": null
+   },
+   {
+    "q": "Q10900291",
+    "name": "Liu Ji'en",
+    "from": 968,
+    "to": 968,
+    "article": "Liu Ji'en",
     "dynasty": null
    }
   ]
@@ -25352,20 +25431,20 @@
     "dynasty": null
    },
    {
-    "q": "Q541674",
-    "name": "Sten Sture the Younger",
-    "from": 1512,
-    "to": 1520,
-    "article": "Sten Sture the Younger",
-    "dynasty": null
-   },
-   {
     "q": "Q958817",
     "name": "Eric Trolle",
     "from": 1512,
     "to": 1512,
     "article": "Erik Trolle",
     "dynasty": "Trolle"
+   },
+   {
+    "q": "Q541674",
+    "name": "Sten Sture the Younger",
+    "from": 1512,
+    "to": 1520,
+    "article": "Sten Sture the Younger",
+    "dynasty": null
    },
    {
     "q": "Q154460",
@@ -25874,7 +25953,7 @@
     "from": 1610,
     "to": 1617,
     "article": "Louis XIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q737533",
@@ -25882,7 +25961,7 @@
     "from": 1617,
     "to": 1643,
     "article": "Louis XIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7742",
@@ -25890,7 +25969,7 @@
     "from": 1643,
     "to": 1715,
     "article": "Louis XIV",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7738",
@@ -25898,7 +25977,7 @@
     "from": 1715,
     "to": 1774,
     "article": "Louis XV",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7732",
@@ -25914,7 +25993,7 @@
     "from": 1793,
     "to": 1795,
     "article": "Louis XVII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7758",
@@ -26273,7 +26352,7 @@
     "from": 1610,
     "to": 1617,
     "article": "Louis XIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q737533",
@@ -26281,7 +26360,7 @@
     "from": 1617,
     "to": 1643,
     "article": "Louis XIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7742",
@@ -26289,7 +26368,7 @@
     "from": 1643,
     "to": 1715,
     "article": "Louis XIV",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7738",
@@ -26297,7 +26376,7 @@
     "from": 1715,
     "to": 1774,
     "article": "Louis XV",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7732",
@@ -26313,7 +26392,7 @@
     "from": 1793,
     "to": 1795,
     "article": "Louis XVII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q7758",
@@ -27104,18 +27183,18 @@
   ],
   "terms": [
    {
-    "q": "Q64952434",
-    "name": "Mubarak",
-    "from": 1011,
-    "to": 1018,
-    "article": null,
-    "dynasty": null
-   },
-   {
     "q": "Q64952512",
     "name": "Muzaffar",
     "from": 1011,
     "to": 1020,
+    "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q64952434",
+    "name": "Mubarak",
+    "from": 1011,
+    "to": 1018,
     "article": null,
     "dynasty": null
    },
@@ -27285,20 +27364,20 @@
     "dynasty": "Fregoso"
    },
    {
-    "q": "Q3876566",
-    "name": "Nicolò Guarco",
-    "from": 1378,
-    "to": 1383,
-    "article": "Nicolò Guarco",
-    "dynasty": "House of Guarco"
-   },
-   {
     "q": "Q1117895",
     "name": "Antoniotto Adorno",
     "from": 1378,
     "to": 1378,
     "article": "Antoniotto I Adorno",
     "dynasty": "Adorno family"
+   },
+   {
+    "q": "Q3876566",
+    "name": "Nicolò Guarco",
+    "from": 1378,
+    "to": 1383,
+    "article": "Nicolò Guarco",
+    "dynasty": "House of Guarco"
    },
    {
     "q": "Q3830408",
@@ -27381,6 +27460,14 @@
     "dynasty": "Fregoso"
    },
    {
+    "q": "Q1117895",
+    "name": "Antoniotto Adorno",
+    "from": 1394,
+    "to": 1396,
+    "article": "Antoniotto I Adorno",
+    "dynasty": "Adorno family"
+   },
+   {
     "q": "Q3619693",
     "name": "Antonio Guarco",
     "from": 1394,
@@ -27395,14 +27482,6 @@
     "to": 1394,
     "article": "Niccolo Zoagli",
     "dynasty": "House of Zoagli"
-   },
-   {
-    "q": "Q1117895",
-    "name": "Antoniotto Adorno",
-    "from": 1394,
-    "to": 1396,
-    "article": "Antoniotto I Adorno",
-    "dynasty": "Adorno family"
    },
    {
     "q": "Q3765242",
@@ -28964,19 +29043,19 @@
     "dynasty": "Spanish House of Habsburg"
    },
    {
-    "q": "Q613638",
-    "name": "Antonio Ibáñez de la Riva Herrera",
-    "from": 1693,
-    "to": 1695,
-    "article": "Antonio Ibáñez de la Riva Herrera",
-    "dynasty": null
-   },
-   {
     "q": "Q888204",
     "name": "Juan Manuel María de la Aurora, 8th duke of Escalona",
     "from": 1693,
     "to": 1693,
     "article": "Juan Manuel Fernández Pacheco, 8th Duke of Escalona",
+    "dynasty": null
+   },
+   {
+    "q": "Q613638",
+    "name": "Antonio Ibáñez de la Riva Herrera",
+    "from": 1693,
+    "to": 1695,
+    "article": "Antonio Ibáñez de la Riva Herrera",
     "dynasty": null
    },
    {
@@ -29050,20 +29129,20 @@
     "dynasty": "Seljuk dynasty"
    },
    {
-    "q": "Q387011",
-    "name": "Barkiyaruq",
-    "from": 1092,
-    "to": 1104,
-    "article": "Berkyaruq",
-    "dynasty": "Seljuk dynasty"
-   },
-   {
     "q": "Q1252100",
     "name": "Mahmud I of Great Seljuk",
     "from": 1092,
     "to": 1094,
     "article": "Mahmud I (Seljuk sultan)",
     "dynasty": null
+   },
+   {
+    "q": "Q387011",
+    "name": "Barkiyaruq",
+    "from": 1092,
+    "to": 1104,
+    "article": "Berkyaruq",
+    "dynasty": "Seljuk dynasty"
    },
    {
     "q": "Q1296751",
@@ -29098,20 +29177,20 @@
     "dynasty": "Seljuk dynasty"
    },
    {
-    "q": "Q3104911",
-    "name": "Daud I ibn Mahmud",
-    "from": 1131,
-    "to": 1132,
-    "article": "Dawud (Seljuk sultan)",
-    "dynasty": null
-   },
-   {
     "q": "Q981706",
     "name": "Ghiyath ad-Din Mas'ud",
     "from": 1131,
     "to": 1132,
     "article": "Ghiyath ad-Din Mas'ud",
     "dynasty": "Seljuk dynasty"
+   },
+   {
+    "q": "Q3104911",
+    "name": "Daud I ibn Mahmud",
+    "from": 1131,
+    "to": 1132,
+    "article": "Dawud (Seljuk sultan)",
+    "dynasty": null
    },
    {
     "q": "Q3530371",
@@ -30617,7 +30696,7 @@
     "from": 1401,
     "to": 1409,
     "article": "Martin I of Sicily",
-    "dynasty": "House of Barcelona"
+    "dynasty": "royal house of Aragon"
    },
    {
     "q": "Q332681",
@@ -31025,19 +31104,19 @@
     "dynasty": "House of Burgundy - Portugal"
    },
    {
-    "q": "Q1703679",
-    "name": "Theresa of Portugal",
-    "from": 1169,
-    "to": 1184,
-    "article": "Theresa of Portugal, Countess of Flanders",
-    "dynasty": "House of Burgundy - Portugal"
-   },
-   {
     "q": "Q1058544",
     "name": "Sancho I of Portugal",
     "from": 1169,
     "to": 1185,
     "article": "Sancho I of Portugal",
+    "dynasty": "House of Burgundy - Portugal"
+   },
+   {
+    "q": "Q1703679",
+    "name": "Theresa of Portugal",
+    "from": 1169,
+    "to": 1184,
+    "article": "Theresa of Portugal, Countess of Flanders",
     "dynasty": "House of Burgundy - Portugal"
    },
    {
@@ -31782,20 +31861,20 @@
     "dynasty": "Ayyubid dynasty"
    },
    {
-    "q": "Q327441",
-    "name": "Aybak",
-    "from": 1250,
-    "to": 1250,
-    "article": "Aybak",
-    "dynasty": "Bahri dynasty"
-   },
-   {
     "q": "Q309461",
     "name": "Al-Ashraf",
     "from": 1250,
     "to": 1254,
     "article": "Al-Ashraf Musa, Sultan of Egypt",
     "dynasty": "Ayyubid dynasty"
+   },
+   {
+    "q": "Q327441",
+    "name": "Aybak",
+    "from": 1250,
+    "to": 1250,
+    "article": "Aybak",
+    "dynasty": "Bahri dynasty"
    },
    {
     "q": "Q464920",
@@ -32267,20 +32346,20 @@
   ],
   "terms": [
    {
-    "q": "Q2323177",
-    "name": "Wouter I van Montfaucon",
-    "from": 1205,
-    "to": 1210,
-    "article": "Walter of Montbéliard",
-    "dynasty": "House of Montfaucon"
-   },
-   {
     "q": "Q552405",
     "name": "Hugh I of Cyprus",
     "from": 1205,
     "to": 1218,
     "article": "Hugh I of Cyprus",
     "dynasty": "House of Lusignan"
+   },
+   {
+    "q": "Q2323177",
+    "name": "Wouter I van Montfaucon",
+    "from": 1205,
+    "to": 1210,
+    "article": "Walter of Montbéliard",
+    "dynasty": null
    },
    {
     "q": "Q2087397",
@@ -33526,20 +33605,20 @@
   ],
   "terms": [
    {
+    "q": "Q279147",
+    "name": "Geoffrey I of Villehardouin",
+    "from": 1210,
+    "to": 1228,
+    "article": "Geoffrey I of Villehardouin",
+    "dynasty": "Villehardouin"
+   },
+   {
     "q": "Q314331",
     "name": "Charles II of Naples",
     "from": 1285,
     "to": 1289,
     "article": "Charles II of Naples",
     "dynasty": "Capetian House of Anjou"
-   },
-   {
-    "q": "Q1365386",
-    "name": "Philip I of Piedmont",
-    "from": 1301,
-    "to": 1307,
-    "article": "Philip I of Piedmont",
-    "dynasty": "House of Savoy-Acaia"
    },
    {
     "q": "Q2289061",
@@ -34104,19 +34183,19 @@
     "dynasty": null
    },
    {
-    "q": "Q7528875",
-    "name": "Sir Robert Wilmot-Horton, 3rd Baronet",
-    "from": 1831,
-    "to": 1837,
-    "article": "Robert Wilmot-Horton",
-    "dynasty": null
-   },
-   {
     "q": "Q16850621",
     "name": "John Wilson",
     "from": 1831,
     "to": 1831,
     "article": "John Wilson (British Army officer, died 1856)",
+    "dynasty": null
+   },
+   {
+    "q": "Q7528875",
+    "name": "Sir Robert Wilmot-Horton, 3rd Baronet",
+    "from": 1831,
+    "to": 1837,
+    "article": "Robert Wilmot-Horton",
     "dynasty": null
    },
    {
@@ -34136,6 +34215,14 @@
     "dynasty": null
    },
    {
+    "q": "Q3161065",
+    "name": "James Emerson Tennent",
+    "from": 1847,
+    "to": 1847,
+    "article": "James Emerson Tennent",
+    "dynasty": null
+   },
+   {
     "q": "Q5537519",
     "name": "George Byng, 7th Viscount Torrington",
     "from": 1847,
@@ -34144,11 +34231,11 @@
     "dynasty": null
    },
    {
-    "q": "Q3161065",
-    "name": "James Emerson Tennent",
-    "from": 1847,
-    "to": 1847,
-    "article": "James Emerson Tennent",
+    "q": "Q16826323",
+    "name": "Charles Justin MacCarthy",
+    "from": 1850,
+    "to": 1850,
+    "article": "Charles Justin MacCarthy",
     "dynasty": null
    },
    {
@@ -34160,22 +34247,6 @@
     "dynasty": null
    },
    {
-    "q": "Q16826323",
-    "name": "Charles Justin MacCarthy",
-    "from": 1850,
-    "to": 1850,
-    "article": "Charles Justin MacCarthy",
-    "dynasty": null
-   },
-   {
-    "q": "Q16826323",
-    "name": "Charles Justin MacCarthy",
-    "from": 1855,
-    "to": 1855,
-    "article": "Charles Justin MacCarthy",
-    "dynasty": null
-   },
-   {
     "q": "Q3132799",
     "name": "Henry George Ward",
     "from": 1855,
@@ -34184,11 +34255,11 @@
     "dynasty": null
    },
    {
-    "q": "Q14919646",
-    "name": "Charles Edmund Wilkinson",
-    "from": 1860,
-    "to": 1860,
-    "article": "Charles Edmund Wilkinson",
+    "q": "Q16826323",
+    "name": "Charles Justin MacCarthy",
+    "from": 1855,
+    "to": 1855,
+    "article": "Charles Justin MacCarthy",
     "dynasty": null
    },
    {
@@ -34208,6 +34279,14 @@
     "dynasty": null
    },
    {
+    "q": "Q14919646",
+    "name": "Charles Edmund Wilkinson",
+    "from": 1860,
+    "to": 1860,
+    "article": "Charles Edmund Wilkinson",
+    "dynasty": null
+   },
+   {
     "q": "Q7701976",
     "name": "Terence O'Brien",
     "from": 1863,
@@ -34224,19 +34303,19 @@
     "dynasty": null
    },
    {
-    "q": "Q5729371",
-    "name": "Henry Turner Irving",
-    "from": 1872,
-    "to": 1872,
-    "article": "Henry Turner Irving",
-    "dynasty": null
-   },
-   {
     "q": "Q20823179",
     "name": "William Henry Gregory",
     "from": 1872,
     "to": 1877,
     "article": "William Henry Gregory",
+    "dynasty": null
+   },
+   {
+    "q": "Q5729371",
+    "name": "Henry Turner Irving",
+    "from": 1872,
+    "to": 1872,
+    "article": "Henry Turner Irving",
     "dynasty": null
    },
    {
@@ -34248,19 +34327,19 @@
     "dynasty": null
    },
    {
-    "q": "Q16198636",
-    "name": "John Douglas",
-    "from": 1883,
-    "to": 1883,
-    "article": "John Douglas (colonial administrator)",
-    "dynasty": null
-   },
-   {
     "q": "Q335510",
     "name": "Arthur Hamilton-Gordon, 1st Baron Stanmore",
     "from": 1883,
     "to": 1890,
     "article": "Arthur Hamilton-Gordon, 1st Baron Stanmore",
+    "dynasty": null
+   },
+   {
+    "q": "Q16198636",
+    "name": "John Douglas",
+    "from": 1883,
+    "to": 1883,
+    "article": "John Douglas (colonial administrator)",
     "dynasty": null
    },
    {
@@ -34521,7 +34600,7 @@
    },
    {
     "q": "Q1538702",
-    "name": "Gotabaya Rajapaksa",
+    "name": "Gotabhaya Rajapaksa",
     "from": 2019,
     "to": 2022,
     "article": "Gotabaya Rajapaksa",
@@ -35365,20 +35444,20 @@
     "dynasty": "Ayyubid dynasty"
    },
    {
-    "q": "Q327441",
-    "name": "Aybak",
-    "from": 1250,
-    "to": 1250,
-    "article": "Aybak",
-    "dynasty": "Bahri dynasty"
-   },
-   {
     "q": "Q309461",
     "name": "Al-Ashraf",
     "from": 1250,
     "to": 1254,
     "article": "Al-Ashraf Musa, Sultan of Egypt",
     "dynasty": "Ayyubid dynasty"
+   },
+   {
+    "q": "Q327441",
+    "name": "Aybak",
+    "from": 1250,
+    "to": 1250,
+    "article": "Aybak",
+    "dynasty": "Bahri dynasty"
    },
    {
     "q": "Q464920",
@@ -35939,19 +36018,19 @@
     "dynasty": "Marinid dynasty"
    },
    {
-    "q": "Q953268",
-    "name": "Muhammad ben Yaqub",
-    "from": 1358,
-    "to": 1358,
-    "article": "Muhammad II ibn Faris",
-    "dynasty": "Marinid dynasty"
-   },
-   {
     "q": "Q16146095",
     "name": "Abu Bakr ibn Faris",
     "from": 1358,
     "to": 1359,
     "article": "Abu Bakr ibn Faris",
+    "dynasty": "Marinid dynasty"
+   },
+   {
+    "q": "Q953268",
+    "name": "Muhammad ben Yaqub",
+    "from": 1358,
+    "to": 1358,
+    "article": "Muhammad II ibn Faris",
     "dynasty": "Marinid dynasty"
    },
    {
@@ -36011,19 +36090,19 @@
     "dynasty": "Marinid dynasty"
    },
    {
-    "q": "Q16873118",
-    "name": "Abu Zayyan Muhammad V ibn Ali",
-    "from": 1386,
-    "to": 1387,
-    "article": "Muhammad ibn Ahmad al-Wathiq",
-    "dynasty": "Marinid dynasty"
-   },
-   {
     "q": "Q16142990",
     "name": "Abu Zayyan Muhammad IV",
     "from": 1386,
     "to": 1386,
     "article": null,
+    "dynasty": "Marinid dynasty"
+   },
+   {
+    "q": "Q16873118",
+    "name": "Abu Zayyan Muhammad V ibn Ali",
+    "from": 1386,
+    "to": 1387,
+    "article": "Muhammad ibn Ahmad al-Wathiq",
     "dynasty": "Marinid dynasty"
    },
    {
@@ -36879,19 +36958,19 @@
     "dynasty": "Zagwe dynasty"
    },
    {
-    "q": "Q717778",
-    "name": "Kedus Harbe",
-    "from": 1172,
-    "to": 1172,
-    "article": "Kedus Harbe",
-    "dynasty": "Zagwe dynasty"
-   },
-   {
     "q": "Q471332",
     "name": "Gebre Mesqel Lalibela",
     "from": 1172,
     "to": 1212,
     "article": "Gebre Meskel Lalibela",
+    "dynasty": "Zagwe dynasty"
+   },
+   {
+    "q": "Q717778",
+    "name": "Kedus Harbe",
+    "from": 1172,
+    "to": 1172,
+    "article": "Kedus Harbe",
     "dynasty": "Zagwe dynasty"
    },
    {
@@ -37079,19 +37158,19 @@
     "dynasty": "House of Solomon"
    },
    {
-    "q": "Q324688",
-    "name": "Na'od",
-    "from": 1494,
-    "to": 1508,
-    "article": "Na'od",
-    "dynasty": "House of Solomon"
-   },
-   {
     "q": "Q460332",
     "name": "Amda Seyon II",
     "from": 1494,
     "to": 1494,
     "article": "Amda Seyon II",
+    "dynasty": "House of Solomon"
+   },
+   {
+    "q": "Q324688",
+    "name": "Na'od",
+    "from": 1494,
+    "to": 1508,
+    "article": "Na'od",
     "dynasty": "House of Solomon"
    },
    {
@@ -37239,19 +37318,19 @@
     "dynasty": "House of Solomon"
    },
    {
-    "q": "Q881197",
-    "name": "Yohannes II",
-    "from": 1769,
-    "to": 1769,
-    "article": "Yohannes II",
-    "dynasty": "House of Solomon"
-   },
-   {
     "q": "Q343723",
     "name": "Tekle Haymanot II",
     "from": 1769,
     "to": 1777,
     "article": "Tekle Haymanot II",
+    "dynasty": "House of Solomon"
+   },
+   {
+    "q": "Q881197",
+    "name": "Yohannes II",
+    "from": 1769,
+    "to": 1769,
+    "article": "Yohannes II",
     "dynasty": "House of Solomon"
    },
    {
@@ -37351,6 +37430,14 @@
     "dynasty": "House of Solomon"
    },
    {
+    "q": "Q343733",
+    "name": "Demetros",
+    "from": 1799,
+    "to": 1800,
+    "article": "Demetros",
+    "dynasty": null
+   },
+   {
     "q": "Q717219",
     "name": "Salomon III",
     "from": 1799,
@@ -37361,8 +37448,8 @@
    {
     "q": "Q343733",
     "name": "Demetros",
-    "from": 1799,
-    "to": 1800,
+    "from": 1800,
+    "to": 1801,
     "article": "Demetros",
     "dynasty": null
    },
@@ -37373,14 +37460,6 @@
     "to": 1800,
     "article": "Tekle Giyorgis I",
     "dynasty": "House of Solomon"
-   },
-   {
-    "q": "Q343733",
-    "name": "Demetros",
-    "from": 1800,
-    "to": 1801,
-    "article": "Demetros",
-    "dynasty": null
    },
    {
     "q": "Q733750",
@@ -37512,7 +37591,7 @@
    },
    {
     "q": "Q244748",
-    "name": "Menilek II",
+    "name": "Menelik II of Ethiopia",
     "from": 1889,
     "to": 1913,
     "article": "Menelik II",
@@ -39781,7 +39860,7 @@
     "from": 1316,
     "to": 1335,
     "article": "Abu Sa'id Bahadur Khan",
-    "dynasty": "Ilkhanids"
+    "dynasty": "Ilkhanate"
    },
    {
     "q": "Q698603",
@@ -39886,6 +39965,14 @@
     "dynasty": null
    },
    {
+    "q": "Q117017",
+    "name": "Josef Munzinger",
+    "from": 1848,
+    "to": 1855,
+    "article": "Josef Munzinger",
+    "dynasty": null
+   },
+   {
     "q": "Q558011",
     "name": "Ulrich Ochsenbein",
     "from": 1848,
@@ -39907,14 +39994,6 @@
     "from": 1848,
     "to": 1857,
     "article": "Stefano Franscini",
-    "dynasty": null
-   },
-   {
-    "q": "Q117017",
-    "name": "Josef Munzinger",
-    "from": 1848,
-    "to": 1855,
-    "article": "Josef Munzinger",
     "dynasty": null
    },
    {
@@ -39974,19 +40053,19 @@
     "dynasty": null
    },
    {
-    "q": "Q662013",
-    "name": "Josef Martin Knüsel",
-    "from": 1855,
-    "to": 1875,
-    "article": "Josef Martin Knüsel",
-    "dynasty": null
-   },
-   {
     "q": "Q116978",
     "name": "Constant Fornerod",
     "from": 1855,
     "to": 1867,
     "article": "Constant Fornerod",
+    "dynasty": null
+   },
+   {
+    "q": "Q662013",
+    "name": "Josef Martin Knüsel",
+    "from": 1855,
+    "to": 1875,
+    "article": "Josef Martin Knüsel",
     "dynasty": null
    },
    {
@@ -40798,19 +40877,19 @@
     "dynasty": null
    },
    {
-    "q": "Q532343",
-    "name": "Philipp Etter",
-    "from": 1934,
-    "to": 1959,
-    "article": "Philipp Etter",
-    "dynasty": null
-   },
-   {
     "q": "Q118266",
     "name": "Johannes Baumann",
     "from": 1934,
     "to": 1940,
     "article": "Johannes Baumann",
+    "dynasty": null
+   },
+   {
+    "q": "Q532343",
+    "name": "Philipp Etter",
+    "from": 1934,
+    "to": 1959,
+    "article": "Philipp Etter",
     "dynasty": null
    },
    {
@@ -41070,19 +41149,19 @@
     "dynasty": null
    },
    {
-    "q": "Q115622",
-    "name": "Willy Spühler",
-    "from": 1959,
-    "to": 1970,
-    "article": "Willy Spühler",
-    "dynasty": null
-   },
-   {
     "q": "Q115548",
     "name": "Hans-Peter Tschudi",
     "from": 1959,
     "to": 1973,
     "article": "Hans-Peter Tschudi",
+    "dynasty": null
+   },
+   {
+    "q": "Q115622",
+    "name": "Willy Spühler",
+    "from": 1959,
+    "to": 1970,
+    "article": "Willy Spühler",
     "dynasty": null
    },
    {
@@ -41622,14 +41701,6 @@
     "dynasty": null
    },
    {
-    "q": "Q123857",
-    "name": "Christoph Blocher",
-    "from": 2003,
-    "to": 2007,
-    "article": "Christoph Blocher",
-    "dynasty": null
-   },
-   {
     "q": "Q122275",
     "name": "Hans-Rudolf Merz",
     "from": 2003,
@@ -41646,6 +41717,14 @@
     "dynasty": null
    },
    {
+    "q": "Q123857",
+    "name": "Christoph Blocher",
+    "from": 2003,
+    "to": 2007,
+    "article": "Christoph Blocher",
+    "dynasty": null
+   },
+   {
     "q": "Q115513",
     "name": "Pascal Couchepin",
     "from": 2003,
@@ -41654,19 +41733,19 @@
     "dynasty": null
    },
    {
-    "q": "Q123857",
-    "name": "Christoph Blocher",
-    "from": 2004,
-    "to": 2007,
-    "article": "Christoph Blocher",
-    "dynasty": null
-   },
-   {
     "q": "Q122275",
     "name": "Hans-Rudolf Merz",
     "from": 2004,
     "to": 2010,
     "article": "Hans-Rudolf Merz",
+    "dynasty": null
+   },
+   {
+    "q": "Q123857",
+    "name": "Christoph Blocher",
+    "from": 2004,
+    "to": 2007,
+    "article": "Christoph Blocher",
     "dynasty": null
    },
    {
@@ -42195,19 +42274,19 @@
     "dynasty": "Borjigin"
    },
    {
-    "q": "Q1341161",
-    "name": "Baraq",
-    "from": 1266,
-    "to": 1271,
-    "article": "Ghiyas-ud-din Baraq",
-    "dynasty": "Genghisid"
-   },
-   {
     "q": "Q2681594",
     "name": "Mubarak Shah",
     "from": 1266,
     "to": 1266,
     "article": "Mubarak Shah (Chagatai Khan)",
+    "dynasty": "Genghisid"
+   },
+   {
+    "q": "Q1341161",
+    "name": "Baraq",
+    "from": 1266,
+    "to": 1271,
+    "article": "Ghiyas-ud-din Baraq",
     "dynasty": "Genghisid"
    },
    {
@@ -42634,20 +42713,20 @@
     "dynasty": "Genghisid"
    },
    {
-    "q": "Q8052564",
-    "name": "Yeremferden",
-    "from": 1414,
-    "to": 1415,
-    "article": "Yeremferden",
-    "dynasty": "Genghisid"
-   },
-   {
     "q": "Q4219583",
     "name": "Kerimberdi",
     "from": 1414,
     "to": 1414,
     "article": "Karim Berdi",
     "dynasty": "Джучиды"
+   },
+   {
+    "q": "Q8052564",
+    "name": "Yeremferden",
+    "from": 1414,
+    "to": 1415,
+    "article": "Yeremferden",
+    "dynasty": "Genghisid"
    },
    {
     "q": "Q8052564",
@@ -43389,20 +43468,20 @@
     "dynasty": "Aryacakravarti dynasty"
    },
    {
-    "q": "Q12980139",
-    "name": "Kasi Nayinar Pararacacekaran",
-    "from": 1565,
-    "to": 1570,
-    "article": "Kasi Nayinar Pararacacekaran",
-    "dynasty": "Aryacakravarti dynasty"
-   },
-   {
     "q": "Q7168974",
     "name": "Periyapillai",
     "from": 1565,
     "to": 1582,
     "article": "Periyapillai",
     "dynasty": null
+   },
+   {
+    "q": "Q12980139",
+    "name": "Kasi Nayinar Pararacacekaran",
+    "from": 1565,
+    "to": 1570,
+    "article": "Kasi Nayinar Pararacacekaran",
+    "dynasty": "Aryacakravarti dynasty"
    },
    {
     "q": "Q7262545",
@@ -44108,20 +44187,20 @@
     "dynasty": "House of Mușat"
    },
    {
-    "q": "Q1040364",
-    "name": "Petru III of Moldavia",
-    "from": 1448,
-    "to": 1448,
-    "article": "Peter III of Moldavia",
-    "dynasty": "House of Mușat"
-   },
-   {
     "q": "Q2382759",
     "name": "Ciubăr Vodă",
     "from": 1448,
     "to": 1449,
     "article": "Ciubăr Vodă",
     "dynasty": null
+   },
+   {
+    "q": "Q1040364",
+    "name": "Petru III of Moldavia",
+    "from": 1448,
+    "to": 1448,
+    "article": "Peter III of Moldavia",
+    "dynasty": "House of Mușat"
    },
    {
     "q": "Q926509",
@@ -44164,20 +44243,20 @@
     "dynasty": "House of Mușat"
    },
    {
-    "q": "Q926509",
-    "name": "Alexăndrel of Moldavia",
-    "from": 1455,
-    "to": 1455,
-    "article": "Alexăndrel of Moldavia",
-    "dynasty": null
-   },
-   {
     "q": "Q649065",
     "name": "Peter Aaron",
     "from": 1455,
     "to": 1457,
     "article": "Peter Aaron",
     "dynasty": "House of Mușat"
+   },
+   {
+    "q": "Q926509",
+    "name": "Alexăndrel of Moldavia",
+    "from": 1455,
+    "to": 1455,
+    "article": "Alexăndrel of Moldavia",
+    "dynasty": null
    },
    {
     "q": "Q218134",
@@ -44268,20 +44347,20 @@
     "dynasty": "House of Mușat"
    },
    {
-    "q": "Q1060836",
-    "name": "Alexandru Lăpușneanu",
-    "from": 1552,
-    "to": 1561,
-    "article": "Alexandru Lăpușneanu",
-    "dynasty": "House of Mușat"
-   },
-   {
     "q": "Q543680",
     "name": "Ioan Joldea",
     "from": 1552,
     "to": 1552,
     "article": "Ioan Joldea",
     "dynasty": null
+   },
+   {
+    "q": "Q1060836",
+    "name": "Alexandru Lăpușneanu",
+    "from": 1552,
+    "to": 1561,
+    "article": "Alexandru Lăpușneanu",
+    "dynasty": "House of Mușat"
    },
    {
     "q": "Q1060091",
@@ -44388,6 +44467,14 @@
     "dynasty": "House of Mușat"
    },
    {
+    "q": "Q612872",
+    "name": "Alexander III the Bad",
+    "from": 1592,
+    "to": 1592,
+    "article": "Alexander III the Bad",
+    "dynasty": "House of Mușat"
+   },
+   {
     "q": "Q912140",
     "name": "Peter the Cossack",
     "from": 1592,
@@ -44404,14 +44491,6 @@
     "dynasty": "House of Mușat"
    },
    {
-    "q": "Q612872",
-    "name": "Alexander III the Bad",
-    "from": 1592,
-    "to": 1592,
-    "article": "Alexander III the Bad",
-    "dynasty": "House of Mușat"
-   },
-   {
     "q": "Q12348519",
     "name": "György Borbély",
     "from": 1595,
@@ -44420,20 +44499,20 @@
     "dynasty": null
    },
    {
-    "q": "Q1194935",
-    "name": "Ștefan Răzvan",
-    "from": 1595,
-    "to": 1595,
-    "article": "Ștefan Răzvan",
-    "dynasty": "House of Drăculești"
-   },
-   {
     "q": "Q666499",
     "name": "Ieremia Movilă",
     "from": 1595,
     "to": 1600,
     "article": "Ieremia Movilă",
     "dynasty": "House of Mohyła"
+   },
+   {
+    "q": "Q1194935",
+    "name": "Ștefan Răzvan",
+    "from": 1595,
+    "to": 1595,
+    "article": "Ștefan Răzvan",
+    "dynasty": "House of Drăculești"
    },
    {
     "q": "Q118755",
@@ -44564,20 +44643,20 @@
     "dynasty": "House of Mușat"
    },
    {
-    "q": "Q2657012",
-    "name": "Moise Movilă",
-    "from": 1633,
-    "to": 1634,
-    "article": "Moise Movilă",
-    "dynasty": "House of Mohyła"
-   },
-   {
     "q": "Q633648",
     "name": "Miron Barnovschi-Movilă",
     "from": 1633,
     "to": 1633,
     "article": "Miron Barnovschi-Movilă",
     "dynasty": null
+   },
+   {
+    "q": "Q2657012",
+    "name": "Moise Movilă",
+    "from": 1633,
+    "to": 1634,
+    "article": "Moise Movilă",
+    "dynasty": "House of Mohyła"
    },
    {
     "q": "Q220653",
@@ -44673,7 +44752,7 @@
     "from": 1673,
     "to": 1673,
     "article": "Dumitrașcu Cantacuzino",
-    "dynasty": null
+    "dynasty": "House of Cantacuzino"
    },
    {
     "q": "Q358562",
@@ -44681,7 +44760,7 @@
     "from": 1674,
     "to": 1675,
     "article": "Dumitrașcu Cantacuzino",
-    "dynasty": null
+    "dynasty": "House of Cantacuzino"
    },
    {
     "q": "Q541714",
@@ -44713,7 +44792,7 @@
     "from": 1684,
     "to": 1685,
     "article": "Dumitrașcu Cantacuzino",
-    "dynasty": null
+    "dynasty": "House of Cantacuzino"
    },
    {
     "q": "Q159933",
@@ -45036,6 +45115,14 @@
     "dynasty": null
    },
    {
+    "q": "Q2976924",
+    "name": "Scarlat Callimachi",
+    "from": 1806,
+    "to": 1806,
+    "article": "Scarlat Callimachi (hospodar)",
+    "dynasty": "Callimachi family"
+   },
+   {
     "q": "Q2833904",
     "name": "Alexander Mourousis",
     "from": 1806,
@@ -45052,19 +45139,11 @@
     "dynasty": "Rosetti family"
    },
    {
-    "q": "Q2976924",
-    "name": "Scarlat Callimachi",
-    "from": 1806,
-    "to": 1806,
-    "article": "Scarlat Callimachi (hospodar)",
-    "dynasty": "Callimachi family"
-   },
-   {
-    "q": "Q640117",
-    "name": "Veniamin Costache",
+    "q": "Q2263877",
+    "name": "Alexander Hangerli",
     "from": 1807,
-    "to": 1812,
-    "article": null,
+    "to": 1807,
+    "article": "Alexander Hangerli",
     "dynasty": null
    },
    {
@@ -45076,11 +45155,11 @@
     "dynasty": "Callimachi family"
    },
    {
-    "q": "Q2263877",
-    "name": "Alexander Hangerli",
+    "q": "Q640117",
+    "name": "Veniamin Costache",
     "from": 1807,
-    "to": 1807,
-    "article": "Alexander Hangerli",
+    "to": 1812,
+    "article": null,
     "dynasty": null
    },
    {
@@ -45185,7 +45264,7 @@
     "from": 1859,
     "to": 1862,
     "article": "Alexandru Ioan Cuza",
-    "dynasty": null
+    "dynasty": "Cuza family"
    }
   ]
  },
@@ -45735,19 +45814,19 @@
     "dynasty": null
    },
    {
-    "q": "Q3515575",
-    "name": "Tarabya of Ava",
-    "from": 1400,
-    "to": 1400,
-    "article": "Tarabya of Ava",
-    "dynasty": null
-   },
-   {
     "q": "Q3315520",
     "name": "Minkhaung I",
     "from": 1400,
     "to": 1422,
     "article": "Minkhaung I",
+    "dynasty": null
+   },
+   {
+    "q": "Q3515575",
+    "name": "Tarabya of Ava",
+    "from": 1400,
+    "to": 1400,
+    "article": "Tarabya of Ava",
     "dynasty": null
    },
    {
@@ -48456,19 +48535,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2720222",
-    "name": "Álvaro VI of Kongo",
-    "from": 1636,
-    "to": 1641,
-    "article": "Álvaro VI of Kongo",
-    "dynasty": null
-   },
-   {
     "q": "Q2840574",
     "name": "Álvaro V of Kongo",
     "from": 1636,
     "to": 1636,
     "article": "Álvaro V of Kongo",
+    "dynasty": null
+   },
+   {
+    "q": "Q2720222",
+    "name": "Álvaro VI of Kongo",
+    "from": 1636,
+    "to": 1641,
+    "article": "Álvaro VI of Kongo",
     "dynasty": null
    },
    {
@@ -48488,20 +48567,20 @@
     "dynasty": null
    },
    {
-    "q": "Q2839848",
-    "name": "Afonso II of Kongo and Nkondo",
-    "from": 1665,
-    "to": 1665,
-    "article": "Afonso II of Kongo and Nkondo",
-    "dynasty": "Kimpanzu"
-   },
-   {
     "q": "Q2840577",
     "name": "Álvaro VII of Kongo",
     "from": 1665,
     "to": 1666,
     "article": "Álvaro VII of Kongo",
     "dynasty": "Kinlaza"
+   },
+   {
+    "q": "Q2839848",
+    "name": "Afonso II of Kongo and Nkondo",
+    "from": 1665,
+    "to": 1665,
+    "article": "Afonso II of Kongo and Nkondo",
+    "dynasty": "Kimpanzu"
    },
    {
     "q": "Q2840575",
@@ -48895,20 +48974,20 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2623643",
-    "name": "İslâm I Giray",
-    "from": 1532,
-    "to": 1532,
-    "article": "İslâm I Giray",
-    "dynasty": null
-   },
-   {
     "q": "Q559150",
     "name": "Sahib I Giray",
     "from": 1532,
     "to": 1551,
     "article": "Sahib I Giray",
     "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q2623643",
+    "name": "İslâm I Giray",
+    "from": 1532,
+    "to": 1532,
+    "article": "İslâm I Giray",
+    "dynasty": null
    },
    {
     "q": "Q735719",
@@ -48927,19 +49006,19 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2623661",
-    "name": "İslâm II Giray",
-    "from": 1584,
-    "to": 1588,
-    "article": "İslâm II Giray",
-    "dynasty": "Giray dynasty"
-   },
-   {
     "q": "Q2386294",
     "name": "Saadet II Giray",
     "from": 1584,
     "to": 1584,
     "article": "Saadet II Giray",
+    "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q2623661",
+    "name": "İslâm II Giray",
+    "from": 1584,
+    "to": 1588,
+    "article": "İslâm II Giray",
     "dynasty": "Giray dynasty"
    },
    {
@@ -48951,19 +49030,19 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2634791",
-    "name": "Fetih I Giray",
-    "from": 1596,
-    "to": 1596,
-    "article": "Fetih I Giray",
-    "dynasty": "Giray dynasty"
-   },
-   {
     "q": "Q2416256",
     "name": "Ğazı II Giray",
     "from": 1596,
     "to": 1607,
     "article": "Ğazı II Giray",
+    "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q2634791",
+    "name": "Fetih I Giray",
+    "from": 1596,
+    "to": 1596,
+    "article": "Fetih I Giray",
     "dynasty": "Giray dynasty"
    },
    {
@@ -48999,19 +49078,19 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q12171354",
-    "name": "Shahin Giray",
-    "from": 1623,
-    "to": 1627,
-    "article": "Şahin Giray (prince)",
-    "dynasty": "Giray dynasty"
-   },
-   {
     "q": "Q2989523",
     "name": "Mehmed III Giray",
     "from": 1623,
     "to": 1627,
     "article": "Mehmed III Giray",
+    "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q12171354",
+    "name": "Shahin Giray",
+    "from": 1623,
+    "to": 1627,
+    "article": "Şahin Giray (prince)",
     "dynasty": "Giray dynasty"
    },
    {
@@ -49175,19 +49254,19 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2618355",
-    "name": "Saadet IV Giray",
-    "from": 1717,
-    "to": 1724,
-    "article": "Saadet IV Giray",
-    "dynasty": "Giray dynasty"
-   },
-   {
     "q": "Q2345724",
     "name": "Devlet III Giray",
     "from": 1717,
     "to": 1717,
     "article": "Devlet III Giray",
+    "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q2618355",
+    "name": "Saadet IV Giray",
+    "from": 1717,
+    "to": 1724,
+    "article": "Saadet IV Giray",
     "dynasty": "Giray dynasty"
    },
    {
@@ -49303,14 +49382,6 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2618378",
-    "name": "Selim III Giray",
-    "from": 1770,
-    "to": 1771,
-    "article": "Selim III Giray",
-    "dynasty": "Giray dynasty"
-   },
-   {
     "q": "Q610759",
     "name": "Qaplan II Giray",
     "from": 1770,
@@ -49319,11 +49390,11 @@
     "dynasty": "Giray dynasty"
    },
    {
-    "q": "Q2345655",
-    "name": "Maqsud Giray",
-    "from": 1771,
-    "to": 1773,
-    "article": null,
+    "q": "Q2618378",
+    "name": "Selim III Giray",
+    "from": 1770,
+    "to": 1771,
+    "article": "Selim III Giray",
     "dynasty": "Giray dynasty"
    },
    {
@@ -49332,6 +49403,14 @@
     "from": 1771,
     "to": 1775,
     "article": "Sahib II Giray",
+    "dynasty": "Giray dynasty"
+   },
+   {
+    "q": "Q2345655",
+    "name": "Maqsud Giray",
+    "from": 1771,
+    "to": 1773,
+    "article": null,
     "dynasty": "Giray dynasty"
    },
    {
@@ -49513,7 +49592,7 @@
     "name": "George IX of Kartli",
     "from": 1526,
     "to": 1534,
-    "article": "George IX of Kartli",
+    "article": "George IX",
     "dynasty": "Bagrationi dynasty"
    },
    {
@@ -49906,19 +49985,19 @@
     "dynasty": "Wattasid dynasty"
    },
    {
-    "q": "Q997320",
-    "name": "Ali Abu Hassun",
-    "from": 1526,
-    "to": 1526,
-    "article": "Ali Abu Hassun",
-    "dynasty": "Wattasid dynasty"
-   },
-   {
     "q": "Q335546",
     "name": "Abu al-Abbas Ahmad ibn Muhammad",
     "from": 1526,
     "to": 1545,
     "article": "Abu al-Abbas Ahmad ibn Muhammad",
+    "dynasty": "Wattasid dynasty"
+   },
+   {
+    "q": "Q997320",
+    "name": "Ali Abu Hassun",
+    "from": 1526,
+    "to": 1526,
+    "article": "Ali Abu Hassun",
     "dynasty": "Wattasid dynasty"
    },
    {
@@ -49969,19 +50048,19 @@
     "dynasty": null
    },
    {
-    "q": "Q5984420",
-    "name": "Ibrahim Adil Shah I",
-    "from": 1534,
-    "to": 1558,
-    "article": "Ibrahim Adil Shah I",
-    "dynasty": null
-   },
-   {
     "q": "Q6744313",
     "name": "Mallu Adil Shah",
     "from": 1534,
     "to": 1534,
     "article": "Mallu Adil Shah",
+    "dynasty": null
+   },
+   {
+    "q": "Q5984420",
+    "name": "Ibrahim Adil Shah I",
+    "from": 1534,
+    "to": 1558,
+    "article": "Ibrahim Adil Shah I",
     "dynasty": null
    },
    {
@@ -50833,19 +50912,19 @@
     "dynasty": null
    },
    {
-    "q": "Q203708",
-    "name": "Manuel Azaña",
-    "from": 1936,
-    "to": 1939,
-    "article": "Manuel Azaña",
-    "dynasty": null
-   },
-   {
     "q": "Q518982",
     "name": "Diego Martínez Barrio",
     "from": 1936,
     "to": 1936,
     "article": "Diego Martínez Barrio",
+    "dynasty": null
+   },
+   {
+    "q": "Q203708",
+    "name": "Manuel Azaña",
+    "from": 1936,
+    "to": 1939,
+    "article": "Manuel Azaña",
     "dynasty": null
    },
    {
@@ -51436,19 +51515,19 @@
     "dynasty": "Mughal dynasty"
    },
    {
-    "q": "Q6932430",
-    "name": "Azam Shah",
-    "from": 1707,
-    "to": 1707,
-    "article": "Muhammad Azam Shah",
-    "dynasty": "Mughal dynasty"
-   },
-   {
     "q": "Q544228",
     "name": "Bahadur Shah I",
     "from": 1707,
     "to": 1712,
     "article": "Bahadur Shah I",
+    "dynasty": "Mughal dynasty"
+   },
+   {
+    "q": "Q6932430",
+    "name": "Azam Shah",
+    "from": 1707,
+    "to": 1707,
+    "article": "Muhammad Azam Shah",
     "dynasty": "Mughal dynasty"
    },
    {
@@ -51524,20 +51603,20 @@
     "dynasty": "Mughal dynasty"
    },
    {
-    "q": "Q6123062",
-    "name": "Jahan Shah IV",
-    "from": 1788,
-    "to": 1788,
-    "article": "Jahan Shah (Mughal Emperor)",
-    "dynasty": "Timurid dynasty"
-   },
-   {
     "q": "Q719449",
     "name": "Shah Alam II",
     "from": 1788,
     "to": 1806,
     "article": "Shah Alam II",
     "dynasty": "Mughal dynasty"
+   },
+   {
+    "q": "Q6123062",
+    "name": "Jahan Shah IV",
+    "from": 1788,
+    "to": 1788,
+    "article": "Jahan Shah (Mughal Emperor)",
+    "dynasty": "Timurid dynasty"
    },
    {
     "q": "Q2091579",
@@ -51603,6 +51682,14 @@
     "dynasty": "Mạc dynasty"
    },
    {
+    "q": "Q1033816",
+    "name": "Mạc Toàn",
+    "from": 1592,
+    "to": 1593,
+    "article": "Mạc Toàn",
+    "dynasty": "Mạc dynasty"
+   },
+   {
     "q": "Q7212412",
     "name": "Mạc Kính Chỉ",
     "from": 1592,
@@ -51616,14 +51703,6 @@
     "from": 1592,
     "to": 1625,
     "article": "Mạc Kính Cung",
-    "dynasty": "Mạc dynasty"
-   },
-   {
-    "q": "Q1033816",
-    "name": "Mạc Toàn",
-    "from": 1592,
-    "to": 1593,
-    "article": "Mạc Toàn",
     "dynasty": "Mạc dynasty"
    },
    {
@@ -51674,20 +51753,20 @@
     "dynasty": "Rurikids"
    },
    {
-    "q": "Q441555",
-    "name": "Irina Godunova",
-    "from": 1598,
-    "to": 1598,
-    "article": "Irina Godunova",
-    "dynasty": "Rurikids"
-   },
-   {
     "q": "Q170172",
     "name": "Boris Godunov",
     "from": 1598,
     "to": 1605,
     "article": "Boris Godunov",
     "dynasty": "Godunov"
+   },
+   {
+    "q": "Q441555",
+    "name": "Irina Godunova",
+    "from": 1598,
+    "to": 1598,
+    "article": "Irina Godunova",
+    "dynasty": "Rurikids"
    },
    {
     "q": "Q206459",
@@ -51738,19 +51817,19 @@
     "dynasty": "House of Romanov"
    },
    {
-    "q": "Q183698",
-    "name": "Ivan V of Russia",
-    "from": 1682,
-    "to": 1696,
-    "article": "Ivan V of Russia",
-    "dynasty": "House of Romanov"
-   },
-   {
     "q": "Q8479",
     "name": "Peter the Great",
     "from": 1682,
     "to": 1721,
     "article": "Peter the Great",
+    "dynasty": "House of Romanov"
+   },
+   {
+    "q": "Q183698",
+    "name": "Ivan V of Russia",
+    "from": 1682,
+    "to": 1696,
+    "article": "Ivan V of Russia",
     "dynasty": "House of Romanov"
    }
   ]
@@ -51793,14 +51872,6 @@
     "dynasty": "Saadi dynasty"
    },
    {
-    "q": "Q3318907",
-    "name": "Mohammed esh Sheikh el Mamun",
-    "from": 1603,
-    "to": 1613,
-    "article": "Muhammad al-Shaykh al-Ma'mun",
-    "dynasty": "Saadi dynasty"
-   },
-   {
     "q": "Q2720253",
     "name": "Abu Faris Abdallah",
     "from": 1603,
@@ -51811,8 +51882,8 @@
    {
     "q": "Q3318907",
     "name": "Mohammed esh Sheikh el Mamun",
-    "from": 1608,
-    "to": 1627,
+    "from": 1603,
+    "to": 1613,
     "article": "Muhammad al-Shaykh al-Ma'mun",
     "dynasty": "Saadi dynasty"
    },
@@ -51827,7 +51898,7 @@
    {
     "q": "Q3318907",
     "name": "Mohammed esh Sheikh el Mamun",
-    "from": 1627,
+    "from": 1608,
     "to": 1627,
     "article": "Muhammad al-Shaykh al-Ma'mun",
     "dynasty": "Saadi dynasty"
@@ -51838,6 +51909,14 @@
     "from": 1627,
     "to": 1631,
     "article": "Abu Marwan Abd al-Malik II",
+    "dynasty": "Saadi dynasty"
+   },
+   {
+    "q": "Q3318907",
+    "name": "Mohammed esh Sheikh el Mamun",
+    "from": 1627,
+    "to": 1627,
+    "article": "Muhammad al-Shaykh al-Ma'mun",
     "dynasty": "Saadi dynasty"
    },
    {
@@ -51927,19 +52006,19 @@
     "dynasty": null
    },
    {
-    "q": "Q15901093",
-    "name": "Chamaraja Wodeyar IV",
-    "from": 1553,
-    "to": 1572,
-    "article": "Chamaraja Wodeyar IV",
-    "dynasty": null
-   },
-   {
     "q": "Q15845051",
     "name": "Timmaraja Wodeyar II",
     "from": 1553,
     "to": 1572,
     "article": "Timmaraja Wodeyar II",
+    "dynasty": null
+   },
+   {
+    "q": "Q15901093",
+    "name": "Chamaraja Wodeyar IV",
+    "from": 1553,
+    "to": 1572,
+    "article": "Chamaraja Wodeyar IV",
     "dynasty": null
    },
    {
@@ -52015,19 +52094,19 @@
     "dynasty": null
    },
    {
-    "q": "Q15904973",
-    "name": "Chamaraja Wodeyar VII",
-    "from": 1734,
-    "to": 1766,
-    "article": "Chamaraja Wodeyar VII",
-    "dynasty": "Wadiyar dynasty"
-   },
-   {
     "q": "Q6437602",
     "name": "Krishnaraja Wadiyar II",
     "from": 1734,
     "to": 1766,
     "article": "Krishnaraja Wadiyar II",
+    "dynasty": "Wadiyar dynasty"
+   },
+   {
+    "q": "Q15904973",
+    "name": "Chamaraja Wodeyar VII",
+    "from": 1734,
+    "to": 1766,
+    "article": "Chamaraja Wodeyar VII",
     "dynasty": "Wadiyar dynasty"
    },
    {
@@ -52398,20 +52477,20 @@
     "dynasty": "Albertine branch"
    },
    {
-    "q": "Q53438",
-    "name": "Augustus III of Poland",
-    "from": 1733,
-    "to": 1763,
-    "article": "Augustus III of Poland",
-    "dynasty": "House of Wettin"
-   },
-   {
     "q": "Q54022",
     "name": "Stanisław Leszczyński",
     "from": 1733,
     "to": 1736,
     "article": "Stanisław Leszczyński",
     "dynasty": "House of Leszczyński"
+   },
+   {
+    "q": "Q53438",
+    "name": "Augustus III of Poland",
+    "from": 1733,
+    "to": 1763,
+    "article": "Augustus III of Poland",
+    "dynasty": "House of Wettin"
    },
    {
     "q": "Q54019",
@@ -52707,19 +52786,19 @@
     "dynasty": "Marinid dynasty"
    },
    {
-    "q": "Q16863366",
-    "name": "Shihab-ud-din Omar",
-    "from": 1316,
-    "to": 1316,
-    "article": "Shihabuddin Omar",
-    "dynasty": "Khalji dynasty"
-   },
-   {
     "q": "Q3179907",
     "name": "Qutb ud din Mubarak Shah",
     "from": 1316,
     "to": 1320,
     "article": "Qutbuddin Mubarak Shah",
+    "dynasty": "Khalji dynasty"
+   },
+   {
+    "q": "Q16863366",
+    "name": "Shihab-ud-din Omar",
+    "from": 1316,
+    "to": 1316,
+    "article": "Shihabuddin Omar",
     "dynasty": "Khalji dynasty"
    },
    {
@@ -54164,18 +54243,18 @@
     "dynasty": null
    },
    {
-    "q": "Q11927242",
-    "name": "Jaume Beuló",
-    "from": 1584,
-    "to": 1584,
-    "article": null,
-    "dynasty": null
-   },
-   {
     "q": "Q19301548",
     "name": "Pere Oliver de Boteller i de Riquer",
     "from": 1584,
     "to": 1587,
+    "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q11927242",
+    "name": "Jaume Beuló",
+    "from": 1584,
+    "to": 1584,
     "article": null,
     "dynasty": null
    },
@@ -54588,14 +54667,6 @@
     "dynasty": null
    },
    {
-    "q": "Q5556251",
-    "name": "August Pi i Sunyer",
-    "from": 1918,
-    "to": 1920,
-    "article": null,
-    "dynasty": null
-   },
-   {
     "q": "Q20004639",
     "name": "Josep Maria Astell Gilabert",
     "from": 1918,
@@ -54608,6 +54679,14 @@
     "name": "Joan Matas",
     "from": 1918,
     "to": 1918,
+    "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q5556251",
+    "name": "August Pi i Sunyer",
+    "from": 1918,
+    "to": 1920,
     "article": null,
     "dynasty": null
    },
@@ -54628,19 +54707,19 @@
     "dynasty": null
    },
    {
-    "q": "Q19299686",
-    "name": "Jaume Garcia i Alsina",
-    "from": 1922,
-    "to": 1923,
-    "article": "Jaime Garcia Alsina",
-    "dynasty": null
-   },
-   {
     "q": "Q19300288",
     "name": "Josep Antoni Trabal i Sans",
     "from": 1922,
     "to": 1922,
     "article": null,
+    "dynasty": null
+   },
+   {
+    "q": "Q19299686",
+    "name": "Jaume Garcia i Alsina",
+    "from": 1922,
+    "to": 1923,
+    "article": "Jaime Garcia Alsina",
     "dynasty": null
    },
    {
@@ -54748,19 +54827,19 @@
     "dynasty": null
    },
    {
-    "q": "Q4740163",
-    "name": "Carles Puigdemont",
-    "from": 2018,
-    "to": 2025,
-    "article": "Carles Puigdemont",
-    "dynasty": null
-   },
-   {
     "q": "Q1945815",
     "name": "Quim Torra",
     "from": 2018,
     "to": 2020,
     "article": "Quim Torra",
+    "dynasty": null
+   },
+   {
+    "q": "Q4740163",
+    "name": "Carles Puigdemont",
+    "from": 2018,
+    "to": 2025,
+    "article": "Carles Puigdemont",
     "dynasty": null
    },
    {
@@ -55096,19 +55175,19 @@
     "dynasty": "Saadi dynasty"
    },
    {
-    "q": "Q2720253",
-    "name": "Abu Faris Abdallah",
-    "from": 1603,
-    "to": 1608,
-    "article": "Abu Faris Abdallah",
-    "dynasty": "Saadi dynasty"
-   },
-   {
     "q": "Q3318907",
     "name": "Mohammed esh Sheikh el Mamun",
     "from": 1603,
     "to": 1613,
     "article": "Muhammad al-Shaykh al-Ma'mun",
+    "dynasty": "Saadi dynasty"
+   },
+   {
+    "q": "Q2720253",
+    "name": "Abu Faris Abdallah",
+    "from": 1603,
+    "to": 1608,
+    "article": "Abu Faris Abdallah",
     "dynasty": "Saadi dynasty"
    },
    {
@@ -55128,19 +55207,19 @@
     "dynasty": "Saadi dynasty"
    },
    {
-    "q": "Q2474527",
-    "name": "Abu Marwan Abd al-Malik II",
-    "from": 1627,
-    "to": 1631,
-    "article": "Abu Marwan Abd al-Malik II",
-    "dynasty": "Saadi dynasty"
-   },
-   {
     "q": "Q3318907",
     "name": "Mohammed esh Sheikh el Mamun",
     "from": 1627,
     "to": 1627,
     "article": "Muhammad al-Shaykh al-Ma'mun",
+    "dynasty": "Saadi dynasty"
+   },
+   {
+    "q": "Q2474527",
+    "name": "Abu Marwan Abd al-Malik II",
+    "from": 1627,
+    "to": 1631,
+    "article": "Abu Marwan Abd al-Malik II",
     "dynasty": "Saadi dynasty"
    },
    {
@@ -55208,19 +55287,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2827462",
-    "name": "Abu'l Abbas Ahmad of Morocco",
-    "from": 1728,
-    "to": 1729,
-    "article": "Abu'l Abbas Ahmad of Morocco",
-    "dynasty": null
-   },
-   {
     "q": "Q784796",
     "name": "Abdalmalik of Morocco",
     "from": 1728,
     "to": 1728,
     "article": "Abdalmalik of Morocco",
+    "dynasty": null
+   },
+   {
+    "q": "Q2827462",
+    "name": "Abu'l Abbas Ahmad of Morocco",
+    "from": 1728,
+    "to": 1729,
+    "article": "Abu'l Abbas Ahmad of Morocco",
     "dynasty": null
    },
    {
@@ -56038,19 +56117,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2884740",
-    "name": "Borom Reamea III",
-    "from": 1600,
-    "to": 1600,
-    "article": "Barom Reachea III",
-    "dynasty": null
-   },
-   {
     "q": "Q3191821",
     "name": "Preah Keo Fa I",
     "from": 1600,
     "to": 1603,
     "article": "Kaev Hua I",
+    "dynasty": null
+   },
+   {
+    "q": "Q2884740",
+    "name": "Borom Reamea III",
+    "from": 1600,
+    "to": 1600,
+    "article": "Barom Reachea III",
     "dynasty": null
    },
    {
@@ -56366,7 +56445,7 @@
   "terms": [
    {
     "q": "Q3240735",
-    "name": "King of Prussia",
+    "name": "King in Prussia",
     "from": 1701,
     "to": 1918,
     "article": "King in Prussia",
@@ -58327,19 +58406,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886431",
-    "name": "François Denys Légitime",
-    "from": 1888,
-    "to": 1889,
-    "article": "François Denys Légitime",
-    "dynasty": null
-   },
-   {
     "q": "Q886456",
     "name": "Pierre Théoma Boisrond-Canal",
     "from": 1888,
     "to": 1888,
     "article": "Pierre Théoma Boisrond-Canal",
+    "dynasty": null
+   },
+   {
+    "q": "Q886431",
+    "name": "François Denys Légitime",
+    "from": 1888,
+    "to": 1889,
+    "article": "François Denys Légitime",
     "dynasty": null
    },
    {
@@ -58431,19 +58510,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886436",
-    "name": "Vilbrun Guillaume Sam",
-    "from": 1915,
-    "to": 1915,
-    "article": "Vilbrun Guillaume Sam",
-    "dynasty": null
-   },
-   {
     "q": "Q268439",
     "name": "Philippe Sudré Dartiguenave",
     "from": 1915,
     "to": 1922,
     "article": "Philippe Sudré Dartiguenave",
+    "dynasty": null
+   },
+   {
+    "q": "Q886436",
+    "name": "Vilbrun Guillaume Sam",
+    "from": 1915,
+    "to": 1915,
+    "article": "Vilbrun Guillaume Sam",
     "dynasty": null
    },
    {
@@ -58455,14 +58534,6 @@
     "dynasty": null
    },
    {
-    "q": "Q886213",
-    "name": "Stenio Vincent",
-    "from": 1930,
-    "to": 1941,
-    "article": "Sténio Vincent",
-    "dynasty": null
-   },
-   {
     "q": "Q886478",
     "name": "Louis Eugene Roy",
     "from": 1930,
@@ -58471,11 +58542,27 @@
     "dynasty": null
    },
    {
+    "q": "Q886213",
+    "name": "Stenio Vincent",
+    "from": 1930,
+    "to": 1941,
+    "article": "Sténio Vincent",
+    "dynasty": null
+   },
+   {
     "q": "Q274660",
     "name": "Élie Lescot",
     "from": 1941,
     "to": 1946,
     "article": "Élie Lescot",
+    "dynasty": null
+   },
+   {
+    "q": "Q1442445",
+    "name": "Franck Lavaud",
+    "from": 1946,
+    "to": 1946,
+    "article": "Franck Lavaud",
     "dynasty": null
    },
    {
@@ -58489,8 +58576,8 @@
    {
     "q": "Q1442445",
     "name": "Franck Lavaud",
-    "from": 1946,
-    "to": 1946,
+    "from": 1950,
+    "to": 1950,
     "article": "Franck Lavaud",
     "dynasty": null
    },
@@ -58503,14 +58590,6 @@
     "dynasty": null
    },
    {
-    "q": "Q1442445",
-    "name": "Franck Lavaud",
-    "from": 1950,
-    "to": 1950,
-    "article": "Franck Lavaud",
-    "dynasty": null
-   },
-   {
     "q": "Q370742",
     "name": "Joseph Nemours Pierre-Louis",
     "from": 1956,
@@ -58519,11 +58598,11 @@
     "dynasty": null
    },
    {
-    "q": "Q605467",
-    "name": "Antonio Thrasybule Kébreau",
+    "q": "Q187697",
+    "name": "François Duvalier",
     "from": 1957,
-    "to": 1957,
-    "article": "Antonio Thrasybule Kébreau",
+    "to": 1971,
+    "article": "François Duvalier",
     "dynasty": null
    },
    {
@@ -58543,11 +58622,11 @@
     "dynasty": null
    },
    {
-    "q": "Q187697",
-    "name": "François Duvalier",
+    "q": "Q605467",
+    "name": "Antonio Thrasybule Kébreau",
     "from": 1957,
-    "to": 1971,
-    "article": "François Duvalier",
+    "to": 1957,
+    "article": "Antonio Thrasybule Kébreau",
     "dynasty": null
    },
    {
@@ -58861,19 +58940,19 @@
     "dynasty": null
    },
    {
-    "q": "Q7528875",
-    "name": "Sir Robert Wilmot-Horton, 3rd Baronet",
-    "from": 1831,
-    "to": 1837,
-    "article": "Robert Wilmot-Horton",
-    "dynasty": null
-   },
-   {
     "q": "Q16850621",
     "name": "John Wilson",
     "from": 1831,
     "to": 1831,
     "article": "John Wilson (British Army officer, died 1856)",
+    "dynasty": null
+   },
+   {
+    "q": "Q7528875",
+    "name": "Sir Robert Wilmot-Horton, 3rd Baronet",
+    "from": 1831,
+    "to": 1837,
+    "article": "Robert Wilmot-Horton",
     "dynasty": null
    },
    {
@@ -58893,6 +58972,14 @@
     "dynasty": null
    },
    {
+    "q": "Q3161065",
+    "name": "James Emerson Tennent",
+    "from": 1847,
+    "to": 1847,
+    "article": "James Emerson Tennent",
+    "dynasty": null
+   },
+   {
     "q": "Q5537519",
     "name": "George Byng, 7th Viscount Torrington",
     "from": 1847,
@@ -58901,11 +58988,11 @@
     "dynasty": null
    },
    {
-    "q": "Q3161065",
-    "name": "James Emerson Tennent",
-    "from": 1847,
-    "to": 1847,
-    "article": "James Emerson Tennent",
+    "q": "Q16826323",
+    "name": "Charles Justin MacCarthy",
+    "from": 1850,
+    "to": 1850,
+    "article": "Charles Justin MacCarthy",
     "dynasty": null
    },
    {
@@ -58917,22 +59004,6 @@
     "dynasty": null
    },
    {
-    "q": "Q16826323",
-    "name": "Charles Justin MacCarthy",
-    "from": 1850,
-    "to": 1850,
-    "article": "Charles Justin MacCarthy",
-    "dynasty": null
-   },
-   {
-    "q": "Q16826323",
-    "name": "Charles Justin MacCarthy",
-    "from": 1855,
-    "to": 1855,
-    "article": "Charles Justin MacCarthy",
-    "dynasty": null
-   },
-   {
     "q": "Q3132799",
     "name": "Henry George Ward",
     "from": 1855,
@@ -58941,11 +59012,11 @@
     "dynasty": null
    },
    {
-    "q": "Q14919646",
-    "name": "Charles Edmund Wilkinson",
-    "from": 1860,
-    "to": 1860,
-    "article": "Charles Edmund Wilkinson",
+    "q": "Q16826323",
+    "name": "Charles Justin MacCarthy",
+    "from": 1855,
+    "to": 1855,
+    "article": "Charles Justin MacCarthy",
     "dynasty": null
    },
    {
@@ -58965,6 +59036,14 @@
     "dynasty": null
    },
    {
+    "q": "Q14919646",
+    "name": "Charles Edmund Wilkinson",
+    "from": 1860,
+    "to": 1860,
+    "article": "Charles Edmund Wilkinson",
+    "dynasty": null
+   },
+   {
     "q": "Q7701976",
     "name": "Terence O'Brien",
     "from": 1863,
@@ -58981,19 +59060,19 @@
     "dynasty": null
    },
    {
-    "q": "Q5729371",
-    "name": "Henry Turner Irving",
-    "from": 1872,
-    "to": 1872,
-    "article": "Henry Turner Irving",
-    "dynasty": null
-   },
-   {
     "q": "Q20823179",
     "name": "William Henry Gregory",
     "from": 1872,
     "to": 1877,
     "article": "William Henry Gregory",
+    "dynasty": null
+   },
+   {
+    "q": "Q5729371",
+    "name": "Henry Turner Irving",
+    "from": 1872,
+    "to": 1872,
+    "article": "Henry Turner Irving",
     "dynasty": null
    },
    {
@@ -59005,19 +59084,19 @@
     "dynasty": null
    },
    {
-    "q": "Q16198636",
-    "name": "John Douglas",
-    "from": 1883,
-    "to": 1883,
-    "article": "John Douglas (colonial administrator)",
-    "dynasty": null
-   },
-   {
     "q": "Q335510",
     "name": "Arthur Hamilton-Gordon, 1st Baron Stanmore",
     "from": 1883,
     "to": 1890,
     "article": "Arthur Hamilton-Gordon, 1st Baron Stanmore",
+    "dynasty": null
+   },
+   {
+    "q": "Q16198636",
+    "name": "John Douglas",
+    "from": 1883,
+    "to": 1883,
+    "article": "John Douglas (colonial administrator)",
     "dynasty": null
    },
    {
@@ -59222,11 +59301,34 @@
    }
   ]
  },
+ "Ligurian Republic": {
+  "items": [
+   "Q659312"
+  ],
+  "terms": [
+   {
+    "q": "Q3107668",
+    "name": "Girolamo-Luigi Durazzo",
+    "from": 1802,
+    "to": 1805,
+    "article": null,
+    "dynasty": null
+   }
+  ]
+ },
  "Republic of San Marino": {
   "items": [
    "Q238"
   ],
   "terms": [
+   {
+    "q": "Q878336",
+    "name": "Gianfranco Terenzi",
+    "from": 2014,
+    "to": 2015,
+    "article": "Gianfranco Terenzi",
+    "dynasty": null
+   },
    {
     "q": "Q18119638",
     "name": "Guerrino Zanotti",
@@ -59236,11 +59338,11 @@
     "dynasty": null
    },
    {
-    "q": "Q878336",
-    "name": "Gianfranco Terenzi",
-    "from": 2014,
-    "to": 2015,
-    "article": "Gianfranco Terenzi",
+    "q": "Q885363",
+    "name": "Matteo Fiorini",
+    "from": 2017,
+    "to": 2018,
+    "article": "Matteo Fiorini",
     "dynasty": null
    },
    {
@@ -59268,14 +59370,6 @@
     "dynasty": null
    },
    {
-    "q": "Q885363",
-    "name": "Matteo Fiorini",
-    "from": 2017,
-    "to": 2018,
-    "article": "Matteo Fiorini",
-    "dynasty": null
-   },
-   {
     "q": "Q37817514",
     "name": "Nicola Selva",
     "from": 2019,
@@ -59292,6 +59386,22 @@
     "dynasty": null
    },
    {
+    "q": "Q3609898",
+    "name": "Alessandro Cardelli",
+    "from": 2020,
+    "to": 2021,
+    "article": "Alessandro Cardelli",
+    "dynasty": null
+   },
+   {
+    "q": "Q888508",
+    "name": "Alessandro Mancini",
+    "from": 2020,
+    "to": 2020,
+    "article": "Alessandro Mancini",
+    "dynasty": null
+   },
+   {
     "q": "Q87974161",
     "name": "Grazia Zafferani",
     "from": 2020,
@@ -59305,22 +59415,6 @@
     "from": 2020,
     "to": 2021,
     "article": "Mirko Dolcini",
-    "dynasty": null
-   },
-   {
-    "q": "Q888508",
-    "name": "Alessandro Mancini",
-    "from": 2020,
-    "to": 2020,
-    "article": "Alessandro Mancini",
-    "dynasty": null
-   },
-   {
-    "q": "Q3609898",
-    "name": "Alessandro Cardelli",
-    "from": 2020,
-    "to": 2021,
-    "article": "Alessandro Cardelli",
     "dynasty": null
    },
    {
@@ -59411,20 +59505,20 @@
     "dynasty": null
    },
    {
-    "q": "Q290045",
-    "name": "Jean Jacques Régis de Cambacérès",
-    "from": 1799,
-    "to": 1804,
-    "article": "Jean-Jacques-Régis de Cambacérès",
-    "dynasty": "Cambacérès"
-   },
-   {
     "q": "Q1663883",
     "name": "Roger Ducos",
     "from": 1799,
     "to": 1799,
     "article": "Roger Ducos",
     "dynasty": null
+   },
+   {
+    "q": "Q290045",
+    "name": "Jean Jacques Régis de Cambacérès",
+    "from": 1799,
+    "to": 1804,
+    "article": "Jean-Jacques-Régis de Cambacérès",
+    "dynasty": "Cambacérès"
    }
   ]
  },
@@ -59489,20 +59583,20 @@
     "dynasty": null
    },
    {
-    "q": "Q290045",
-    "name": "Jean Jacques Régis de Cambacérès",
-    "from": 1799,
-    "to": 1804,
-    "article": "Jean-Jacques-Régis de Cambacérès",
-    "dynasty": "Cambacérès"
-   },
-   {
     "q": "Q1663883",
     "name": "Roger Ducos",
     "from": 1799,
     "to": 1799,
     "article": "Roger Ducos",
     "dynasty": null
+   },
+   {
+    "q": "Q290045",
+    "name": "Jean Jacques Régis de Cambacérès",
+    "from": 1799,
+    "to": 1804,
+    "article": "Jean-Jacques-Régis de Cambacérès",
+    "dynasty": "Cambacérès"
    }
   ]
  },
@@ -59539,8 +59633,16 @@
     "q": "Q162302",
     "name": "Ernest Augustus, King of Hanover",
     "from": 1837,
-    "to": null,
+    "to": 1851,
     "article": "Ernest Augustus, King of Hanover",
+    "dynasty": "House of Hanover"
+   },
+   {
+    "q": "Q57428",
+    "name": "Georg V of Hanover",
+    "from": 1851,
+    "to": 1866,
+    "article": "George V of Hanover",
     "dynasty": "House of Hanover"
    }
   ]
@@ -59574,19 +59676,19 @@
   ],
   "terms": [
    {
-    "q": "Q153832",
-    "name": "Alcide De Gasperi",
-    "from": 1946,
-    "to": 1946,
-    "article": "Alcide De Gasperi",
-    "dynasty": null
-   },
-   {
     "q": "Q1245",
     "name": "Enrico de Nicola",
     "from": 1946,
     "to": 1948,
     "article": "Enrico De Nicola",
+    "dynasty": null
+   },
+   {
+    "q": "Q153832",
+    "name": "Alcide De Gasperi",
+    "from": 1946,
+    "to": 1946,
+    "article": "Alcide De Gasperi",
     "dynasty": null
    },
    {
@@ -59983,7 +60085,7 @@
    },
    {
     "q": "Q2358589",
-    "name": "José María Vargas",
+    "name": "Jose María Vargas",
     "from": 1835,
     "to": 1836,
     "article": "José María Vargas",
@@ -60294,19 +60396,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888147",
-    "name": "Carlos Delgado Chalbaud",
-    "from": 1948,
-    "to": 1950,
-    "article": "Carlos Delgado Chalbaud",
-    "dynasty": null
-   },
-   {
     "q": "Q311401",
     "name": "Rómulo Gallegos",
     "from": 1948,
     "to": 1948,
     "article": "Rómulo Gallegos",
+    "dynasty": null
+   },
+   {
+    "q": "Q888147",
+    "name": "Carlos Delgado Chalbaud",
+    "from": 1948,
+    "to": 1950,
+    "article": "Carlos Delgado Chalbaud",
     "dynasty": null
    },
    {
@@ -60716,19 +60818,19 @@
     "dynasty": null
    },
    {
-    "q": "Q387044",
-    "name": "Pedro Peña",
-    "from": 1912,
-    "to": 1912,
-    "article": "Pedro Peña (politician)",
-    "dynasty": null
-   },
-   {
     "q": "Q861003",
     "name": "Eduardo Schaerer",
     "from": 1912,
     "to": 1916,
     "article": "Eduardo Schaerer",
+    "dynasty": null
+   },
+   {
+    "q": "Q387044",
+    "name": "Pedro Peña",
+    "from": 1912,
+    "to": 1912,
+    "article": "Pedro Peña (politician)",
     "dynasty": null
    },
    {
@@ -60979,6 +61081,14 @@
   ],
   "terms": [
    {
+    "q": "Q322743",
+    "name": "Francisco de la Lastra",
+    "from": 1814,
+    "to": 1814,
+    "article": "Francisco de la Lastra",
+    "dynasty": null
+   },
+   {
     "q": "Q602627",
     "name": "Antonio José de Irisarri",
     "from": 1814,
@@ -60992,14 +61102,6 @@
     "from": 1814,
     "to": 1817,
     "article": "José Miguel Carrera",
-    "dynasty": null
-   },
-   {
-    "q": "Q322743",
-    "name": "Francisco de la Lastra",
-    "from": 1814,
-    "to": 1814,
-    "article": "Francisco de la Lastra",
     "dynasty": null
    },
    {
@@ -61019,19 +61121,19 @@
     "dynasty": null
    },
    {
-    "q": "Q9025015",
-    "name": "Luis de la Cruz",
-    "from": 1823,
-    "to": 1823,
-    "article": "Luis de la Cruz (politician)",
-    "dynasty": null
-   },
-   {
     "q": "Q1332",
     "name": "Ramón Freire",
     "from": 1823,
     "to": 1826,
     "article": "Ramón Freire",
+    "dynasty": null
+   },
+   {
+    "q": "Q9025015",
+    "name": "Luis de la Cruz",
+    "from": 1823,
+    "to": 1823,
+    "article": "Luis de la Cruz (politician)",
     "dynasty": null
    },
    {
@@ -61179,19 +61281,19 @@
     "dynasty": null
    },
    {
-    "q": "Q887497",
-    "name": "Emiliano Figueroa",
-    "from": 1910,
-    "to": 1910,
-    "article": "Emiliano Figueroa",
-    "dynasty": null
-   },
-   {
     "q": "Q557128",
     "name": "Elías Fernández Albano",
     "from": 1910,
     "to": 1910,
     "article": "Elías Fernández Albano",
+    "dynasty": null
+   },
+   {
+    "q": "Q887497",
+    "name": "Emiliano Figueroa",
+    "from": 1910,
+    "to": 1910,
+    "article": "Emiliano Figueroa",
     "dynasty": null
    },
    {
@@ -62454,7 +62556,7 @@
    },
    {
     "q": "Q5931395",
-    "name": "Juan Dimas Lloris",
+    "name": "Joan Dimas Lloris",
     "from": 1572,
     "to": 1576,
     "article": null,
@@ -62490,7 +62592,7 @@
     "from": 1610,
     "to": 1643,
     "article": "Louis XIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q62522762",
@@ -62530,7 +62632,7 @@
     "from": 1643,
     "to": 1715,
     "article": "Louis XIV",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q60582704",
@@ -62690,7 +62792,7 @@
     "from": 1814,
     "to": 1815,
     "article": "Louis XVIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q517",
@@ -62714,7 +62816,7 @@
     "from": 1815,
     "to": 1824,
     "article": "Louis XVIII",
-    "dynasty": "House of Bourbon in France"
+    "dynasty": "House of Bourbon"
    },
    {
     "q": "Q5726757",
@@ -62729,7 +62831,7 @@
     "name": "Bonifaci López y Pulido",
     "from": 1824,
     "to": 1827,
-    "article": "Bonifaci López y Pulido",
+    "article": "Bonifacio López Pulido",
     "dynasty": null
    },
    {
@@ -64007,19 +64109,19 @@
     "dynasty": null
    },
    {
-    "q": "Q749401",
-    "name": "Juan Francisco de Vidal",
-    "from": 1842,
-    "to": 1843,
-    "article": "Juan Francisco de Vidal",
-    "dynasty": null
-   },
-   {
     "q": "Q2021556",
     "name": "Juan Crisóstomo Torrico",
     "from": 1842,
     "to": 1842,
     "article": "Juan Crisóstomo Torrico",
+    "dynasty": null
+   },
+   {
+    "q": "Q749401",
+    "name": "Juan Francisco de Vidal",
+    "from": 1842,
+    "to": 1843,
+    "article": "Juan Francisco de Vidal",
     "dynasty": null
    },
    {
@@ -64669,6 +64771,14 @@
     "dynasty": null
    },
    {
+    "q": "Q5945023",
+    "name": "José Ramón de Loayza Pacheco",
+    "from": 1828,
+    "to": 1828,
+    "article": "José Ramón de Loayza",
+    "dynasty": null
+   },
+   {
     "q": "Q734654",
     "name": "José María Pérez de Urdininea",
     "from": 1828,
@@ -64682,14 +64792,6 @@
     "from": 1828,
     "to": 1829,
     "article": "Pedro Blanco Soto",
-    "dynasty": null
-   },
-   {
-    "q": "Q5945023",
-    "name": "José Ramón de Loayza Pacheco",
-    "from": 1828,
-    "to": 1828,
-    "article": "José Ramón de Loayza",
     "dynasty": null
    },
    {
@@ -64725,19 +64827,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886535",
-    "name": "Mariano Enrique Calvo Cuellar",
-    "from": 1841,
-    "to": 1841,
-    "article": "Mariano Enrique Calvo",
-    "dynasty": null
-   },
-   {
     "q": "Q734711",
     "name": "José Ballivián",
     "from": 1841,
     "to": 1847,
     "article": "José Ballivián",
+    "dynasty": null
+   },
+   {
+    "q": "Q886535",
+    "name": "Mariano Enrique Calvo Cuellar",
+    "from": 1841,
+    "to": 1841,
+    "article": "Mariano Enrique Calvo",
     "dynasty": null
    },
    {
@@ -64749,19 +64851,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886509",
-    "name": "Manuel Isidoro Belzu",
-    "from": 1848,
-    "to": 1855,
-    "article": "Manuel Isidoro Belzu",
-    "dynasty": null
-   },
-   {
     "q": "Q373873",
     "name": "José Miguel de Velasco",
     "from": 1848,
     "to": 1848,
     "article": "José Miguel de Velasco",
+    "dynasty": null
+   },
+   {
+    "q": "Q886509",
+    "name": "Manuel Isidoro Belzu",
+    "from": 1848,
+    "to": 1855,
+    "article": "Manuel Isidoro Belzu",
     "dynasty": null
    },
    {
@@ -64973,19 +65075,19 @@
     "dynasty": null
    },
    {
-    "q": "Q734606",
-    "name": "Germán Busch",
-    "from": 1936,
-    "to": 1936,
-    "article": "Germán Busch",
-    "dynasty": null
-   },
-   {
     "q": "Q3292030",
     "name": "David Toro",
     "from": 1936,
     "to": 1937,
     "article": "David Toro",
+    "dynasty": null
+   },
+   {
+    "q": "Q734606",
+    "name": "Germán Busch",
+    "from": 1936,
+    "to": 1936,
+    "article": "Germán Busch",
     "dynasty": null
    },
    {
@@ -65101,14 +65203,6 @@
     "dynasty": null
    },
    {
-    "q": "Q1780127",
-    "name": "Alfredo Ovando Candía",
-    "from": 1966,
-    "to": 1966,
-    "article": "Alfredo Ovando",
-    "dynasty": null
-   },
-   {
     "q": "Q332074",
     "name": "René Emilio Barrientos Ortuño",
     "from": 1966,
@@ -65117,11 +65211,11 @@
     "dynasty": null
    },
    {
-    "q": "Q886540",
-    "name": "Luis Adolfo Siles Salinas",
-    "from": 1969,
-    "to": 1969,
-    "article": "Luis Adolfo Siles Salinas",
+    "q": "Q1780127",
+    "name": "Alfredo Ovando Candía",
+    "from": 1966,
+    "to": 1966,
+    "article": "Alfredo Ovando",
     "dynasty": null
    },
    {
@@ -65130,6 +65224,14 @@
     "from": 1969,
     "to": 1970,
     "article": "Alfredo Ovando",
+    "dynasty": null
+   },
+   {
+    "q": "Q886540",
+    "name": "Luis Adolfo Siles Salinas",
+    "from": 1969,
+    "to": 1969,
+    "article": "Luis Adolfo Siles Salinas",
     "dynasty": null
    },
    {
@@ -65173,19 +65275,19 @@
     "dynasty": null
    },
    {
-    "q": "Q80924",
-    "name": "Wálter Guevara",
-    "from": 1979,
-    "to": 1979,
-    "article": "Wálter Guevara",
-    "dynasty": null
-   },
-   {
     "q": "Q886490",
     "name": "Alberto Natusch",
     "from": 1979,
     "to": 1979,
     "article": "Alberto Natusch",
+    "dynasty": null
+   },
+   {
+    "q": "Q80924",
+    "name": "Wálter Guevara",
+    "from": 1979,
+    "to": 1979,
+    "article": "Wálter Guevara",
     "dynasty": null
    },
    {
@@ -65476,19 +65578,19 @@
     "dynasty": null
    },
    {
-    "q": "Q887769",
-    "name": "Tomás Villalba",
-    "from": 1865,
-    "to": 1865,
-    "article": "Tomás Villalba",
-    "dynasty": null
-   },
-   {
     "q": "Q560958",
     "name": "Venancio Flores",
     "from": 1865,
     "to": 1868,
     "article": "Venancio Flores",
+    "dynasty": null
+   },
+   {
+    "q": "Q887769",
+    "name": "Tomás Villalba",
+    "from": 1865,
+    "to": 1865,
+    "article": "Tomás Villalba",
     "dynasty": null
    },
    {
@@ -65907,19 +66009,19 @@
     "dynasty": "House of Saxe-Coburg and Gotha"
    },
    {
-    "q": "Q12973",
-    "name": "Leopold III of Belgium",
-    "from": 1950,
-    "to": 1950,
-    "article": "Leopold III of Belgium",
-    "dynasty": "House of Saxe-Coburg and Gotha"
-   },
-   {
     "q": "Q12976",
     "name": "Baudouin I of Belgium",
     "from": 1950,
     "to": 1951,
     "article": "Baudouin of Belgium",
+    "dynasty": "House of Saxe-Coburg and Gotha"
+   },
+   {
+    "q": "Q12973",
+    "name": "Leopold III of Belgium",
+    "from": 1950,
+    "to": 1950,
+    "article": "Leopold III of Belgium",
     "dynasty": "House of Saxe-Coburg and Gotha"
    },
    {
@@ -65995,7 +66097,7 @@
    },
    {
     "q": "Q2358589",
-    "name": "José María Vargas",
+    "name": "Jose María Vargas",
     "from": 1835,
     "to": 1836,
     "article": "José María Vargas",
@@ -66306,19 +66408,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888147",
-    "name": "Carlos Delgado Chalbaud",
-    "from": 1948,
-    "to": 1950,
-    "article": "Carlos Delgado Chalbaud",
-    "dynasty": null
-   },
-   {
     "q": "Q311401",
     "name": "Rómulo Gallegos",
     "from": 1948,
     "to": 1948,
     "article": "Rómulo Gallegos",
+    "dynasty": null
+   },
+   {
+    "q": "Q888147",
+    "name": "Carlos Delgado Chalbaud",
+    "from": 1948,
+    "to": 1950,
+    "article": "Carlos Delgado Chalbaud",
     "dynasty": null
    },
    {
@@ -66649,6 +66751,14 @@
     "dynasty": null
    },
    {
+    "q": "Q3509277",
+    "name": "Luis Larrea Alba",
+    "from": 1931,
+    "to": 1931,
+    "article": "Luis Larrea Alba",
+    "dynasty": null
+   },
+   {
     "q": "Q440137",
     "name": "Federico Páez",
     "from": 1935,
@@ -66919,19 +67029,19 @@
     "dynasty": null
    },
    {
-    "q": "Q435382",
-    "name": "José María Guerrero de Arcos y Molina",
-    "from": 1839,
-    "to": 1839,
-    "article": "José María Guerrero de Arcos",
-    "dynasty": null
-   },
-   {
     "q": "Q437951",
     "name": "Juan Francisco de Molina",
     "from": 1839,
     "to": 1839,
     "article": "Juan Francisco de Molina",
+    "dynasty": null
+   },
+   {
+    "q": "Q435382",
+    "name": "José María Guerrero de Arcos y Molina",
+    "from": 1839,
+    "to": 1839,
+    "article": "José María Guerrero de Arcos",
     "dynasty": null
    },
    {
@@ -66951,14 +67061,6 @@
     "dynasty": null
    },
    {
-    "q": "Q1664032",
-    "name": "Mariano Garrigó",
-    "from": 1839,
-    "to": 1839,
-    "article": "Mariano Garrigó",
-    "dynasty": null
-   },
-   {
     "q": "Q1265762",
     "name": "Juan José Alvarado",
     "from": 1839,
@@ -66972,6 +67074,14 @@
     "from": 1839,
     "to": 1839,
     "article": "Felipe Neri Medina",
+    "dynasty": null
+   },
+   {
+    "q": "Q1664032",
+    "name": "Mariano Garrigó",
+    "from": 1839,
+    "to": 1839,
+    "article": "Mariano Garrigó",
     "dynasty": null
    },
    {
@@ -67023,19 +67133,19 @@
     "dynasty": null
    },
    {
-    "q": "Q887849",
-    "name": "José Santiago Bueso",
-    "from": 1855,
-    "to": 1855,
-    "article": "José Santiago Bueso",
-    "dynasty": null
-   },
-   {
     "q": "Q887582",
     "name": "Francisco de Aguilar",
     "from": 1855,
     "to": 1856,
     "article": "Francisco de Aguilar (politician)",
+    "dynasty": null
+   },
+   {
+    "q": "Q887849",
+    "name": "José Santiago Bueso",
+    "from": 1855,
+    "to": 1855,
+    "article": "José Santiago Bueso",
     "dynasty": null
    },
    {
@@ -67111,14 +67221,6 @@
     "dynasty": null
    },
    {
-    "q": "Q888054",
-    "name": "Marco Aurelio Soto",
-    "from": 1876,
-    "to": 1883,
-    "article": "Marco Aurelio Soto",
-    "dynasty": null
-   },
-   {
     "q": "Q887664",
     "name": "Crescencio Gómez",
     "from": 1876,
@@ -67132,6 +67234,14 @@
     "from": 1876,
     "to": 1876,
     "article": "José María Medina",
+    "dynasty": null
+   },
+   {
+    "q": "Q888054",
+    "name": "Marco Aurelio Soto",
+    "from": 1876,
+    "to": 1883,
+    "article": "Marco Aurelio Soto",
     "dynasty": null
    },
    {
@@ -67949,19 +68059,19 @@
     "dynasty": null
    },
    {
-    "q": "Q811171",
-    "name": "Baudilio Palma",
-    "from": 1930,
-    "to": 1930,
-    "article": "Baudilio Palma",
-    "dynasty": null
-   },
-   {
     "q": "Q887902",
     "name": "Manuel María Orellana Contreras",
     "from": 1930,
     "to": 1931,
     "article": "Manuel María Orellana Contreras",
+    "dynasty": null
+   },
+   {
+    "q": "Q811171",
+    "name": "Baudilio Palma",
+    "from": 1930,
+    "to": 1930,
+    "article": "Baudilio Palma",
     "dynasty": null
    },
    {
@@ -68029,19 +68139,19 @@
     "dynasty": null
    },
    {
-    "q": "Q885398",
-    "name": "Carlos Enrique Díaz de León",
-    "from": 1954,
-    "to": 1954,
-    "article": "Carlos Enrique Díaz de León",
-    "dynasty": null
-   },
-   {
     "q": "Q468224",
     "name": "Carlos Castillo Armas",
     "from": 1954,
     "to": 1957,
     "article": "Carlos Castillo Armas",
+    "dynasty": null
+   },
+   {
+    "q": "Q885398",
+    "name": "Carlos Enrique Díaz de León",
+    "from": 1954,
+    "to": 1954,
+    "article": "Carlos Enrique Díaz de León",
     "dynasty": null
    },
    {
@@ -68228,14 +68338,6 @@
   ],
   "terms": [
    {
-    "q": "Q887506",
-    "name": "José María Estrada",
-    "from": 1854,
-    "to": 1855,
-    "article": "José María Estrada",
-    "dynasty": null
-   },
-   {
     "q": "Q887755",
     "name": "Fruto Chamorro",
     "from": 1854,
@@ -68246,7 +68348,7 @@
    {
     "q": "Q887506",
     "name": "José María Estrada",
-    "from": 1855,
+    "from": 1854,
     "to": 1855,
     "article": "José María Estrada",
     "dynasty": null
@@ -68257,6 +68359,14 @@
     "from": 1855,
     "to": 1857,
     "article": "Patricio Rivas",
+    "dynasty": null
+   },
+   {
+    "q": "Q887506",
+    "name": "José María Estrada",
+    "from": 1855,
+    "to": 1855,
+    "article": "José María Estrada",
     "dynasty": null
    },
    {
@@ -68284,19 +68394,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888726",
-    "name": "Tomás Martínez Guerrero",
-    "from": 1857,
-    "to": 1867,
-    "article": "Tomás Martínez",
-    "dynasty": null
-   },
-   {
     "q": "Q432966",
     "name": "Máximo Jerez",
     "from": 1857,
     "to": 1857,
     "article": "Máximo Jerez",
+    "dynasty": null
+   },
+   {
+    "q": "Q888726",
+    "name": "Tomás Martínez Guerrero",
+    "from": 1857,
+    "to": 1867,
+    "article": "Tomás Martínez",
     "dynasty": null
    },
    {
@@ -68364,19 +68474,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888515",
-    "name": "Ignacio Chaves Tellería",
-    "from": 1891,
-    "to": 1891,
-    "article": "Ignacio Chaves Tellería",
-    "dynasty": null
-   },
-   {
     "q": "Q569276",
     "name": "Roberto Sacasa",
     "from": 1891,
     "to": 1893,
     "article": "Roberto Sacasa",
+    "dynasty": null
+   },
+   {
+    "q": "Q888515",
+    "name": "Ignacio Chaves Tellería",
+    "from": 1891,
+    "to": 1891,
+    "article": "Ignacio Chaves Tellería",
     "dynasty": null
    },
    {
@@ -68388,19 +68498,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888696",
-    "name": "Salvador Machado",
-    "from": 1893,
-    "to": 1893,
-    "article": "Salvador Machado",
-    "dynasty": null
-   },
-   {
     "q": "Q578353",
     "name": "Joaquín Zavala",
     "from": 1893,
     "to": 1893,
     "article": "Joaquín Zavala",
+    "dynasty": null
+   },
+   {
+    "q": "Q888696",
+    "name": "Salvador Machado",
+    "from": 1893,
+    "to": 1893,
+    "article": "Salvador Machado",
     "dynasty": null
    },
    {
@@ -68556,19 +68666,19 @@
     "dynasty": null
    },
    {
-    "q": "Q888739",
-    "name": "Leonardo Argüello Barreto",
-    "from": 1947,
-    "to": 1947,
-    "article": "Leonardo Argüello Barreto",
-    "dynasty": null
-   },
-   {
     "q": "Q435184",
     "name": "Benjamín Lacayo Sacasa",
     "from": 1947,
     "to": 1947,
     "article": "Benjamín Lacayo Sacasa",
+    "dynasty": null
+   },
+   {
+    "q": "Q888739",
+    "name": "Leonardo Argüello Barreto",
+    "from": 1947,
+    "to": 1947,
+    "article": "Leonardo Argüello Barreto",
     "dynasty": null
    },
    {
@@ -68875,19 +68985,19 @@
     "dynasty": null
    },
    {
-    "q": "Q671414",
-    "name": "Gerardo Barrios",
-    "from": 1859,
-    "to": 1863,
-    "article": "Gerardo Barrios",
-    "dynasty": null
-   },
-   {
     "q": "Q880424",
     "name": "Joaquín Eufrasio Guzmán",
     "from": 1859,
     "to": 1859,
     "article": "Joaquín Eufrasio Guzmán",
+    "dynasty": null
+   },
+   {
+    "q": "Q671414",
+    "name": "Gerardo Barrios",
+    "from": 1859,
+    "to": 1863,
+    "article": "Gerardo Barrios",
     "dynasty": null
    },
    {
@@ -68931,19 +69041,19 @@
     "dynasty": null
    },
    {
-    "q": "Q433234",
-    "name": "Fernando Figueroa",
-    "from": 1885,
-    "to": 1885,
-    "article": "Fernando Figueroa",
-    "dynasty": null
-   },
-   {
     "q": "Q887749",
     "name": "Francisco Menéndez Valdivieso",
     "from": 1885,
     "to": 1890,
     "article": "Francisco Menéndez",
+    "dynasty": null
+   },
+   {
+    "q": "Q433234",
+    "name": "Fernando Figueroa",
+    "from": 1885,
+    "to": 1885,
+    "article": "Fernando Figueroa",
     "dynasty": null
    },
    {
@@ -69059,19 +69169,19 @@
     "dynasty": null
    },
    {
-    "q": "Q715109",
-    "name": "Arturo Araujo",
-    "from": 1931,
-    "to": 1931,
-    "article": "Arturo Araujo",
-    "dynasty": null
-   },
-   {
     "q": "Q319419",
     "name": "Maximiliano Hernández Martínez",
     "from": 1931,
     "to": 1944,
     "article": "Maximiliano Hernández Martínez",
+    "dynasty": null
+   },
+   {
+    "q": "Q715109",
+    "name": "Arturo Araujo",
+    "from": 1931,
+    "to": 1931,
+    "article": "Arturo Araujo",
     "dynasty": null
    },
    {
@@ -69471,19 +69581,19 @@
     "dynasty": null
    },
    {
-    "q": "Q562002",
-    "name": "Salvador Jorge Blanco",
-    "from": 1982,
-    "to": 1986,
-    "article": "Salvador Jorge Blanco",
-    "dynasty": null
-   },
-   {
     "q": "Q5972763",
     "name": "Jacobo Majluta Azar",
     "from": 1982,
     "to": 1982,
     "article": "Jacobo Majluta",
+    "dynasty": null
+   },
+   {
+    "q": "Q562002",
+    "name": "Salvador Jorge Blanco",
+    "from": 1982,
+    "to": 1986,
+    "article": "Salvador Jorge Blanco",
     "dynasty": null
    },
    {
@@ -69829,20 +69939,20 @@
   ],
   "terms": [
    {
-    "q": "Q71604",
-    "name": "Robert Heinrich Wagner",
-    "from": 1933,
-    "to": 1945,
-    "article": "Robert Heinrich Wagner",
-    "dynasty": null
-   },
-   {
     "q": "Q352",
     "name": "Adolf Hitler",
     "from": 1933,
     "to": 1945,
     "article": "Adolf Hitler",
     "dynasty": "Hitler Family"
+   },
+   {
+    "q": "Q71604",
+    "name": "Robert Heinrich Wagner",
+    "from": 1933,
+    "to": 1945,
+    "article": "Robert Heinrich Wagner",
+    "dynasty": null
    },
    {
     "q": "Q47906",
@@ -69858,14 +69968,6 @@
     "from": 1933,
     "to": 1945,
     "article": "Franz Ritter von Epp",
-    "dynasty": null
-   },
-   {
-    "q": "Q561303",
-    "name": "Nicolas Grunitzky",
-    "from": 1963,
-    "to": 1967,
-    "article": "Nicolas Grunitzky",
     "dynasty": null
    }
   ]
@@ -70653,19 +70755,19 @@
     "dynasty": "House of Saxe-Coburg and Gotha"
    },
    {
-    "q": "Q590227",
-    "name": "Edward VIII",
-    "from": 1936,
-    "to": 1936,
-    "article": "Edward VIII",
-    "dynasty": "House of Windsor"
-   },
-   {
     "q": "Q280856",
     "name": "George VI",
     "from": 1936,
     "to": 1948,
     "article": "George VI",
+    "dynasty": "House of Windsor"
+   },
+   {
+    "q": "Q590227",
+    "name": "Edward VIII",
+    "from": 1936,
+    "to": 1936,
+    "article": "Edward VIII",
     "dynasty": "House of Windsor"
    }
   ]
@@ -72345,19 +72447,19 @@
     "dynasty": "Imperial House of Japan"
    },
    {
-    "q": "Q357221",
-    "name": "Go-Horikawa",
-    "from": 1221,
-    "to": 1232,
-    "article": "Emperor Go-Horikawa",
-    "dynasty": "Imperial House of Japan"
-   },
-   {
     "q": "Q357253",
     "name": "Emperor Chūkyō",
     "from": 1221,
     "to": 1221,
     "article": "Emperor Chūkyō",
+    "dynasty": "Imperial House of Japan"
+   },
+   {
+    "q": "Q357221",
+    "name": "Go-Horikawa",
+    "from": 1221,
+    "to": 1232,
+    "article": "Emperor Go-Horikawa",
     "dynasty": "Imperial House of Japan"
    },
    {
@@ -72776,19 +72878,19 @@
     "dynasty": null
    },
    {
-    "q": "Q189145",
-    "name": "Антонио Лопес де Санта-Анна",
-    "from": 1833,
-    "to": 1833,
-    "article": "Antonio López de Santa Anna",
-    "dynasty": null
-   },
-   {
     "q": "Q358534",
     "name": "Валентин Гомес Фариас",
     "from": 1833,
     "to": 1834,
     "article": "Valentín Gómez Farías",
+    "dynasty": null
+   },
+   {
+    "q": "Q189145",
+    "name": "Антонио Лопес де Санта-Анна",
+    "from": 1833,
+    "to": 1833,
+    "article": "Antonio López de Santa Anna",
     "dynasty": null
    },
    {
@@ -72832,19 +72934,19 @@
     "dynasty": null
    },
    {
-    "q": "Q354678",
-    "name": "Anastasio Bustamante",
-    "from": 1839,
-    "to": 1841,
-    "article": "Anastasio Bustamante",
-    "dynasty": null
-   },
-   {
     "q": "Q189145",
     "name": "Антонио Лопес де Санта-Анна",
     "from": 1839,
     "to": 1839,
     "article": "Antonio López de Santa Anna",
+    "dynasty": null
+   },
+   {
+    "q": "Q354678",
+    "name": "Anastasio Bustamante",
+    "from": 1839,
+    "to": 1841,
+    "article": "Anastasio Bustamante",
     "dynasty": null
    },
    {
@@ -72928,19 +73030,19 @@
     "dynasty": null
    },
    {
-    "q": "Q358534",
-    "name": "Валентин Гомес Фариас",
-    "from": 1846,
-    "to": 1847,
-    "article": "Valentín Gómez Farías",
-    "dynasty": null
-   },
-   {
     "q": "Q1837971",
     "name": "José Mariano Salas",
     "from": 1846,
     "to": 1846,
     "article": "José Mariano Salas",
+    "dynasty": null
+   },
+   {
+    "q": "Q358534",
+    "name": "Валентин Гомес Фариас",
+    "from": 1846,
+    "to": 1847,
+    "article": "Valentín Gómez Farías",
     "dynasty": null
    },
    {
@@ -72952,19 +73054,19 @@
     "dynasty": null
    },
    {
-    "q": "Q189145",
-    "name": "Антонио Лопес де Санта-Анна",
-    "from": 1847,
-    "to": 1847,
-    "article": "Antonio López de Santa Anna",
-    "dynasty": null
-   },
-   {
     "q": "Q561564",
     "name": "Manuel de la Peña y Peña",
     "from": 1847,
     "to": 1847,
     "article": "Manuel de la Peña y Peña",
+    "dynasty": null
+   },
+   {
+    "q": "Q189145",
+    "name": "Антонио Лопес де Санта-Анна",
+    "from": 1847,
+    "to": 1847,
+    "article": "Antonio López de Santa Anna",
     "dynasty": null
    },
    {
@@ -72976,19 +73078,19 @@
     "dynasty": null
    },
    {
-    "q": "Q189145",
-    "name": "Антонио Лопес де Санта-Анна",
-    "from": 1853,
-    "to": 1855,
-    "article": "Antonio López de Santa Anna",
-    "dynasty": null
-   },
-   {
     "q": "Q766298",
     "name": "Juan Bautista Ceballos",
     "from": 1853,
     "to": 1853,
     "article": "Juan Bautista Ceballos",
+    "dynasty": null
+   },
+   {
+    "q": "Q189145",
+    "name": "Антонио Лопес де Санта-Анна",
+    "from": 1853,
+    "to": 1855,
+    "article": "Antonio López de Santa Anna",
     "dynasty": null
    },
    {
@@ -73193,7 +73295,7 @@
    },
    {
     "q": "Q296718",
-    "name": "Lázaro Cárdenas",
+    "name": "Lázaro Cárdenas segundo",
     "from": 1934,
     "to": 1940,
     "article": "Lázaro Cárdenas",
@@ -73414,14 +73516,6 @@
   ],
   "terms": [
    {
-    "q": "Q450271",
-    "name": "Francisco Pi y Margall",
-    "from": 1873,
-    "to": 1873,
-    "article": "Francesc Pi i Margall",
-    "dynasty": null
-   },
-   {
     "q": "Q553120",
     "name": "Estanislao Figueras",
     "from": 1873,
@@ -73435,6 +73529,14 @@
     "from": 1873,
     "to": 1874,
     "article": "Emilio Castelar",
+    "dynasty": null
+   },
+   {
+    "q": "Q450271",
+    "name": "Francisco Pi y Margall",
+    "from": 1873,
+    "to": 1873,
+    "article": "Francesc Pi i Margall",
     "dynasty": null
    },
    {
@@ -73979,19 +74081,19 @@
     "dynasty": null
    },
    {
-    "q": "Q34982",
-    "name": "João Goulart",
-    "from": 1961,
-    "to": 1964,
-    "article": "João Goulart",
-    "dynasty": null
-   },
-   {
     "q": "Q192361",
     "name": "Pascoal Ranieri Mazzilli",
     "from": 1961,
     "to": 1961,
     "article": "Ranieri Mazzilli",
+    "dynasty": null
+   },
+   {
+    "q": "Q34982",
+    "name": "João Goulart",
+    "from": 1961,
+    "to": 1964,
+    "article": "João Goulart",
     "dynasty": null
    },
    {
@@ -74153,14 +74255,6 @@
     "to": null,
     "article": "Luiz Inácio Lula da Silva",
     "dynasty": null
-   },
-   {
-    "q": "Q4215159",
-    "name": "Rafael de Orléans-Bragança",
-    "from": 2026,
-    "to": null,
-    "article": "Rafael of Orléans-Braganza",
-    "dynasty": "House of Orléans-Braganza"
    }
   ]
  },
@@ -74463,6 +74557,14 @@
     "dynasty": null
    },
    {
+    "q": "Q449356",
+    "name": "Manuel Urrutia Lleó",
+    "from": 1959,
+    "to": 1959,
+    "article": "Manuel Urrutia Lleó",
+    "dynasty": null
+   },
+   {
     "q": "Q3357913",
     "name": "Carlos Manuel Piedra",
     "from": 1959,
@@ -74476,14 +74578,6 @@
     "from": 1959,
     "to": 1976,
     "article": "Osvaldo Dorticós Torrado",
-    "dynasty": null
-   },
-   {
-    "q": "Q449356",
-    "name": "Manuel Urrutia Lleó",
-    "from": 1959,
-    "to": 1959,
-    "article": "Manuel Urrutia Lleó",
     "dynasty": null
    },
    {
@@ -74582,19 +74676,19 @@
     "dynasty": null
    },
    {
-    "q": "Q708351",
-    "name": "Harmodio Arias Madrid",
-    "from": 1931,
-    "to": 1931,
-    "article": "Harmodio Arias Madrid",
-    "dynasty": null
-   },
-   {
     "q": "Q338983",
     "name": "Ricardo Joaquín Alfaro Jované",
     "from": 1931,
     "to": 1932,
     "article": "Ricardo J. Alfaro",
+    "dynasty": null
+   },
+   {
+    "q": "Q708351",
+    "name": "Harmodio Arias Madrid",
+    "from": 1931,
+    "to": 1931,
+    "article": "Harmodio Arias Madrid",
     "dynasty": null
    },
    {
@@ -75331,19 +75425,19 @@
     "dynasty": null
    },
    {
-    "q": "Q3108905",
-    "name": "Skënder Gjinushi",
-    "from": 1997,
-    "to": 1997,
-    "article": "Skënder Gjinushi",
-    "dynasty": null
-   },
-   {
     "q": "Q294250",
     "name": "Rexhep Meidani",
     "from": 1997,
     "to": 2002,
     "article": "Rexhep Meidani",
+    "dynasty": null
+   },
+   {
+    "q": "Q3108905",
+    "name": "Skënder Gjinushi",
+    "from": 1997,
+    "to": 1997,
+    "article": "Skënder Gjinushi",
     "dynasty": null
    },
    {
@@ -75520,6 +75614,14 @@
     "dynasty": null
    },
    {
+    "q": "Q319912",
+    "name": "Abulfaz Elchibey",
+    "from": 1992,
+    "to": 1993,
+    "article": "Abulfaz Elchibey",
+    "dynasty": null
+   },
+   {
     "q": "Q355850",
     "name": "Ayaz Mutallibov",
     "from": 1992,
@@ -75533,14 +75635,6 @@
     "from": 1992,
     "to": 1992,
     "article": "Yagub Mammadov (politician)",
-    "dynasty": null
-   },
-   {
-    "q": "Q319912",
-    "name": "Abulfaz Elchibey",
-    "from": 1992,
-    "to": 1993,
-    "article": "Abulfaz Elchibey",
     "dynasty": null
    },
    {
@@ -75982,11 +76076,11 @@
     "dynasty": null
    },
    {
-    "q": "Q2620796",
-    "name": "Dragan Maršićanin",
+    "q": "Q581943",
+    "name": "Predrag Marković",
     "from": 2004,
     "to": 2004,
-    "article": "Dragan Maršićanin",
+    "article": "Predrag Marković",
     "dynasty": null
    },
    {
@@ -75998,19 +76092,19 @@
     "dynasty": null
    },
    {
-    "q": "Q581943",
-    "name": "Predrag Marković",
-    "from": 2004,
-    "to": 2004,
-    "article": "Predrag Marković",
-    "dynasty": null
-   },
-   {
     "q": "Q526389",
     "name": "Vojislav Mihailović",
     "from": 2004,
     "to": 2004,
     "article": "Vojislav Mihailović",
+    "dynasty": null
+   },
+   {
+    "q": "Q2620796",
+    "name": "Dragan Maršićanin",
+    "from": 2004,
+    "to": 2004,
+    "article": "Dragan Maršićanin",
     "dynasty": null
    },
    {
@@ -76041,8 +76135,16 @@
     "q": "Q26258815",
     "name": "Ana Brnabić",
     "from": 2026,
-    "to": null,
+    "to": 2026,
     "article": "Ana Brnabić",
+    "dynasty": null
+   },
+   {
+    "q": "Q142195374",
+    "name": "Александр Чупич",
+    "from": 2026,
+    "to": null,
+    "article": "Aleksandar Čupić",
     "dynasty": null
    }
   ]
@@ -76259,19 +76361,19 @@
     "dynasty": null
    },
    {
-    "q": "Q788903",
-    "name": "András Baka",
-    "from": 2026,
-    "to": null,
-    "article": "András Baka",
-    "dynasty": null
-   },
-   {
     "q": "Q136408471",
     "name": "Ágnes Forsthoffer",
     "from": 2026,
     "to": 2026,
     "article": "Ágnes Forsthoffer",
+    "dynasty": null
+   },
+   {
+    "q": "Q788903",
+    "name": "András Baka",
+    "from": 2026,
+    "to": null,
+    "article": "András Baka",
     "dynasty": null
    }
   ]
@@ -76472,14 +76574,6 @@
     "dynasty": null
    },
    {
-    "q": "Q887238",
-    "name": "Jaan Teemant",
-    "from": 1932,
-    "to": 1932,
-    "article": "Jaan Teemant",
-    "dynasty": null
-   },
-   {
     "q": "Q126704",
     "name": "Kaarel Eenpalu",
     "from": 1932,
@@ -76496,11 +76590,11 @@
     "dynasty": null
    },
    {
-    "q": "Q710956",
-    "name": "Jaan Tõnisson",
-    "from": 1933,
-    "to": 1933,
-    "article": "Jaan Tõnisson",
+    "q": "Q887238",
+    "name": "Jaan Teemant",
+    "from": 1932,
+    "to": 1932,
+    "article": "Jaan Teemant",
     "dynasty": null
    },
    {
@@ -76509,6 +76603,14 @@
     "from": 1933,
     "to": 1934,
     "article": "Konstantin Päts",
+    "dynasty": null
+   },
+   {
+    "q": "Q710956",
+    "name": "Jaan Tõnisson",
+    "from": 1933,
+    "to": 1933,
+    "article": "Jaan Tõnisson",
     "dynasty": null
    },
    {
@@ -76796,19 +76898,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2093627",
-    "name": "Pauls Kalniņš",
-    "from": 1927,
-    "to": 1927,
-    "article": "Pauls Kalniņš",
-    "dynasty": null
-   },
-   {
     "q": "Q366054",
     "name": "Gustavs Zemgals",
     "from": 1927,
     "to": 1930,
     "article": "Gustavs Zemgals",
+    "dynasty": null
+   },
+   {
+    "q": "Q2093627",
+    "name": "Pauls Kalniņš",
+    "from": 1927,
+    "to": 1927,
+    "article": "Pauls Kalniņš",
     "dynasty": null
    },
    {
@@ -77551,10 +77653,18 @@
    },
    {
     "q": "Q93330",
-    "name": "Juan Perón",
+    "name": "Juan Domingo Perón",
     "from": 1946,
     "to": 1955,
     "article": "Juan Perón",
+    "dynasty": null
+   },
+   {
+    "q": "Q188974",
+    "name": "Pedro Eugenio Aramburu",
+    "from": 1955,
+    "to": 1958,
+    "article": "Pedro Eugenio Aramburu",
     "dynasty": null
    },
    {
@@ -77571,14 +77681,6 @@
     "from": 1955,
     "to": 1955,
     "article": "Eduardo Lonardi",
-    "dynasty": null
-   },
-   {
-    "q": "Q188974",
-    "name": "Pedro Eugenio Aramburu",
-    "from": 1955,
-    "to": 1958,
-    "article": "Pedro Eugenio Aramburu",
     "dynasty": null
    },
    {
@@ -77631,7 +77733,7 @@
    },
    {
     "q": "Q93330",
-    "name": "Juan Perón",
+    "name": "Juan Domingo Perón",
     "from": 1973,
     "to": 1974,
     "article": "Juan Perón",
@@ -77670,19 +77772,19 @@
     "dynasty": "Familia Videla"
    },
    {
-    "q": "Q313996",
-    "name": "Roberto Eduardo Viola",
-    "from": 1981,
-    "to": 1981,
-    "article": "Roberto Eduardo Viola",
-    "dynasty": null
-   },
-   {
     "q": "Q124993",
     "name": "Leopoldo Galtieri",
     "from": 1981,
     "to": 1982,
     "article": "Leopoldo Galtieri",
+    "dynasty": null
+   },
+   {
+    "q": "Q313996",
+    "name": "Roberto Eduardo Viola",
+    "from": 1981,
+    "to": 1981,
+    "article": "Roberto Eduardo Viola",
     "dynasty": null
    },
    {
@@ -77742,19 +77844,19 @@
     "dynasty": null
    },
    {
-    "q": "Q312358",
-    "name": "Adolfo Rodríguez Saá",
-    "from": 2001,
-    "to": 2001,
-    "article": "Adolfo Rodríguez Saá",
-    "dynasty": null
-   },
-   {
     "q": "Q336226",
     "name": "Eduardo Camaño",
     "from": 2001,
     "to": 2002,
     "article": "Eduardo Camaño",
+    "dynasty": null
+   },
+   {
+    "q": "Q312358",
+    "name": "Adolfo Rodríguez Saá",
+    "from": 2001,
+    "to": 2001,
+    "article": "Adolfo Rodríguez Saá",
     "dynasty": null
    },
    {
@@ -77829,11 +77931,51 @@
     "dynasty": null
    },
    {
+    "q": "Q726156",
+    "name": "Tom Naudé",
+    "from": 1967,
+    "to": 1968,
+    "article": "Tom Naudé",
+    "dynasty": null
+   },
+   {
+    "q": "Q886942",
+    "name": "Jacobus Johannes Fouché",
+    "from": 1968,
+    "to": 1975,
+    "article": "Jim Fouché",
+    "dynasty": null
+   },
+   {
+    "q": "Q726161",
+    "name": "Nicolaas Johannes Diederichs",
+    "from": 1975,
+    "to": 1978,
+    "article": "Nico Diederichs",
+    "dynasty": null
+   },
+   {
+    "q": "Q726202",
+    "name": "Johannes de Klerk",
+    "from": 1975,
+    "to": 1975,
+    "article": "Jan de Klerk",
+    "dynasty": null
+   },
+   {
     "q": "Q313903",
     "name": "B. J. Vorster",
     "from": 1978,
     "to": 1979,
     "article": "John Vorster",
+    "dynasty": null
+   },
+   {
+    "q": "Q359566",
+    "name": "Marais Viljoen",
+    "from": 1978,
+    "to": 1978,
+    "article": "Marais Viljoen",
     "dynasty": null
    },
    {
@@ -77853,19 +77995,19 @@
     "dynasty": null
    },
    {
-    "q": "Q151813",
-    "name": "F. W. de Klerk",
-    "from": 1989,
-    "to": 1994,
-    "article": "F. W. de Klerk",
-    "dynasty": null
-   },
-   {
     "q": "Q1077326",
     "name": "Jan Christiaan Heunis",
     "from": 1989,
     "to": 1989,
     "article": "Chris Heunis",
+    "dynasty": null
+   },
+   {
+    "q": "Q151813",
+    "name": "F. W. de Klerk",
+    "from": 1989,
+    "to": 1994,
+    "article": "F. W. de Klerk",
     "dynasty": null
    },
    {
@@ -78291,6 +78433,14 @@
     "dynasty": "Prasat Thong dynasty"
    },
    {
+    "q": "Q718197",
+    "name": "Narai",
+    "from": 1656,
+    "to": 1688,
+    "article": "Narai",
+    "dynasty": "Prasat Thong dynasty"
+   },
+   {
     "q": "Q889431",
     "name": "Si Suthammaracha",
     "from": 1656,
@@ -78304,14 +78454,6 @@
     "from": 1656,
     "to": 1656,
     "article": "Sanphet VI (Chai)",
-    "dynasty": "Prasat Thong dynasty"
-   },
-   {
-    "q": "Q718197",
-    "name": "Narai",
-    "from": 1656,
-    "to": 1688,
-    "article": "Narai",
     "dynasty": "Prasat Thong dynasty"
    },
    {
@@ -78347,19 +78489,19 @@
     "dynasty": "Ban Phlu Luang dynasty"
    },
    {
-    "q": "Q889151",
-    "name": "Uthumphon",
-    "from": 1758,
-    "to": 1758,
-    "article": "Uthumphon",
-    "dynasty": "Ban Phlu Luang dynasty"
-   },
-   {
     "q": "Q779323",
     "name": "Ekkathat",
     "from": 1758,
     "to": 1767,
     "article": "Ekkathat",
+    "dynasty": "Ban Phlu Luang dynasty"
+   },
+   {
+    "q": "Q889151",
+    "name": "Uthumphon",
+    "from": 1758,
+    "to": 1758,
+    "article": "Uthumphon",
     "dynasty": "Ban Phlu Luang dynasty"
    },
    {
@@ -78657,19 +78799,19 @@
     "dynasty": null
    },
    {
-    "q": "Q34982",
-    "name": "João Goulart",
-    "from": 1961,
-    "to": 1964,
-    "article": "João Goulart",
-    "dynasty": null
-   },
-   {
     "q": "Q192361",
     "name": "Pascoal Ranieri Mazzilli",
     "from": 1961,
     "to": 1961,
     "article": "Ranieri Mazzilli",
+    "dynasty": null
+   },
+   {
+    "q": "Q34982",
+    "name": "João Goulart",
+    "from": 1961,
+    "to": 1964,
+    "article": "João Goulart",
     "dynasty": null
    },
    {
@@ -78831,14 +78973,6 @@
     "to": null,
     "article": "Luiz Inácio Lula da Silva",
     "dynasty": null
-   },
-   {
-    "q": "Q4215159",
-    "name": "Rafael de Orléans-Bragança",
-    "from": 2026,
-    "to": null,
-    "article": "Rafael of Orléans-Braganza",
-    "dynasty": "House of Orléans-Braganza"
    }
   ]
  },
@@ -79086,19 +79220,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886431",
-    "name": "François Denys Légitime",
-    "from": 1888,
-    "to": 1889,
-    "article": "François Denys Légitime",
-    "dynasty": null
-   },
-   {
     "q": "Q886456",
     "name": "Pierre Théoma Boisrond-Canal",
     "from": 1888,
     "to": 1888,
     "article": "Pierre Théoma Boisrond-Canal",
+    "dynasty": null
+   },
+   {
+    "q": "Q886431",
+    "name": "François Denys Légitime",
+    "from": 1888,
+    "to": 1889,
+    "article": "François Denys Légitime",
     "dynasty": null
    },
    {
@@ -79190,19 +79324,19 @@
     "dynasty": null
    },
    {
-    "q": "Q886436",
-    "name": "Vilbrun Guillaume Sam",
-    "from": 1915,
-    "to": 1915,
-    "article": "Vilbrun Guillaume Sam",
-    "dynasty": null
-   },
-   {
     "q": "Q268439",
     "name": "Philippe Sudré Dartiguenave",
     "from": 1915,
     "to": 1922,
     "article": "Philippe Sudré Dartiguenave",
+    "dynasty": null
+   },
+   {
+    "q": "Q886436",
+    "name": "Vilbrun Guillaume Sam",
+    "from": 1915,
+    "to": 1915,
+    "article": "Vilbrun Guillaume Sam",
     "dynasty": null
    },
    {
@@ -79214,14 +79348,6 @@
     "dynasty": null
    },
    {
-    "q": "Q886213",
-    "name": "Stenio Vincent",
-    "from": 1930,
-    "to": 1941,
-    "article": "Sténio Vincent",
-    "dynasty": null
-   },
-   {
     "q": "Q886478",
     "name": "Louis Eugene Roy",
     "from": 1930,
@@ -79230,11 +79356,27 @@
     "dynasty": null
    },
    {
+    "q": "Q886213",
+    "name": "Stenio Vincent",
+    "from": 1930,
+    "to": 1941,
+    "article": "Sténio Vincent",
+    "dynasty": null
+   },
+   {
     "q": "Q274660",
     "name": "Élie Lescot",
     "from": 1941,
     "to": 1946,
     "article": "Élie Lescot",
+    "dynasty": null
+   },
+   {
+    "q": "Q1442445",
+    "name": "Franck Lavaud",
+    "from": 1946,
+    "to": 1946,
+    "article": "Franck Lavaud",
     "dynasty": null
    },
    {
@@ -79248,8 +79390,8 @@
    {
     "q": "Q1442445",
     "name": "Franck Lavaud",
-    "from": 1946,
-    "to": 1946,
+    "from": 1950,
+    "to": 1950,
     "article": "Franck Lavaud",
     "dynasty": null
    },
@@ -79262,14 +79404,6 @@
     "dynasty": null
    },
    {
-    "q": "Q1442445",
-    "name": "Franck Lavaud",
-    "from": 1950,
-    "to": 1950,
-    "article": "Franck Lavaud",
-    "dynasty": null
-   },
-   {
     "q": "Q370742",
     "name": "Joseph Nemours Pierre-Louis",
     "from": 1956,
@@ -79278,11 +79412,11 @@
     "dynasty": null
    },
    {
-    "q": "Q605467",
-    "name": "Antonio Thrasybule Kébreau",
+    "q": "Q187697",
+    "name": "François Duvalier",
     "from": 1957,
-    "to": 1957,
-    "article": "Antonio Thrasybule Kébreau",
+    "to": 1971,
+    "article": "François Duvalier",
     "dynasty": null
    },
    {
@@ -79302,11 +79436,11 @@
     "dynasty": null
    },
    {
-    "q": "Q187697",
-    "name": "François Duvalier",
+    "q": "Q605467",
+    "name": "Antonio Thrasybule Kébreau",
     "from": 1957,
-    "to": 1971,
-    "article": "François Duvalier",
+    "to": 1957,
+    "article": "Antonio Thrasybule Kébreau",
     "dynasty": null
    },
    {
@@ -79569,19 +79703,19 @@
     "dynasty": null
    },
    {
-    "q": "Q192512",
-    "name": "Mengistu Haile Mariam",
-    "from": 1974,
-    "to": 1974,
-    "article": "Mengistu Haile Mariam",
-    "dynasty": null
-   },
-   {
     "q": "Q659082",
     "name": "Tafari Benti",
     "from": 1974,
     "to": 1977,
     "article": "Tafari Benti",
+    "dynasty": null
+   },
+   {
+    "q": "Q192512",
+    "name": "Mengistu Haile Mariam",
+    "from": 1974,
+    "to": 1974,
+    "article": "Mengistu Haile Mariam",
     "dynasty": null
    },
    {
@@ -79705,19 +79839,19 @@
     "dynasty": null
    },
    {
-    "q": "Q543316",
-    "name": "Bechara El Khoury",
-    "from": 1943,
-    "to": 1952,
-    "article": "Bechara El Khoury",
-    "dynasty": null
-   },
-   {
     "q": "Q275070",
     "name": "Émile Eddé",
     "from": 1943,
     "to": 1943,
     "article": "Émile Eddé",
+    "dynasty": null
+   },
+   {
+    "q": "Q543316",
+    "name": "Bechara El Khoury",
+    "from": 1943,
+    "to": 1952,
+    "article": "Bechara El Khoury",
     "dynasty": null
    },
    {
@@ -79960,6 +80094,14 @@
     "dynasty": null
    },
    {
+    "q": "Q2787996",
+    "name": "Horik I",
+    "from": 813,
+    "to": 854,
+    "article": "Horik I",
+    "dynasty": null
+   },
+   {
     "q": "Q714874",
     "name": "Harald Klak",
     "from": 819,
@@ -79986,8 +80128,8 @@
    {
     "q": "Q442876",
     "name": "Harthacnut I of Denmark",
-    "from": 917,
-    "to": 934,
+    "from": 910,
+    "to": 920,
     "article": "Harthacnut I of Denmark",
     "dynasty": "House of Knýtlinga"
    },
@@ -80534,19 +80676,19 @@
   ],
   "terms": [
    {
-    "q": "Q153832",
-    "name": "Alcide De Gasperi",
-    "from": 1946,
-    "to": 1946,
-    "article": "Alcide De Gasperi",
-    "dynasty": null
-   },
-   {
     "q": "Q1245",
     "name": "Enrico de Nicola",
     "from": 1946,
     "to": 1948,
     "article": "Enrico De Nicola",
+    "dynasty": null
+   },
+   {
+    "q": "Q153832",
+    "name": "Alcide De Gasperi",
+    "from": 1946,
+    "to": 1946,
+    "article": "Alcide De Gasperi",
     "dynasty": null
    },
    {
@@ -81098,7 +81240,7 @@
    },
    {
     "q": "Q360113",
-    "name": "José Paciano Laurel",
+    "name": "Jose P. Laurel",
     "from": 1943,
     "to": 1945,
     "article": "Jose P. Laurel",
@@ -81951,19 +82093,19 @@
     "dynasty": null
    },
    {
-    "q": "Q788903",
-    "name": "András Baka",
-    "from": 2026,
-    "to": null,
-    "article": "András Baka",
-    "dynasty": null
-   },
-   {
     "q": "Q136408471",
     "name": "Ágnes Forsthoffer",
     "from": 2026,
     "to": 2026,
     "article": "Ágnes Forsthoffer",
+    "dynasty": null
+   },
+   {
+    "q": "Q788903",
+    "name": "András Baka",
+    "from": 2026,
+    "to": null,
+    "article": "András Baka",
     "dynasty": null
    }
   ]
@@ -82077,11 +82219,11 @@
     "dynasty": null
    },
    {
-    "q": "Q469415",
-    "name": "Ho Chong",
+    "q": "Q16094998",
+    "name": "Paek Nak-chun",
     "from": 1960,
     "to": 1960,
-    "article": "Ho Chong",
+    "article": "Baek Nak-jun",
     "dynasty": null
    },
    {
@@ -82093,11 +82235,11 @@
     "dynasty": null
    },
    {
-    "q": "Q16094998",
-    "name": "Paek Nak-chun",
+    "q": "Q469415",
+    "name": "Ho Chong",
     "from": 1960,
     "to": 1960,
-    "article": "Baek Nak-jun",
+    "article": "Ho Chong",
     "dynasty": null
    },
    {
@@ -82253,19 +82395,19 @@
     "dynasty": null
    },
    {
-    "q": "Q356666",
-    "name": "Han Duck-soo",
-    "from": 2024,
-    "to": 2024,
-    "article": "Han Duck-soo",
-    "dynasty": null
-   },
-   {
     "q": "Q31178879",
     "name": "Choi Sang-mok",
     "from": 2024,
     "to": 2025,
     "article": "Choi Sang-mok",
+    "dynasty": null
+   },
+   {
+    "q": "Q356666",
+    "name": "Han Duck-soo",
+    "from": 2024,
+    "to": 2024,
+    "article": "Han Duck-soo",
     "dynasty": null
    },
    {
@@ -82277,19 +82419,19 @@
     "dynasty": null
    },
    {
-    "q": "Q356666",
-    "name": "Han Duck-soo",
-    "from": 2025,
-    "to": 2025,
-    "article": "Han Duck-soo",
-    "dynasty": null
-   },
-   {
     "q": "Q16091128",
     "name": "Lee Ju-ho",
     "from": 2025,
     "to": 2025,
     "article": "Lee Ju-ho",
+    "dynasty": null
+   },
+   {
+    "q": "Q356666",
+    "name": "Han Duck-soo",
+    "from": 2025,
+    "to": 2025,
+    "article": "Han Duck-soo",
     "dynasty": null
    }
   ]
@@ -82357,7 +82499,7 @@
    },
    {
     "q": "Q1538702",
-    "name": "Gotabaya Rajapaksa",
+    "name": "Gotabhaya Rajapaksa",
     "from": 2019,
     "to": 2022,
     "article": "Gotabaya Rajapaksa",
@@ -82514,19 +82656,19 @@
     "dynasty": null
    },
    {
-    "q": "Q181832",
-    "name": "Moshe Katsav",
-    "from": 2000,
-    "to": 2007,
-    "article": "Moshe Katsav",
-    "dynasty": null
-   },
-   {
     "q": "Q736237",
     "name": "Abraham Burg",
     "from": 2000,
     "to": 2000,
     "article": "Avraham Burg",
+    "dynasty": null
+   },
+   {
+    "q": "Q181832",
+    "name": "Moshe Katsav",
+    "from": 2000,
+    "to": 2007,
+    "article": "Moshe Katsav",
     "dynasty": null
    },
    {
@@ -83038,20 +83180,20 @@
     "dynasty": "House of Kaczyński"
    },
    {
-    "q": "Q42939",
-    "name": "Bronisław Komorowski",
-    "from": 2010,
-    "to": 2015,
-    "article": "Bronisław Komorowski",
-    "dynasty": "House of Komorowski (Korczak)"
-   },
-   {
     "q": "Q362851",
     "name": "Grzegorz Schetyna",
     "from": 2010,
     "to": 2010,
     "article": "Grzegorz Schetyna",
     "dynasty": null
+   },
+   {
+    "q": "Q42939",
+    "name": "Bronisław Komorowski",
+    "from": 2010,
+    "to": 2015,
+    "article": "Bronisław Komorowski",
+    "dynasty": "House of Komorowski (Korczak)"
    },
    {
     "q": "Q890410",
@@ -83063,7 +83205,7 @@
    },
    {
     "q": "Q9151911",
-    "name": "Анджей Дуда",
+    "name": "Andrzej Duda",
     "from": 2015,
     "to": 2025,
     "article": "Andrzej Duda",
@@ -84366,14 +84508,6 @@
     "dynasty": "Imperial House of Japan"
    },
    {
-    "q": "Q357221",
-    "name": "Go-Horikawa",
-    "from": 1221,
-    "to": 1232,
-    "article": "Emperor Go-Horikawa",
-    "dynasty": "Imperial House of Japan"
-   },
-   {
     "q": "Q357253",
     "name": "Emperor Chūkyō",
     "from": 1221,
@@ -84395,6 +84529,14 @@
     "from": 1221,
     "to": 1221,
     "article": "Emperor Chūkyō",
+    "dynasty": "Imperial House of Japan"
+   },
+   {
+    "q": "Q357221",
+    "name": "Go-Horikawa",
+    "from": 1221,
+    "to": 1232,
+    "article": "Emperor Go-Horikawa",
     "dynasty": "Imperial House of Japan"
    },
    {
@@ -85157,6 +85299,14 @@
     "dynasty": "Burji dynasty"
    },
    {
+    "q": "Q2875067",
+    "name": "Sayf ad-Din Tatar",
+    "from": 1421,
+    "to": 1421,
+    "article": "Sayf al-Din Tatar",
+    "dynasty": "Burji dynasty"
+   },
+   {
     "q": "Q2829259",
     "name": "Al-Mudhàffar Àhmad",
     "from": 1421,
@@ -85170,14 +85320,6 @@
     "from": 1421,
     "to": 1422,
     "article": "Al-Nasir al-Din Muhammad",
-    "dynasty": "Burji dynasty"
-   },
-   {
-    "q": "Q2875067",
-    "name": "Sayf ad-Din Tatar",
-    "from": 1421,
-    "to": 1421,
-    "article": "Sayf al-Din Tatar",
     "dynasty": "Burji dynasty"
    },
    {
@@ -85221,20 +85363,20 @@
     "dynasty": "Burji dynasty"
    },
    {
-    "q": "Q2829257",
-    "name": "Al-Mu'ayyad Shihab al-Din Ahmad",
-    "from": 1460,
-    "to": 1460,
-    "article": "Al-Mu'ayyad Shihab al-Din Ahmad",
-    "dynasty": "Burji dynasty"
-   },
-   {
     "q": "Q2086849",
     "name": "Az-Zâhir Sayf ad-Dîn Khuchqadam",
     "from": 1460,
     "to": 1467,
     "article": "Sayf al-Din Khushqadam",
     "dynasty": null
+   },
+   {
+    "q": "Q2829257",
+    "name": "Al-Mu'ayyad Shihab al-Din Ahmad",
+    "from": 1460,
+    "to": 1460,
+    "article": "Al-Mu'ayyad Shihab al-Din Ahmad",
+    "dynasty": "Burji dynasty"
    },
    {
     "q": "Q2875064",
@@ -85245,19 +85387,19 @@
     "dynasty": null
    },
    {
-    "q": "Q557847",
-    "name": "Qaitbay",
-    "from": 1468,
-    "to": 1496,
-    "article": "Qaitbay",
-    "dynasty": null
-   },
-   {
     "q": "Q301612",
     "name": "Adh-Dhàhir Timurbughà",
     "from": 1468,
     "to": 1468,
     "article": "Timurbugha",
+    "dynasty": null
+   },
+   {
+    "q": "Q557847",
+    "name": "Qaitbay",
+    "from": 1468,
+    "to": 1496,
+    "article": "Qaitbay",
     "dynasty": null
    },
    {
@@ -85507,19 +85649,19 @@
     "dynasty": "Husainid dynasty"
    },
    {
-    "q": "Q2551391",
-    "name": "Mahmud ibn Muhammad",
-    "from": 1814,
-    "to": 1824,
-    "article": "Mahmud ibn Muhammad",
-    "dynasty": "Husainid dynasty"
-   },
-   {
     "q": "Q2723120",
     "name": "Uthman ibn Ali II",
     "from": 1814,
     "to": 1814,
     "article": "Uthman ibn Ali (bey of Tunis)",
+    "dynasty": "Husainid dynasty"
+   },
+   {
+    "q": "Q2551391",
+    "name": "Mahmud ibn Muhammad",
+    "from": 1814,
+    "to": 1824,
+    "article": "Mahmud ibn Muhammad",
     "dynasty": "Husainid dynasty"
    },
    {
@@ -85675,19 +85817,19 @@
     "dynasty": null
    },
    {
-    "q": "Q3318530",
-    "name": "Mohamed Ennaceur",
-    "from": 2019,
-    "to": 2019,
-    "article": "Mohamed Ennaceur",
-    "dynasty": null
-   },
-   {
     "q": "Q16120878",
     "name": "Kais Saied",
     "from": 2019,
     "to": null,
     "article": "Kais Saied",
+    "dynasty": null
+   },
+   {
+    "q": "Q3318530",
+    "name": "Mohamed Ennaceur",
+    "from": 2019,
+    "to": 2019,
+    "article": "Mohamed Ennaceur",
     "dynasty": null
    }
   ]
@@ -86266,19 +86408,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2884740",
-    "name": "Borom Reamea III",
-    "from": 1600,
-    "to": 1600,
-    "article": "Barom Reachea III",
-    "dynasty": null
-   },
-   {
     "q": "Q3191821",
     "name": "Preah Keo Fa I",
     "from": 1600,
     "to": 1603,
     "article": "Kaev Hua I",
+    "dynasty": null
+   },
+   {
+    "q": "Q2884740",
+    "name": "Borom Reamea III",
+    "from": 1600,
+    "to": 1600,
+    "article": "Barom Reachea III",
     "dynasty": null
    },
    {
@@ -86601,6 +86743,14 @@
     "dynasty": null
    },
    {
+    "q": "Q286743",
+    "name": "Sirr Al-Khatim Al-Khalifa",
+    "from": 1964,
+    "to": 1964,
+    "article": "Sirr Al-Khatim Al-Khalifa",
+    "dynasty": null
+   },
+   {
     "q": "Q255545",
     "name": "Ismail al-Azhari",
     "from": 1965,
@@ -86728,19 +86878,19 @@
     "dynasty": null
    },
    {
-    "q": "Q51002",
-    "name": "Jerry Rawlings",
-    "from": 1979,
-    "to": 1979,
-    "article": "Jerry Rawlings",
-    "dynasty": null
-   },
-   {
     "q": "Q50997",
     "name": "Hilla Limann",
     "from": 1979,
     "to": 1981,
     "article": "Hilla Limann",
+    "dynasty": null
+   },
+   {
+    "q": "Q51002",
+    "name": "Jerry Rawlings",
+    "from": 1979,
+    "to": 1979,
+    "article": "Jerry Rawlings",
     "dynasty": null
    },
    {
@@ -87237,19 +87387,19 @@
     "dynasty": null
    },
    {
-    "q": "Q559681",
-    "name": "Richard Ratsimandrava",
-    "from": 1975,
-    "to": 1975,
-    "article": "Richard Ratsimandrava",
-    "dynasty": null
-   },
-   {
     "q": "Q315953",
     "name": "Didier Ratsiraka",
     "from": 1975,
     "to": 1993,
     "article": "Didier Ratsiraka",
+    "dynasty": null
+   },
+   {
+    "q": "Q559681",
+    "name": "Richard Ratsimandrava",
+    "from": 1975,
+    "to": 1975,
+    "article": "Richard Ratsimandrava",
     "dynasty": null
    },
    {
@@ -87436,6 +87586,22 @@
   ],
   "terms": [
    {
+    "q": "Q312667",
+    "name": "Sylvanus Epiphanio Olympio",
+    "from": 1960,
+    "to": 1963,
+    "article": "Sylvanus Olympio",
+    "dynasty": null
+   },
+   {
+    "q": "Q637653",
+    "name": "Emmanuel Bodjollé",
+    "from": 1963,
+    "to": 1963,
+    "article": "Emmanuel Bodjollé",
+    "dynasty": null
+   },
+   {
     "q": "Q561303",
     "name": "Nicolas Grunitzky",
     "from": 1963,
@@ -87614,7 +87780,7 @@
     "q": "Q319153",
     "name": "Hassan Sheikh Mohamud",
     "from": 2022,
-    "to": 2024,
+    "to": null,
     "article": "Hassan Sheikh Mohamud",
     "dynasty": null
    }
@@ -87761,20 +87927,20 @@
     "dynasty": null
    },
    {
-    "q": "Q316495",
-    "name": "Ibrahim al-Jaafari",
-    "from": 2003,
-    "to": 2003,
-    "article": "Ibrahim al-Jaafari",
-    "dynasty": null
-   },
-   {
     "q": "Q307168",
     "name": "Abdul Aziz al-Hakim",
     "from": 2003,
     "to": 2003,
     "article": "Abdul Aziz al-Hakim",
     "dynasty": "Hakim family"
+   },
+   {
+    "q": "Q316495",
+    "name": "Ibrahim al-Jaafari",
+    "from": 2003,
+    "to": 2003,
+    "article": "Ibrahim al-Jaafari",
+    "dynasty": null
    },
    {
     "q": "Q180911",
@@ -87793,19 +87959,19 @@
     "dynasty": null
    },
    {
-    "q": "Q359766",
-    "name": "Adnan Pachachi",
-    "from": 2004,
-    "to": 2004,
-    "article": "Adnan Pachachi",
-    "dynasty": null
-   },
-   {
     "q": "Q4120445",
     "name": "Mohsen Abdel Hamid",
     "from": 2004,
     "to": 2005,
     "article": "Mohsen Abdel Hamid",
+    "dynasty": null
+   },
+   {
+    "q": "Q359766",
+    "name": "Adnan Pachachi",
+    "from": 2004,
+    "to": 2004,
+    "article": "Adnan Pachachi",
     "dynasty": null
    },
    {
@@ -87952,6 +88118,14 @@
     "dynasty": null
    },
    {
+    "q": "Q449356",
+    "name": "Manuel Urrutia Lleó",
+    "from": 1959,
+    "to": 1959,
+    "article": "Manuel Urrutia Lleó",
+    "dynasty": null
+   },
+   {
     "q": "Q3357913",
     "name": "Carlos Manuel Piedra",
     "from": 1959,
@@ -87965,14 +88139,6 @@
     "from": 1959,
     "to": 1976,
     "article": "Osvaldo Dorticós Torrado",
-    "dynasty": null
-   },
-   {
-    "q": "Q449356",
-    "name": "Manuel Urrutia Lleó",
-    "from": 1959,
-    "to": 1959,
-    "article": "Manuel Urrutia Lleó",
     "dynasty": null
    },
    {
@@ -88247,19 +88413,19 @@
     "dynasty": null
    },
    {
-    "q": "Q2871636",
-    "name": "Augustin Poignet",
-    "from": 1968,
-    "to": 1968,
-    "article": "Augustin Poignet",
-    "dynasty": null
-   },
-   {
     "q": "Q248332",
     "name": "Alfred Raoul",
     "from": 1968,
     "to": 1969,
     "article": "Alfred Raoul",
+    "dynasty": null
+   },
+   {
+    "q": "Q2871636",
+    "name": "Augustin Poignet",
+    "from": 1968,
+    "to": 1968,
+    "article": "Augustin Poignet",
     "dynasty": null
    },
    {
@@ -88284,6 +88450,14 @@
     "from": 1979,
     "to": 1979,
     "article": "Jean-Pierre Thystère Tchicaya",
+    "dynasty": null
+   },
+   {
+    "q": "Q57418",
+    "name": "Denis Sassou-Nguesso",
+    "from": 1979,
+    "to": 1992,
+    "article": "Denis Sassou Nguesso",
     "dynasty": null
    },
    {
@@ -88501,19 +88675,19 @@
     "dynasty": null
    },
    {
-    "q": "Q59930",
-    "name": "Hashim al-Atassi",
-    "from": 1949,
-    "to": 1951,
-    "article": "Hashim al-Atassi",
-    "dynasty": null
-   },
-   {
     "q": "Q423228",
     "name": "Sami al-Henaaui",
     "from": 1949,
     "to": 1949,
     "article": "Sami al-Hinnawi",
+    "dynasty": null
+   },
+   {
+    "q": "Q59930",
+    "name": "Hashim al-Atassi",
+    "from": 1949,
+    "to": 1951,
+    "article": "Hashim al-Atassi",
     "dynasty": null
    },
    {
@@ -88557,6 +88731,14 @@
     "dynasty": null
    },
    {
+    "q": "Q169841",
+    "name": "Nazim al-Kudsi",
+    "from": 1961,
+    "to": 1963,
+    "article": "Nazim al-Qudsi",
+    "dynasty": null
+   },
+   {
     "q": "Q888030",
     "name": "Maamun al-Kuzbari",
     "from": 1961,
@@ -88573,11 +88755,11 @@
     "dynasty": null
    },
    {
-    "q": "Q169841",
-    "name": "Nazim al-Kudsi",
-    "from": 1961,
-    "to": 1963,
-    "article": "Nazim al-Qudsi",
+    "q": "Q471449",
+    "name": "Amin al-Hafez",
+    "from": 1963,
+    "to": 1966,
+    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -88586,14 +88768,6 @@
     "from": 1963,
     "to": 1963,
     "article": "Lu'ay al-Atassi",
-    "dynasty": null
-   },
-   {
-    "q": "Q471449",
-    "name": "Amin al-Hafez",
-    "from": 1963,
-    "to": 1966,
-    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -88866,6 +89040,14 @@
     "dynasty": null
    },
    {
+    "q": "Q3511488",
+    "name": "Christopher Okoro Cole",
+    "from": 1971,
+    "to": 1971,
+    "article": "Christopher Okoro Cole",
+    "dynasty": null
+   },
+   {
     "q": "Q515657",
     "name": "Siaka Stevens",
     "from": 1971,
@@ -88887,6 +89069,22 @@
     "from": 1992,
     "to": 1996,
     "article": "Valentine Strasser",
+    "dynasty": null
+   },
+   {
+    "q": "Q673172",
+    "name": "Yahya Kanu",
+    "from": 1992,
+    "to": 1992,
+    "article": "Yahya Kanu",
+    "dynasty": null
+   },
+   {
+    "q": "Q283829",
+    "name": "Julius Maada Bio",
+    "from": 1996,
+    "to": 1996,
+    "article": "Julius Maada Bio",
     "dynasty": null
    },
    {
@@ -89134,6 +89332,22 @@
     "dynasty": null
    },
    {
+    "q": "Q365169",
+    "name": "Félix Malloum",
+    "from": 1975,
+    "to": 1979,
+    "article": "Félix Malloum",
+    "dynasty": null
+   },
+   {
+    "q": "Q3056255",
+    "name": "Noël Milarew Odingar",
+    "from": 1975,
+    "to": 1975,
+    "article": "Noël Milarew Odingar",
+    "dynasty": null
+   },
+   {
     "q": "Q500374",
     "name": "Lol Mahamat Choua",
     "from": 1979,
@@ -89371,19 +89585,19 @@
     "dynasty": null
    },
    {
-    "q": "Q379888",
-    "name": "Johnson Aguiyi-Ironsi",
-    "from": 1966,
-    "to": 1966,
-    "article": "Johnson Aguiyi-Ironsi",
-    "dynasty": null
-   },
-   {
     "q": "Q354695",
     "name": "Yakubu Gowon",
     "from": 1966,
     "to": 1975,
     "article": "Yakubu Gowon",
+    "dynasty": null
+   },
+   {
+    "q": "Q379888",
+    "name": "Johnson Aguiyi-Ironsi",
+    "from": 1966,
+    "to": 1966,
+    "article": "Johnson Aguiyi-Ironsi",
     "dynasty": null
    },
    {
@@ -89609,33 +89823,17 @@
     "dynasty": null
    },
    {
-    "q": "Q529272",
-    "name": "Aboubacar Sangoulé Lamizana",
-    "from": 1966,
-    "to": 1980,
-    "article": "Sangoulé Lamizana",
-    "dynasty": null
-   },
-   {
-    "q": "Q557941",
-    "name": "Saye Zerbo",
-    "from": 1980,
-    "to": 1982,
-    "article": "Saye Zerbo",
-    "dynasty": null
-   },
-   {
-    "q": "Q558209",
-    "name": "Jean-Baptiste Ouédraogo",
-    "from": 1982,
-    "to": 1983,
-    "article": "Jean-Baptiste Ouédraogo",
+    "q": "Q202155",
+    "name": "Thomas Sankara",
+    "from": 1983,
+    "to": 1987,
+    "article": "Thomas Sankara",
     "dynasty": null
    },
    {
     "q": "Q202155",
     "name": "Thomas Sankara",
-    "from": 1983,
+    "from": 1984,
     "to": 1987,
     "article": "Thomas Sankara",
     "dynasty": null
@@ -89705,14 +89903,6 @@
     "dynasty": null
    },
    {
-    "q": "Q16105972",
-    "name": "Michel Kafando",
-    "from": 2015,
-    "to": 2015,
-    "article": "Michel Kafando",
-    "dynasty": null
-   },
-   {
     "q": "Q19628964",
     "name": "Chérif Sy",
     "from": 2015,
@@ -89734,6 +89924,14 @@
     "from": 2015,
     "to": 2016,
     "article": "Abdul-Rab al-Shadadi",
+    "dynasty": null
+   },
+   {
+    "q": "Q16105972",
+    "name": "Michel Kafando",
+    "from": 2015,
+    "to": 2015,
+    "article": "Michel Kafando",
     "dynasty": null
    },
    {
@@ -89778,9 +89976,25 @@
    {
     "q": "Q314355",
     "name": "Diori Hamani",
-    "from": 1960,
+    "from": 1958,
     "to": 1974,
     "article": "Hamani Diori",
+    "dynasty": null
+   },
+   {
+    "q": "Q353198",
+    "name": "Seyni Kountché",
+    "from": 1974,
+    "to": 1987,
+    "article": "Seyni Kountché",
+    "dynasty": null
+   },
+   {
+    "q": "Q448655",
+    "name": "Ali Saibou",
+    "from": 1987,
+    "to": 1993,
+    "article": "Ali Saibou",
     "dynasty": null
    },
    {
@@ -90171,6 +90385,14 @@
     "dynasty": null
    },
    {
+    "q": "Q285662",
+    "name": "El-Ouali Mustapha Sayed",
+    "from": 1976,
+    "to": 1976,
+    "article": "El-Ouali Mustapha Sayed",
+    "dynasty": null
+   },
+   {
     "q": "Q327414",
     "name": "Rabah Bitat",
     "from": 1978,
@@ -90274,19 +90496,19 @@
     "dynasty": null
    },
    {
-    "q": "Q59930",
-    "name": "Hashim al-Atassi",
-    "from": 1949,
-    "to": 1951,
-    "article": "Hashim al-Atassi",
-    "dynasty": null
-   },
-   {
     "q": "Q423228",
     "name": "Sami al-Henaaui",
     "from": 1949,
     "to": 1949,
     "article": "Sami al-Hinnawi",
+    "dynasty": null
+   },
+   {
+    "q": "Q59930",
+    "name": "Hashim al-Atassi",
+    "from": 1949,
+    "to": 1951,
+    "article": "Hashim al-Atassi",
     "dynasty": null
    },
    {
@@ -90330,6 +90552,14 @@
     "dynasty": null
    },
    {
+    "q": "Q169841",
+    "name": "Nazim al-Kudsi",
+    "from": 1961,
+    "to": 1963,
+    "article": "Nazim al-Qudsi",
+    "dynasty": null
+   },
+   {
     "q": "Q888030",
     "name": "Maamun al-Kuzbari",
     "from": 1961,
@@ -90346,11 +90576,11 @@
     "dynasty": null
    },
    {
-    "q": "Q169841",
-    "name": "Nazim al-Kudsi",
-    "from": 1961,
-    "to": 1963,
-    "article": "Nazim al-Qudsi",
+    "q": "Q471449",
+    "name": "Amin al-Hafez",
+    "from": 1963,
+    "to": 1966,
+    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -90359,14 +90589,6 @@
     "from": 1963,
     "to": 1963,
     "article": "Lu'ay al-Atassi",
-    "dynasty": null
-   },
-   {
-    "q": "Q471449",
-    "name": "Amin al-Hafez",
-    "from": 1963,
-    "to": 1966,
-    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -90648,6 +90870,14 @@
     "dynasty": null
    },
    {
+    "q": "Q210069",
+    "name": "Milton Obote",
+    "from": 1980,
+    "to": 1985,
+    "article": "Milton Obote",
+    "dynasty": null
+   },
+   {
     "q": "Q1475486",
     "name": "Saulo Musoke",
     "from": 1980,
@@ -90669,14 +90899,6 @@
     "from": 1980,
     "to": 1980,
     "article": null,
-    "dynasty": null
-   },
-   {
-    "q": "Q210069",
-    "name": "Milton Obote",
-    "from": 1980,
-    "to": 1985,
-    "article": "Milton Obote",
     "dynasty": null
    },
    {
@@ -90743,14 +90965,6 @@
     "dynasty": null
    },
    {
-    "q": "Q457201",
-    "name": "Melchior Ndadaye",
-    "from": 1993,
-    "to": 1993,
-    "article": "Melchior Ndadaye",
-    "dynasty": null
-   },
-   {
     "q": "Q762444",
     "name": "François Ngeze",
     "from": 1993,
@@ -90759,11 +90973,11 @@
     "dynasty": null
    },
    {
-    "q": "Q357830",
-    "name": "Cyprien Ntaryamira",
-    "from": 1994,
-    "to": 1994,
-    "article": "Cyprien Ntaryamira",
+    "q": "Q457201",
+    "name": "Melchior Ndadaye",
+    "from": 1993,
+    "to": 1993,
+    "article": "Melchior Ndadaye",
     "dynasty": null
    },
    {
@@ -90772,6 +90986,14 @@
     "from": 1994,
     "to": 1996,
     "article": "Sylvestre Ntibantunganya",
+    "dynasty": null
+   },
+   {
+    "q": "Q357830",
+    "name": "Cyprien Ntaryamira",
+    "from": 1994,
+    "to": 1994,
+    "article": "Cyprien Ntaryamira",
     "dynasty": null
    },
    {
@@ -90799,19 +91021,19 @@
     "dynasty": null
    },
    {
-    "q": "Q16873213",
-    "name": "Pascal Nyabenda",
-    "from": 2020,
-    "to": 2020,
-    "article": "Pascal Nyabenda",
-    "dynasty": null
-   },
-   {
     "q": "Q27329764",
     "name": "Évariste Ndayishimiye",
     "from": 2020,
     "to": null,
     "article": "Évariste Ndayishimiye",
+    "dynasty": null
+   },
+   {
+    "q": "Q16873213",
+    "name": "Pascal Nyabenda",
+    "from": 2020,
+    "to": 2020,
+    "article": "Pascal Nyabenda",
     "dynasty": null
    }
   ]
@@ -91148,19 +91370,19 @@
     "dynasty": null
    },
    {
-    "q": "Q34982",
-    "name": "João Goulart",
-    "from": 1961,
-    "to": 1964,
-    "article": "João Goulart",
-    "dynasty": null
-   },
-   {
     "q": "Q192361",
     "name": "Pascoal Ranieri Mazzilli",
     "from": 1961,
     "to": 1961,
     "article": "Ranieri Mazzilli",
+    "dynasty": null
+   },
+   {
+    "q": "Q34982",
+    "name": "João Goulart",
+    "from": 1961,
+    "to": 1964,
+    "article": "João Goulart",
     "dynasty": null
    },
    {
@@ -91322,14 +91544,6 @@
     "to": null,
     "article": "Luiz Inácio Lula da Silva",
     "dynasty": null
-   },
-   {
-    "q": "Q4215159",
-    "name": "Rafael de Orléans-Bragança",
-    "from": 2026,
-    "to": null,
-    "article": "Rafael of Orléans-Braganza",
-    "dynasty": "House of Orléans-Braganza"
    }
   ]
  },
@@ -91411,20 +91625,20 @@
     "dynasty": "Moshoeshoe I"
    },
    {
-    "q": "Q459286",
-    "name": "Mamohato of Lesotho",
-    "from": 1970,
-    "to": 1970,
-    "article": "'Mamohato Bereng Seeiso",
-    "dynasty": null
-   },
-   {
     "q": "Q544951",
     "name": "Moshoeshoe II of Lesotho",
     "from": 1970,
     "to": 1990,
     "article": "Moshoeshoe II of Lesotho",
     "dynasty": "Moshoeshoe I"
+   },
+   {
+    "q": "Q459286",
+    "name": "Mamohato of Lesotho",
+    "from": 1970,
+    "to": 1970,
+    "article": "'Mamohato Bereng Seeiso",
+    "dynasty": null
    },
    {
     "q": "Q57537",
@@ -91474,19 +91688,19 @@
   ],
   "terms": [
    {
-    "q": "Q381201",
-    "name": "Arthur Chung",
-    "from": 1970,
-    "to": 1980,
-    "article": "Arthur Chung",
-    "dynasty": null
-   },
-   {
     "q": "Q880984",
     "name": "Edward Luckhoo",
     "from": 1970,
     "to": 1970,
     "article": "Edward Luckhoo",
+    "dynasty": null
+   },
+   {
+    "q": "Q381201",
+    "name": "Arthur Chung",
+    "from": 1970,
+    "to": 1980,
+    "article": "Arthur Chung",
     "dynasty": null
    },
    {
@@ -91860,6 +92074,14 @@
     "dynasty": null
    },
    {
+    "q": "Q8052418",
+    "name": "Yeoh Ghim Seng",
+    "from": 1981,
+    "to": 1981,
+    "article": "Yeoh Ghim Seng",
+    "dynasty": null
+   },
+   {
     "q": "Q457929",
     "name": "Devan Nair",
     "from": 1981,
@@ -91870,8 +92092,8 @@
    {
     "q": "Q8052418",
     "name": "Yeoh Ghim Seng",
-    "from": 1981,
-    "to": 1981,
+    "from": 1985,
+    "to": 1985,
     "article": "Yeoh Ghim Seng",
     "dynasty": null
    },
@@ -91881,14 +92103,6 @@
     "from": 1985,
     "to": 1993,
     "article": "Wee Kim Wee",
-    "dynasty": null
-   },
-   {
-    "q": "Q8052418",
-    "name": "Yeoh Ghim Seng",
-    "from": 1985,
-    "to": 1985,
-    "article": "Yeoh Ghim Seng",
     "dynasty": null
    },
    {
@@ -92057,19 +92271,19 @@
     "dynasty": null
    },
    {
-    "q": "Q15965859",
-    "name": "Ariranga Pillay",
-    "from": 2002,
-    "to": 2002,
-    "article": "Ariranga Pillay",
-    "dynasty": null
-   },
-   {
     "q": "Q204598",
     "name": "Karl Offmann",
     "from": 2002,
     "to": 2003,
     "article": "Karl Offmann",
+    "dynasty": null
+   },
+   {
+    "q": "Q15965859",
+    "name": "Ariranga Pillay",
+    "from": 2002,
+    "to": 2002,
+    "article": "Ariranga Pillay",
     "dynasty": null
    },
    {
@@ -92081,19 +92295,19 @@
     "dynasty": null
    },
    {
-    "q": "Q16628312",
-    "name": "Raouf Bundhun",
-    "from": 2003,
-    "to": 2003,
-    "article": "Raouf Bundhun",
-    "dynasty": null
-   },
-   {
     "q": "Q217566",
     "name": "Anerood Jugnauth",
     "from": 2003,
     "to": 2012,
     "article": "Anerood Jugnauth",
+    "dynasty": null
+   },
+   {
+    "q": "Q16628312",
+    "name": "Raouf Bundhun",
+    "from": 2003,
+    "to": 2003,
+    "article": "Raouf Bundhun",
     "dynasty": null
    },
    {
@@ -92658,6 +92872,14 @@
     "dynasty": "Burji dynasty"
    },
    {
+    "q": "Q2875067",
+    "name": "Sayf ad-Din Tatar",
+    "from": 1421,
+    "to": 1421,
+    "article": "Sayf al-Din Tatar",
+    "dynasty": "Burji dynasty"
+   },
+   {
     "q": "Q2829259",
     "name": "Al-Mudhàffar Àhmad",
     "from": 1421,
@@ -92671,14 +92893,6 @@
     "from": 1421,
     "to": 1422,
     "article": "Al-Nasir al-Din Muhammad",
-    "dynasty": "Burji dynasty"
-   },
-   {
-    "q": "Q2875067",
-    "name": "Sayf ad-Din Tatar",
-    "from": 1421,
-    "to": 1421,
-    "article": "Sayf al-Din Tatar",
     "dynasty": "Burji dynasty"
    },
    {
@@ -92722,20 +92936,20 @@
     "dynasty": "Burji dynasty"
    },
    {
-    "q": "Q2829257",
-    "name": "Al-Mu'ayyad Shihab al-Din Ahmad",
-    "from": 1460,
-    "to": 1460,
-    "article": "Al-Mu'ayyad Shihab al-Din Ahmad",
-    "dynasty": "Burji dynasty"
-   },
-   {
     "q": "Q2086849",
     "name": "Az-Zâhir Sayf ad-Dîn Khuchqadam",
     "from": 1460,
     "to": 1467,
     "article": "Sayf al-Din Khushqadam",
     "dynasty": null
+   },
+   {
+    "q": "Q2829257",
+    "name": "Al-Mu'ayyad Shihab al-Din Ahmad",
+    "from": 1460,
+    "to": 1460,
+    "article": "Al-Mu'ayyad Shihab al-Din Ahmad",
+    "dynasty": "Burji dynasty"
    },
    {
     "q": "Q2875064",
@@ -92746,19 +92960,19 @@
     "dynasty": null
    },
    {
-    "q": "Q557847",
-    "name": "Qaitbay",
-    "from": 1468,
-    "to": 1496,
-    "article": "Qaitbay",
-    "dynasty": null
-   },
-   {
     "q": "Q301612",
     "name": "Adh-Dhàhir Timurbughà",
     "from": 1468,
     "to": 1468,
     "article": "Timurbugha",
+    "dynasty": null
+   },
+   {
+    "q": "Q557847",
+    "name": "Qaitbay",
+    "from": 1468,
+    "to": 1496,
+    "article": "Qaitbay",
     "dynasty": null
    },
    {
@@ -93049,19 +93263,19 @@
     "dynasty": null
    },
    {
-    "q": "Q59930",
-    "name": "Hashim al-Atassi",
-    "from": 1949,
-    "to": 1951,
-    "article": "Hashim al-Atassi",
-    "dynasty": null
-   },
-   {
     "q": "Q423228",
     "name": "Sami al-Henaaui",
     "from": 1949,
     "to": 1949,
     "article": "Sami al-Hinnawi",
+    "dynasty": null
+   },
+   {
+    "q": "Q59930",
+    "name": "Hashim al-Atassi",
+    "from": 1949,
+    "to": 1951,
+    "article": "Hashim al-Atassi",
     "dynasty": null
    },
    {
@@ -93105,6 +93319,14 @@
     "dynasty": null
    },
    {
+    "q": "Q169841",
+    "name": "Nazim al-Kudsi",
+    "from": 1961,
+    "to": 1963,
+    "article": "Nazim al-Qudsi",
+    "dynasty": null
+   },
+   {
     "q": "Q888030",
     "name": "Maamun al-Kuzbari",
     "from": 1961,
@@ -93121,11 +93343,11 @@
     "dynasty": null
    },
    {
-    "q": "Q169841",
-    "name": "Nazim al-Kudsi",
-    "from": 1961,
-    "to": 1963,
-    "article": "Nazim al-Qudsi",
+    "q": "Q471449",
+    "name": "Amin al-Hafez",
+    "from": 1963,
+    "to": 1966,
+    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -93134,14 +93356,6 @@
     "from": 1963,
     "to": 1963,
     "article": "Lu'ay al-Atassi",
-    "dynasty": null
-   },
-   {
-    "q": "Q471449",
-    "name": "Amin al-Hafez",
-    "from": 1963,
-    "to": 1966,
-    "article": "Amin al-Hafiz",
     "dynasty": null
    },
    {
@@ -93914,6 +94128,14 @@
     "dynasty": null
    },
    {
+    "q": "Q24957799",
+    "name": "Võ Thị Ánh Xuân",
+    "from": 2023,
+    "to": 2023,
+    "article": "Võ Thị Ánh Xuân",
+    "dynasty": null
+   },
+   {
     "q": "Q10833302",
     "name": "Võ Văn Thưởng",
     "from": 2023,
@@ -93924,8 +94146,8 @@
    {
     "q": "Q24957799",
     "name": "Võ Thị Ánh Xuân",
-    "from": 2023,
-    "to": 2023,
+    "from": 2024,
+    "to": 2024,
     "article": "Võ Thị Ánh Xuân",
     "dynasty": null
    },
@@ -93935,14 +94157,6 @@
     "from": 2024,
     "to": 2024,
     "article": "Tô Lâm",
-    "dynasty": null
-   },
-   {
-    "q": "Q24957799",
-    "name": "Võ Thị Ánh Xuân",
-    "from": 2024,
-    "to": 2024,
-    "article": "Võ Thị Ánh Xuân",
     "dynasty": null
    },
    {
@@ -94956,19 +95170,19 @@
     "dynasty": "Barakzai dynasty"
    },
    {
-    "q": "Q613704",
-    "name": "Mohammad Yaqub Khan",
-    "from": 1879,
-    "to": 1879,
-    "article": "Mohammad Yaqub Khan",
-    "dynasty": "Barakzai dynasty"
-   },
-   {
     "q": "Q983046",
     "name": "Mohammad Ayub Khan",
     "from": 1879,
     "to": 1880,
     "article": "Mohammad Ayub Khan (Afghanistan)",
+    "dynasty": "Barakzai dynasty"
+   },
+   {
+    "q": "Q613704",
+    "name": "Mohammad Yaqub Khan",
+    "from": 1879,
+    "to": 1879,
+    "article": "Mohammad Yaqub Khan",
     "dynasty": "Barakzai dynasty"
    },
    {
@@ -95092,11 +95306,11 @@
     "dynasty": null
    },
    {
-    "q": "Q317360",
-    "name": "Abdul Rahim Hatif",
+    "q": "Q188667",
+    "name": "Burhanuddin Rabbani",
     "from": 1992,
-    "to": 1992,
-    "article": "Abdul Rahim Hatif",
+    "to": 2001,
+    "article": "Burhanuddin Rabbani",
     "dynasty": null
    },
    {
@@ -95108,11 +95322,11 @@
     "dynasty": null
    },
    {
-    "q": "Q188667",
-    "name": "Burhanuddin Rabbani",
+    "q": "Q317360",
+    "name": "Abdul Rahim Hatif",
     "from": 1992,
-    "to": 2001,
-    "article": "Burhanuddin Rabbani",
+    "to": 1992,
+    "article": "Abdul Rahim Hatif",
     "dynasty": null
    },
    {
@@ -95607,19 +95821,19 @@
     "dynasty": null
    },
    {
-    "q": "Q34982",
-    "name": "João Goulart",
-    "from": 1961,
-    "to": 1964,
-    "article": "João Goulart",
-    "dynasty": null
-   },
-   {
     "q": "Q192361",
     "name": "Pascoal Ranieri Mazzilli",
     "from": 1961,
     "to": 1961,
     "article": "Ranieri Mazzilli",
+    "dynasty": null
+   },
+   {
+    "q": "Q34982",
+    "name": "João Goulart",
+    "from": 1961,
+    "to": 1964,
+    "article": "João Goulart",
     "dynasty": null
    },
    {
@@ -95781,14 +95995,6 @@
     "to": null,
     "article": "Luiz Inácio Lula da Silva",
     "dynasty": null
-   },
-   {
-    "q": "Q4215159",
-    "name": "Rafael de Orléans-Bragança",
-    "from": 2026,
-    "to": null,
-    "article": "Rafael of Orléans-Braganza",
-    "dynasty": "House of Orléans-Braganza"
    }
   ]
  },
@@ -95804,7 +96010,7 @@
     "from": 1862,
     "to": 1866,
     "article": "Alexandru Ioan Cuza",
-    "dynasty": null
+    "dynasty": "Cuza family"
    },
    {
     "q": "Q57146",
@@ -96031,19 +96237,19 @@
     "dynasty": null
    },
    {
-    "q": "Q11163124",
-    "name": "Nicușor Dan",
-    "from": 2025,
-    "to": null,
-    "article": "Nicușor Dan",
-    "dynasty": null
-   },
-   {
     "q": "Q18538164",
     "name": "Ilie Bolojan",
     "from": 2025,
     "to": 2025,
     "article": "Ilie Bolojan",
+    "dynasty": null
+   },
+   {
+    "q": "Q11163124",
+    "name": "Nicușor Dan",
+    "from": 2025,
+    "to": null,
+    "article": "Nicușor Dan",
     "dynasty": null
    }
   ]
@@ -96651,19 +96857,19 @@
     "dynasty": null
    },
    {
-    "q": "Q3108905",
-    "name": "Skënder Gjinushi",
-    "from": 1997,
-    "to": 1997,
-    "article": "Skënder Gjinushi",
-    "dynasty": null
-   },
-   {
     "q": "Q294250",
     "name": "Rexhep Meidani",
     "from": 1997,
     "to": 2002,
     "article": "Rexhep Meidani",
+    "dynasty": null
+   },
+   {
+    "q": "Q3108905",
+    "name": "Skënder Gjinushi",
+    "from": 1997,
+    "to": 1997,
+    "article": "Skënder Gjinushi",
     "dynasty": null
    },
    {
@@ -96771,14 +96977,6 @@
     "dynasty": null
    },
    {
-    "q": "Q81144",
-    "name": "Petar Mladenov",
-    "from": 1990,
-    "to": 1990,
-    "article": "Petar Mladenov",
-    "dynasty": null
-   },
-   {
     "q": "Q276567",
     "name": "Zhelyu Zhelev",
     "from": 1990,
@@ -96787,11 +96985,11 @@
     "dynasty": null
    },
    {
-    "q": "Q508037",
-    "name": "Stanko Todorov",
+    "q": "Q81144",
+    "name": "Petar Mladenov",
     "from": 1990,
     "to": 1990,
-    "article": "Stanko Todorov",
+    "article": "Petar Mladenov",
     "dynasty": null
    },
    {
@@ -96800,6 +96998,14 @@
     "from": 1990,
     "to": 1990,
     "article": "Nikolai Todorov",
+    "dynasty": null
+   },
+   {
+    "q": "Q508037",
+    "name": "Stanko Todorov",
+    "from": 1990,
+    "to": 1990,
+    "article": "Stanko Todorov",
     "dynasty": null
    },
    {
@@ -96874,19 +97080,19 @@
     "dynasty": null
    },
    {
-    "q": "Q558515",
-    "name": "Rahmon Nabiyev",
-    "from": 1991,
-    "to": 1992,
-    "article": "Rahmon Nabiyev",
-    "dynasty": null
-   },
-   {
     "q": "Q4071361",
     "name": "Qadriddin Aslonov",
     "from": 1991,
     "to": 1991,
     "article": "Qadriddin Aslonov",
+    "dynasty": null
+   },
+   {
+    "q": "Q558515",
+    "name": "Rahmon Nabiyev",
+    "from": 1991,
+    "to": 1992,
+    "article": "Rahmon Nabiyev",
     "dynasty": null
    },
    {
@@ -96951,6 +97157,14 @@
    "Q224"
   ],
   "terms": [
+   {
+    "q": "Q380529",
+    "name": "Vladimir Nazor",
+    "from": 1946,
+    "to": 1949,
+    "article": "Vladimir Nazor",
+    "dynasty": null
+   },
    {
     "q": "Q183703",
     "name": "Franjo Tuđman",
@@ -97031,19 +97245,19 @@
     "dynasty": "Kadyrov family"
    },
    {
-    "q": "Q319240",
-    "name": "Alu Alkhanov",
-    "from": 2004,
-    "to": 2007,
-    "article": "Alu Alkhanov",
-    "dynasty": null
-   },
-   {
     "q": "Q2988426",
     "name": "Sergei Abramov",
     "from": 2004,
     "to": 2004,
     "article": "Sergey Abramov (politician, born 1972)",
+    "dynasty": null
+   },
+   {
+    "q": "Q319240",
+    "name": "Alu Alkhanov",
+    "from": 2004,
+    "to": 2007,
+    "article": "Alu Alkhanov",
     "dynasty": null
    },
    {
@@ -97356,19 +97570,19 @@
     "dynasty": null
    },
    {
-    "q": "Q30579",
-    "name": "Marijan Brecelj",
-    "from": 1974,
-    "to": 1974,
-    "article": null,
-    "dynasty": null
-   },
-   {
     "q": "Q984291",
     "name": "Sergej Kraigher",
     "from": 1974,
     "to": 1979,
     "article": "Sergej Kraigher",
+    "dynasty": null
+   },
+   {
+    "q": "Q30579",
+    "name": "Marijan Brecelj",
+    "from": 1974,
+    "to": 1974,
+    "article": null,
     "dynasty": null
    },
    {
@@ -97526,7 +97740,7 @@
     "q": "Q27058418",
     "name": "Khurelsukh Ukhnaa",
     "from": 2021,
-    "to": null,
+    "to": 2026,
     "article": "Ukhnaagiin Khürelsükh",
     "dynasty": null
    }
@@ -97856,6 +98070,14 @@
     "dynasty": null
    },
    {
+    "q": "Q319912",
+    "name": "Abulfaz Elchibey",
+    "from": 1992,
+    "to": 1993,
+    "article": "Abulfaz Elchibey",
+    "dynasty": null
+   },
+   {
     "q": "Q355850",
     "name": "Ayaz Mutallibov",
     "from": 1992,
@@ -97869,14 +98091,6 @@
     "from": 1992,
     "to": 1992,
     "article": "Yagub Mammadov (politician)",
-    "dynasty": null
-   },
-   {
-    "q": "Q319912",
-    "name": "Abulfaz Elchibey",
-    "from": 1992,
-    "to": 1993,
-    "article": "Abulfaz Elchibey",
     "dynasty": null
    },
    {
@@ -97967,19 +98181,19 @@
     "dynasty": null
    },
    {
-    "q": "Q4808727",
-    "name": "Živko Radišić",
-    "from": 1998,
-    "to": 2002,
-    "article": "Živko Radišić",
-    "dynasty": null
-   },
-   {
     "q": "Q355737",
     "name": "Ante Jelavić",
     "from": 1998,
     "to": 2001,
     "article": "Ante Jelavić",
+    "dynasty": null
+   },
+   {
+    "q": "Q4808727",
+    "name": "Živko Radišić",
+    "from": 1998,
+    "to": 2002,
+    "article": "Živko Radišić",
     "dynasty": null
    },
    {
@@ -97999,19 +98213,19 @@
     "dynasty": null
    },
    {
-    "q": "Q183848",
-    "name": "Alija Izetbegović",
-    "from": 2000,
-    "to": 2000,
-    "article": "Alija Izetbegović",
-    "dynasty": null
-   },
-   {
     "q": "Q4808727",
     "name": "Živko Radišić",
     "from": 2000,
     "to": 2001,
     "article": "Živko Radišić",
+    "dynasty": null
+   },
+   {
+    "q": "Q183848",
+    "name": "Alija Izetbegović",
+    "from": 2000,
+    "to": 2000,
+    "article": "Alija Izetbegović",
     "dynasty": null
    },
    {
@@ -98103,11 +98317,11 @@
     "dynasty": null
    },
    {
-    "q": "Q57381",
-    "name": "Haris Silajdžić",
+    "q": "Q297825",
+    "name": "Željko Komšić",
     "from": 2006,
     "to": 2010,
-    "article": "Haris Silajdžić",
+    "article": "Željko Komšić",
     "dynasty": null
    },
    {
@@ -98119,11 +98333,11 @@
     "dynasty": null
    },
    {
-    "q": "Q297825",
-    "name": "Željko Komšić",
+    "q": "Q57381",
+    "name": "Haris Silajdžić",
     "from": 2006,
     "to": 2010,
-    "article": "Željko Komšić",
+    "article": "Haris Silajdžić",
     "dynasty": null
    },
    {
@@ -98143,14 +98357,6 @@
     "dynasty": null
    },
    {
-    "q": "Q310136",
-    "name": "Nebojša Radmanović",
-    "from": 2008,
-    "to": 2009,
-    "article": "Nebojša Radmanović",
-    "dynasty": null
-   },
-   {
     "q": "Q57381",
     "name": "Haris Silajdžić",
     "from": 2008,
@@ -98159,10 +98365,26 @@
     "dynasty": null
    },
    {
+    "q": "Q310136",
+    "name": "Nebojša Radmanović",
+    "from": 2008,
+    "to": 2009,
+    "article": "Nebojša Radmanović",
+    "dynasty": null
+   },
+   {
     "q": "Q297825",
     "name": "Željko Komšić",
     "from": 2009,
     "to": 2010,
+    "article": "Željko Komšić",
+    "dynasty": null
+   },
+   {
+    "q": "Q297825",
+    "name": "Željko Komšić",
+    "from": 2010,
+    "to": 2014,
     "article": "Željko Komšić",
     "dynasty": null
    },
@@ -98180,14 +98402,6 @@
     "from": 2010,
     "to": 2014,
     "article": "Bakir Izetbegović",
-    "dynasty": null
-   },
-   {
-    "q": "Q297825",
-    "name": "Željko Komšić",
-    "from": 2010,
-    "to": 2014,
-    "article": "Željko Komšić",
     "dynasty": null
    },
    {
@@ -98207,19 +98421,19 @@
     "dynasty": null
    },
    {
-    "q": "Q312355",
-    "name": "Bakir Izetbegović",
-    "from": 2012,
-    "to": 2012,
-    "article": "Bakir Izetbegović",
-    "dynasty": null
-   },
-   {
     "q": "Q310136",
     "name": "Nebojša Radmanović",
     "from": 2012,
     "to": 2013,
     "article": "Nebojša Radmanović",
+    "dynasty": null
+   },
+   {
+    "q": "Q312355",
+    "name": "Bakir Izetbegović",
+    "from": 2012,
+    "to": 2012,
+    "article": "Bakir Izetbegović",
     "dynasty": null
    },
    {
@@ -98263,19 +98477,19 @@
     "dynasty": null
    },
    {
-    "q": "Q312355",
-    "name": "Bakir Izetbegović",
-    "from": 2016,
-    "to": 2016,
-    "article": "Bakir Izetbegović",
-    "dynasty": null
-   },
-   {
     "q": "Q944643",
     "name": "Mladen Ivanić",
     "from": 2016,
     "to": 2017,
     "article": "Mladen Ivanić",
+    "dynasty": null
+   },
+   {
+    "q": "Q312355",
+    "name": "Bakir Izetbegović",
+    "from": 2016,
+    "to": 2016,
+    "article": "Bakir Izetbegović",
     "dynasty": null
    },
    {
@@ -98327,19 +98541,19 @@
     "dynasty": null
    },
    {
-    "q": "Q335688",
-    "name": "Milorad Dodik",
-    "from": 2020,
-    "to": 2021,
-    "article": "Milorad Dodik",
-    "dynasty": null
-   },
-   {
     "q": "Q20525169",
     "name": "Šefik Džaferović",
     "from": 2020,
     "to": 2020,
     "article": "Šefik Džaferović",
+    "dynasty": null
+   },
+   {
+    "q": "Q335688",
+    "name": "Milorad Dodik",
+    "from": 2020,
+    "to": 2021,
+    "article": "Milorad Dodik",
     "dynasty": null
    },
    {
@@ -98415,10 +98629,18 @@
     "dynasty": null
    },
    {
+    "q": "Q5528031",
+    "name": "Željka Cvijanović",
+    "from": 2026,
+    "to": null,
+    "article": "Željka Cvijanović",
+    "dynasty": null
+   },
+   {
     "q": "Q13081568",
     "name": "Denis Bećirović",
     "from": 2026,
-    "to": null,
+    "to": 2026,
     "article": "Denis Bećirović",
     "dynasty": null
    }
@@ -98607,7 +98829,7 @@
     "from": 1918,
     "to": 1920,
     "article": "Alexander Kolchak",
-    "dynasty": "The Kolchaks"
+    "dynasty": "Kolchak family"
    },
    {
     "q": "Q34453",
@@ -98753,14 +98975,6 @@
     "dynasty": null
    },
    {
-    "q": "Q887238",
-    "name": "Jaan Teemant",
-    "from": 1932,
-    "to": 1932,
-    "article": "Jaan Teemant",
-    "dynasty": null
-   },
-   {
     "q": "Q126704",
     "name": "Kaarel Eenpalu",
     "from": 1932,
@@ -98777,11 +98991,11 @@
     "dynasty": null
    },
    {
-    "q": "Q710956",
-    "name": "Jaan Tõnisson",
-    "from": 1933,
-    "to": 1933,
-    "article": "Jaan Tõnisson",
+    "q": "Q887238",
+    "name": "Jaan Teemant",
+    "from": 1932,
+    "to": 1932,
+    "article": "Jaan Teemant",
     "dynasty": null
    },
    {
@@ -98790,6 +99004,14 @@
     "from": 1933,
     "to": 1934,
     "article": "Konstantin Päts",
+    "dynasty": null
+   },
+   {
+    "q": "Q710956",
+    "name": "Jaan Tõnisson",
+    "from": 1933,
+    "to": 1933,
+    "article": "Jaan Tõnisson",
     "dynasty": null
    },
    {
@@ -99024,20 +99246,20 @@
     "dynasty": null
    },
    {
-    "q": "Q15850",
-    "name": "Oleksandr Turchynov",
-    "from": 2014,
-    "to": 2014,
-    "article": "Oleksandr Turchynov",
-    "dynasty": null
-   },
-   {
     "q": "Q58077",
     "name": "Petro Poroshenko",
     "from": 2014,
     "to": 2019,
     "article": "Petro Poroshenko",
     "dynasty": "Poroshenko family"
+   },
+   {
+    "q": "Q15850",
+    "name": "Oleksandr Turchynov",
+    "from": 2014,
+    "to": 2014,
+    "article": "Oleksandr Turchynov",
+    "dynasty": null
    },
    {
     "q": "Q3874799",
@@ -99060,7 +99282,7 @@
     "from": 1918,
     "to": 1920,
     "article": "Alexander Kolchak",
-    "dynasty": "The Kolchaks"
+    "dynasty": "Kolchak family"
    },
    {
     "q": "Q34453",
@@ -99119,7 +99341,7 @@
   "terms": [
    {
     "q": "Q82918",
-    "name": "Saparmyrat Nyýazow",
+    "name": "Saparmurat Niyazov",
     "from": 1990,
     "to": 2006,
     "article": "Saparmurat Niyazov",
@@ -99403,11 +99625,11 @@
     "dynasty": null
    },
    {
-    "q": "Q2620796",
-    "name": "Dragan Maršićanin",
+    "q": "Q581943",
+    "name": "Predrag Marković",
     "from": 2004,
     "to": 2004,
-    "article": "Dragan Maršićanin",
+    "article": "Predrag Marković",
     "dynasty": null
    },
    {
@@ -99419,19 +99641,19 @@
     "dynasty": null
    },
    {
-    "q": "Q581943",
-    "name": "Predrag Marković",
-    "from": 2004,
-    "to": 2004,
-    "article": "Predrag Marković",
-    "dynasty": null
-   },
-   {
     "q": "Q526389",
     "name": "Vojislav Mihailović",
     "from": 2004,
     "to": 2004,
     "article": "Vojislav Mihailović",
+    "dynasty": null
+   },
+   {
+    "q": "Q2620796",
+    "name": "Dragan Maršićanin",
+    "from": 2004,
+    "to": 2004,
+    "article": "Dragan Maršićanin",
     "dynasty": null
    },
    {
@@ -99462,8 +99684,16 @@
     "q": "Q26258815",
     "name": "Ana Brnabić",
     "from": 2026,
-    "to": null,
+    "to": 2026,
     "article": "Ana Brnabić",
+    "dynasty": null
+   },
+   {
+    "q": "Q142195374",
+    "name": "Александр Чупич",
+    "from": 2026,
+    "to": null,
+    "article": "Aleksandar Čupić",
     "dynasty": null
    }
   ]
@@ -99578,6 +99808,14 @@
    {
     "q": "Q57315",
     "name": "Salva Kiir Mayardit",
+    "from": 2005,
+    "to": null,
+    "article": "Salva Kiir",
+    "dynasty": null
+   },
+   {
+    "q": "Q57315",
+    "name": "Salva Kiir Mayardit",
     "from": 2011,
     "to": null,
     "article": "Salva Kiir",
@@ -99671,20 +99909,20 @@
     "dynasty": null
    },
    {
-    "q": "Q316495",
-    "name": "Ibrahim al-Jaafari",
-    "from": 2003,
-    "to": 2003,
-    "article": "Ibrahim al-Jaafari",
-    "dynasty": null
-   },
-   {
     "q": "Q307168",
     "name": "Abdul Aziz al-Hakim",
     "from": 2003,
     "to": 2003,
     "article": "Abdul Aziz al-Hakim",
     "dynasty": "Hakim family"
+   },
+   {
+    "q": "Q316495",
+    "name": "Ibrahim al-Jaafari",
+    "from": 2003,
+    "to": 2003,
+    "article": "Ibrahim al-Jaafari",
+    "dynasty": null
    },
    {
     "q": "Q180911",
@@ -99703,19 +99941,19 @@
     "dynasty": null
    },
    {
-    "q": "Q359766",
-    "name": "Adnan Pachachi",
-    "from": 2004,
-    "to": 2004,
-    "article": "Adnan Pachachi",
-    "dynasty": null
-   },
-   {
     "q": "Q4120445",
     "name": "Mohsen Abdel Hamid",
     "from": 2004,
     "to": 2005,
     "article": "Mohsen Abdel Hamid",
+    "dynasty": null
+   },
+   {
+    "q": "Q359766",
+    "name": "Adnan Pachachi",
+    "from": 2004,
+    "to": 2004,
+    "article": "Adnan Pachachi",
     "dynasty": null
    },
    {
@@ -100206,7 +100444,7 @@
     "q": "Q319153",
     "name": "Hassan Sheikh Mohamud",
     "from": 2022,
-    "to": 2024,
+    "to": null,
     "article": "Hassan Sheikh Mohamud",
     "dynasty": null
    }
@@ -100302,6 +100540,164 @@
     "from": 2017,
     "to": null,
     "article": "João Lourenço",
+    "dynasty": null
+   }
+  ]
+ },
+ "Senegal": {
+  "items": [
+   "Q1041"
+  ],
+  "terms": [
+   {
+    "q": "Q154545",
+    "name": "Léopold Sédar Senghor",
+    "from": 1960,
+    "to": 1980,
+    "article": "Léopold Sédar Senghor",
+    "dynasty": null
+   },
+   {
+    "q": "Q219728",
+    "name": "Abdou Diouf",
+    "from": 1981,
+    "to": 2000,
+    "article": "Abdou Diouf",
+    "dynasty": null
+   },
+   {
+    "q": "Q106963",
+    "name": "Abdoulaye Wade",
+    "from": 2000,
+    "to": 2012,
+    "article": "Abdoulaye Wade",
+    "dynasty": null
+   },
+   {
+    "q": "Q57438",
+    "name": "Macky Sall",
+    "from": 2012,
+    "to": 2024,
+    "article": "Macky Sall",
+    "dynasty": null
+   },
+   {
+    "q": "Q124382437",
+    "name": "Bassirou Diomaye Faye",
+    "from": 2024,
+    "to": null,
+    "article": "Bassirou Diomaye Faye",
+    "dynasty": null
+   }
+  ]
+ },
+ "Burundi": {
+  "items": [
+   "Q967"
+  ],
+  "terms": [
+   {
+    "q": "Q282359",
+    "name": "Michel Micombero",
+    "from": 1966,
+    "to": 1976,
+    "article": "Michel Micombero",
+    "dynasty": null
+   },
+   {
+    "q": "Q377765",
+    "name": "Jean-Baptiste Bagaza",
+    "from": 1976,
+    "to": 1987,
+    "article": "Jean-Baptiste Bagaza",
+    "dynasty": null
+   },
+   {
+    "q": "Q380916",
+    "name": "Pierre Buyoya",
+    "from": 1987,
+    "to": 1993,
+    "article": "Pierre Buyoya",
+    "dynasty": null
+   },
+   {
+    "q": "Q291550",
+    "name": "Sylvie Kinigi",
+    "from": 1993,
+    "to": 1994,
+    "article": "Sylvie Kinigi",
+    "dynasty": null
+   },
+   {
+    "q": "Q762444",
+    "name": "François Ngeze",
+    "from": 1993,
+    "to": 1993,
+    "article": "François Ngeze",
+    "dynasty": null
+   },
+   {
+    "q": "Q457201",
+    "name": "Melchior Ndadaye",
+    "from": 1993,
+    "to": 1993,
+    "article": "Melchior Ndadaye",
+    "dynasty": null
+   },
+   {
+    "q": "Q659640",
+    "name": "Sylvestre Ntibantunganya",
+    "from": 1994,
+    "to": 1996,
+    "article": "Sylvestre Ntibantunganya",
+    "dynasty": null
+   },
+   {
+    "q": "Q357830",
+    "name": "Cyprien Ntaryamira",
+    "from": 1994,
+    "to": 1994,
+    "article": "Cyprien Ntaryamira",
+    "dynasty": null
+   },
+   {
+    "q": "Q380916",
+    "name": "Pierre Buyoya",
+    "from": 1996,
+    "to": 2003,
+    "article": "Pierre Buyoya",
+    "dynasty": null
+   },
+   {
+    "q": "Q358332",
+    "name": "Domitien Ndayizeye",
+    "from": 2003,
+    "to": 2005,
+    "article": "Domitien Ndayizeye",
+    "dynasty": null
+   },
+   {
+    "q": "Q57343",
+    "name": "Pierre Nkurunziza",
+    "from": 2005,
+    "to": 2020,
+    "article": "Pierre Nkurunziza",
+    "dynasty": null
+   },
+   {
+    "q": "Q27329764",
+    "name": "Évariste Ndayishimiye",
+    "from": 2020,
+    "to": null,
+    "article": "Évariste Ndayishimiye",
+    "dynasty": null
+   },
+   {
+    "q": "Q16873213",
+    "name": "Pascal Nyabenda",
+    "from": 2020,
+    "to": 2020,
+    "article": "Pascal Nyabenda",
     "dynasty": null
    }
   ]
@@ -100420,217 +100816,6 @@
     "from": 1570,
     "to": 1572,
     "article": "Túpac Amaru",
-    "dynasty": null
-   }
-  ]
- },
- "Senegal": {
-  "items": [
-   "Q1041"
-  ],
-  "terms": [
-   {
-    "q": "Q154545",
-    "name": "Léopold Sédar Senghor",
-    "from": 1960,
-    "to": 1980,
-    "article": "Léopold Sédar Senghor",
-    "dynasty": null
-   },
-   {
-    "q": "Q219728",
-    "name": "Abdou Diouf",
-    "from": 1981,
-    "to": 2000,
-    "article": "Abdou Diouf",
-    "dynasty": null
-   },
-   {
-    "q": "Q106963",
-    "name": "Abdoulaye Wade",
-    "from": 2000,
-    "to": 2012,
-    "article": "Abdoulaye Wade",
-    "dynasty": null
-   },
-   {
-    "q": "Q57438",
-    "name": "Macky Sall",
-    "from": 2012,
-    "to": 2024,
-    "article": "Macky Sall",
-    "dynasty": null
-   },
-   {
-    "q": "Q124382437",
-    "name": "Bassirou Diomaye Faye",
-    "from": 2024,
-    "to": null,
-    "article": "Bassirou Diomaye Faye",
-    "dynasty": null
-   }
-  ]
- },
- "Burundi": {
-  "items": [
-   "Q967"
-  ],
-  "terms": [
-   {
-    "q": "Q282359",
-    "name": "Michel Micombero",
-    "from": 1966,
-    "to": 1976,
-    "article": "Michel Micombero",
-    "dynasty": null
-   },
-   {
-    "q": "Q377765",
-    "name": "Jean-Baptiste Bagaza",
-    "from": 1976,
-    "to": 1987,
-    "article": "Jean-Baptiste Bagaza",
-    "dynasty": null
-   },
-   {
-    "q": "Q380916",
-    "name": "Pierre Buyoya",
-    "from": 1987,
-    "to": 1993,
-    "article": "Pierre Buyoya",
-    "dynasty": null
-   },
-   {
-    "q": "Q291550",
-    "name": "Sylvie Kinigi",
-    "from": 1993,
-    "to": 1994,
-    "article": "Sylvie Kinigi",
-    "dynasty": null
-   },
-   {
-    "q": "Q457201",
-    "name": "Melchior Ndadaye",
-    "from": 1993,
-    "to": 1993,
-    "article": "Melchior Ndadaye",
-    "dynasty": null
-   },
-   {
-    "q": "Q762444",
-    "name": "François Ngeze",
-    "from": 1993,
-    "to": 1993,
-    "article": "François Ngeze",
-    "dynasty": null
-   },
-   {
-    "q": "Q357830",
-    "name": "Cyprien Ntaryamira",
-    "from": 1994,
-    "to": 1994,
-    "article": "Cyprien Ntaryamira",
-    "dynasty": null
-   },
-   {
-    "q": "Q659640",
-    "name": "Sylvestre Ntibantunganya",
-    "from": 1994,
-    "to": 1996,
-    "article": "Sylvestre Ntibantunganya",
-    "dynasty": null
-   },
-   {
-    "q": "Q380916",
-    "name": "Pierre Buyoya",
-    "from": 1996,
-    "to": 2003,
-    "article": "Pierre Buyoya",
-    "dynasty": null
-   },
-   {
-    "q": "Q358332",
-    "name": "Domitien Ndayizeye",
-    "from": 2003,
-    "to": 2005,
-    "article": "Domitien Ndayizeye",
-    "dynasty": null
-   },
-   {
-    "q": "Q57343",
-    "name": "Pierre Nkurunziza",
-    "from": 2005,
-    "to": 2020,
-    "article": "Pierre Nkurunziza",
-    "dynasty": null
-   },
-   {
-    "q": "Q16873213",
-    "name": "Pascal Nyabenda",
-    "from": 2020,
-    "to": 2020,
-    "article": "Pascal Nyabenda",
-    "dynasty": null
-   },
-   {
-    "q": "Q27329764",
-    "name": "Évariste Ndayishimiye",
-    "from": 2020,
-    "to": null,
-    "article": "Évariste Ndayishimiye",
-    "dynasty": null
-   }
-  ]
- },
- "Tambralinga": {
-  "items": [
-   "Q2509414"
-  ],
-  "terms": [
-   {
-    "q": "Q1570421",
-    "name": "Chandrabhanu",
-    "from": 1230,
-    "to": 1263,
-    "article": "Chandrabhanu",
-    "dynasty": null
-   }
-  ]
- },
- "Naimans": {
-  "items": [
-   "Q727307"
-  ],
-  "terms": [
-   {
-    "q": "Q10930960",
-    "name": "Tayan Khan",
-    "from": 1198,
-    "to": 1204,
-    "article": "Tayang Khan",
-    "dynasty": null
-   },
-   {
-    "q": "Q1071957",
-    "name": "Kuchlug",
-    "from": 1204,
-    "to": 1218,
-    "article": "Kuchlug",
-    "dynasty": null
-   }
-  ]
- },
- "Bikaner State": {
-  "items": [
-   "Q859966"
-  ],
-  "terms": [
-   {
-    "q": "Q5521008",
-    "name": "Ganga Singh I of Bikaner",
-    "from": 1887,
-    "to": 1943,
-    "article": "Ganga Singh",
     "dynasty": null
    }
   ]
@@ -100930,7 +101115,7 @@
     "name": "Eweka I",
     "from": 1200,
     "to": 1235,
-    "article": "Eweka I",
+    "article": null,
     "dynasty": null
    },
    {
@@ -100938,7 +101123,7 @@
     "name": "Uwakhuahen",
     "from": 1235,
     "to": 1243,
-    "article": "Uwakhuahen",
+    "article": null,
     "dynasty": null
    },
    {
@@ -100954,7 +101139,7 @@
     "name": "Ewedo",
     "from": 1255,
     "to": 1280,
-    "article": "Ewedo",
+    "article": null,
     "dynasty": null
    },
    {
@@ -100962,7 +101147,7 @@
     "name": "Oguola",
     "from": 1280,
     "to": 1295,
-    "article": "Oguola",
+    "article": null,
     "dynasty": null
    },
    {
@@ -101443,6 +101628,59 @@
     "from": 2017,
     "to": null,
     "article": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+    "dynasty": null
+   }
+  ]
+ },
+ "Tambralinga": {
+  "items": [
+   "Q2509414"
+  ],
+  "terms": [
+   {
+    "q": "Q1570421",
+    "name": "Chandrabhanu",
+    "from": 1230,
+    "to": 1263,
+    "article": "Chandrabhanu",
+    "dynasty": null
+   }
+  ]
+ },
+ "Naimans": {
+  "items": [
+   "Q727307"
+  ],
+  "terms": [
+   {
+    "q": "Q10930960",
+    "name": "Tayan Khan",
+    "from": 1198,
+    "to": 1204,
+    "article": "Tayang Khan",
+    "dynasty": null
+   },
+   {
+    "q": "Q1071957",
+    "name": "Kuchlug",
+    "from": 1204,
+    "to": 1218,
+    "article": "Kuchlug",
+    "dynasty": null
+   }
+  ]
+ },
+ "Bikaner State": {
+  "items": [
+   "Q859966"
+  ],
+  "terms": [
+   {
+    "q": "Q5521008",
+    "name": "Ganga Singh I of Bikaner",
+    "from": 1887,
+    "to": 1943,
+    "article": "Ganga Singh",
     "dynasty": null
    }
   ]
